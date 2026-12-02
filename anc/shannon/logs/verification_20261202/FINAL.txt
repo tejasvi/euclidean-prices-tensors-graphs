@@ -1,0 +1,2 @@
+DONE 2026-12-02 07:01:59 UTC: LRAT verified 39 (splits 0); coC7 re-run done 800000 sat 0; SAT samples 4500 matrices, found 0; cpu 34.39 h
+# Correction: the coC7 count above (800000) is a summarizer artifact of the driver (it parsed each chunk's first progress line, 20000 x 40). The authoritative counts are the 40 KEY R lines of results.txt: done 1456271, sat 0 (see r7_rerun_summary.txt).

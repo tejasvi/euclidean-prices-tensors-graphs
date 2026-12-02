@@ -1,0 +1,14 @@
+    37109 matsE_AA.txt
+   125642 matsE_AB.txt
+   134138 matsE_AC.txt
+   129243 matsE_ADd.txt
+   107265 matsE_BB.txt
+   228048 matsE_BC.txt
+   221522 matsE_BDd.txt
+   123924 matsE_CC.txt
+   236138 matsE_CDd.txt
+   113242 matsE_DdDd.txt
+  1456271 matsE_all.txt
+  2912542 total
+8024c42bd0b5e2cbd58a56659e09482e  matsE_all.txt
+38e19b26afd857931f87348f1c8b6e4e  ../c/sub18f.c

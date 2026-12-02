@@ -1,0 +1,13 @@
+== K5pend_F01_e01_edge.jsonl: graph K5pend n=6 L=36/5 frame [0, 1] enorm [0, 1] cap edge
+   root box = [0, graph distance] (resp. [0,1]) on all 8 coordinates: True
+   leaves 109, unfinished 0; volume identity True; guillotine tiling True
+   leaf kinds {'lp': 109}; failed 0  ->  ALL CHECKS PASSED
+== K5pend_F05_e05_edge.jsonl: graph K5pend n=6 L=36/5 frame [0, 5] enorm [0, 5] cap edge
+   root box = [0, graph distance] (resp. [0,1]) on all 8 coordinates: True
+   leaves 303, unfinished 0; volume identity True; guillotine tiling True
+   leaf kinds {'lp': 285, 'empty': 18}; failed 0  ->  ALL CHECKS PASSED
+== K5pend_F12_e12_edge.jsonl: graph K5pend n=6 L=36/5 frame [1, 2] enorm [1, 2] cap edge
+   root box = [0, graph distance] (resp. [0,1]) on all 8 coordinates: True
+   leaves 93, unfinished 0; volume identity True; guillotine tiling True
+   leaf kinds {'lp': 89, 'empty': 4}; failed 0  ->  ALL CHECKS PASSED
+SUMMARY: 3 of 3 files verified

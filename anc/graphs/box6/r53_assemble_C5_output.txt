@@ -1,0 +1,7 @@
+C5: |Aut| = 10, edge orbits ['03(5)']
+== C5_F03_e03_edge.jsonl: graph C5 n=5 L=49/12 frame [0, 3] enorm [0, 3] cap edge
+   root box = [0, graph distance] (resp. [0,1]) on all 6 coordinates: True
+   leaves 13, unfinished 0; volume identity True; guillotine tiling True
+   leaf kinds {'lp': 13}; failed 0  ->  ALL CHECKS PASSED
+   orbit [(0, 3), (0, 4), (1, 2), (1, 4), (2, 3)]: covered by C5_F03_e03_edge.jsonl
+RESULT: Conjecture K for C5 PROVED (computer-assisted, rigorous)

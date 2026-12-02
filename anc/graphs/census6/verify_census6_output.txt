@@ -1,0 +1,147 @@
+R13 spot-check of r13_certificates.json (independent code; sympy exact arithmetic)
+
+(a) census: 139 connected, pairwise non-isomorphic graphs (6 + 21 + 112)  OK
+G4.1   L = 3        maxcut = 3  [flattening (unconditional)]  identity OK  (3 cuts, 0 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 3 == L
+G4.2   L = 3        maxcut = 3  [flattening (unconditional)]  identity OK  (3 cuts, 0 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 3 == L
+G4.3   L = 25/8     maxcut = 3  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 1 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 25/8 == L
+G4.4   L = 4        maxcut = 4  [flattening (unconditional)]  identity OK  (4 cuts, 0 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 4 == L
+G4.5   L = 4        maxcut = 4  [flattening (unconditional)]  identity OK  (1 cut, 0 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 4 == L
+G4.6   L = 4        maxcut = 4  [flattening (unconditional)]  identity OK  (1 cut, 0 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 4 == L
+G5.1   L = 4        maxcut = 4  [flattening (unconditional)]  identity OK  (4 cuts, 0 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 4 == L
+G5.2   L = 4        maxcut = 4  [flattening (unconditional)]  identity OK  (4 cuts, 0 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 4 == L
+G5.3   L = 49/12    maxcut = 4  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 2 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 49/12 == L
+G5.4   L = 4        maxcut = 4  [flattening (unconditional)]  identity OK  (4 cuts, 0 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 4 == L
+G5.5   L = 49/12    maxcut = 4  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 6 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 49/12 == L
+G5.6   L = 5        maxcut = 5  [flattening (unconditional)]  identity OK  (5 cuts, 0 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 5 == L
+G5.7   L = 5        maxcut = 5  [flattening (unconditional)]  identity OK  (1 cut, 6 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 5 == L
+G5.8   L = 6        maxcut = 6  [flattening (unconditional)]  identity OK  (6 cuts, 0 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 6 == L
+G5.9   L = 6        maxcut = 6  [flattening (unconditional)]  identity OK  (1 cut, 0 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 6 == L
+G5.10  gap graph (excluded): L = 49/12, maxcut = 4; L recomputed (sympy)  OK
+G5.11  L = 5        maxcut = 5  [flattening (unconditional)]  identity OK  (1 cut, 4 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 5 == L
+G5.12  L = 5        maxcut = 5  [flattening (unconditional)]  identity OK  (2 cuts, 0 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 5 == L
+G5.13  L = 9/2      maxcut = 4  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 4 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 9/2 == L
+G5.14  gap graph (excluded): L = 49/12, maxcut = 4; L recomputed (sympy)  OK
+G5.15  L = 81/16    maxcut = 5  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 2 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 81/16 == L
+G5.16  L = 16/3     maxcut = 5  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 3 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 16/3 == L
+G5.17  L = 6        maxcut = 6  [flattening (unconditional)]  identity OK  (1 cut, 1 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 6 == L
+G5.18  L = 6        maxcut = 6  [flattening (unconditional)]  identity OK  (1 cut, 1 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 6 == L
+G5.19  L = 25/4     maxcut = 6  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 0 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 25/4 == L
+G5.20  L = 25/4     maxcut = 6  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 0 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 25/4 == L
+G5.21  L = 25/4     maxcut = 6  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 0 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 25/4 == L
+G6.1   L = 5        maxcut = 5  [flattening (unconditional)]  identity OK  (5 cuts, 0 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 5 == L
+G6.2   L = 5        maxcut = 5  [flattening (unconditional)]  identity OK  (5 cuts, 0 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 5 == L
+G6.3   L = 81/16    maxcut = 5  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 3 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 81/16 == L
+G6.4   L = 5        maxcut = 5  [flattening (unconditional)]  identity OK  (5 cuts, 0 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 5 == L
+G6.5   L = 5        maxcut = 5  [flattening (unconditional)]  identity OK  (5 cuts, 0 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 5 == L
+G6.6   L = 81/16    maxcut = 5  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 8 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 81/16 == L
+G6.7   L = 6        maxcut = 6  [flattening (unconditional)]  identity OK  (6 cuts, 0 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 6 == L
+G6.8   L = 6        maxcut = 6  [flattening (unconditional)]  identity OK  (1 cut, 8 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 6 == L
+G6.9   L = 6        maxcut = 6  [flattening (unconditional)]  identity OK  (6 cuts, 0 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 6 == L
+G6.10  L = 6        maxcut = 6  [flattening (unconditional)]  identity OK  (1 cut, 7 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 6 == L
+G6.11  L = 7        maxcut = 7  [flattening (unconditional)]  identity OK  (7 cuts, 0 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 7 == L
+G6.12  L = 7        maxcut = 7  [flattening (unconditional)]  identity OK  (1 cut, 9 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 7 == L
+G6.13  L = 8        maxcut = 8  [flattening (unconditional)]  identity OK  (8 cuts, 0 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 8 == L
+G6.14  L = 8        maxcut = 8  [flattening (unconditional)]  identity OK  (1 cut, 0 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 8 == L
+G6.15  gap graph (excluded): L = 81/16, maxcut = 5; L recomputed (sympy)  OK
+G6.16  L = 6        maxcut = 6  [flattening (unconditional)]  identity OK  (1 cut, 4 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 6 == L
+G6.17  L = 6        maxcut = 6  [flattening (unconditional)]  identity OK  (2 cuts, 0 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 6 == L
+G6.18  L = 5        maxcut = 5  [flattening (unconditional)]  identity OK  (5 cuts, 0 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 5 == L
+G6.19  L = 81/16    maxcut = 5  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 7 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 81/16 == L
+G6.20  L = 16/3     maxcut = 5  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 6 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 16/3 == L
+G6.21  gap graph (excluded): L = 5, maxcut = 5; L recomputed (sympy)  OK
+G6.22  L = 5        maxcut = 5  [flattening (unconditional)]  identity OK  (5 cuts, 0 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 5 == L
+G6.23  L = 6        maxcut = 6  [flattening (unconditional)]  identity OK  (6 cuts, 0 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 6 == L
+G6.24  L = 81/16    maxcut = 5  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 8 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 81/16 == L
+G6.25  L = 6        maxcut = 6  [flattening (unconditional)]  identity OK  (1 cut, 12 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 6 == L
+G6.26  gap graph (excluded): L = 81/16, maxcut = 5; L recomputed (sympy)  OK
+G6.27  L = 121/20   maxcut = 6  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 10 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 121/20 == L
+G6.28  L = 49/8     maxcut = 6  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 4 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 49/8 == L
+G6.29  L = 6        maxcut = 6  [flattening (unconditional)]  identity OK  (1 cut, 3 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 6 == L
+G6.30  L = 6        maxcut = 6  [flattening (unconditional)]  identity OK  (1 cut, 11 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 6 == L
+G6.31  gap graph (excluded): L = 81/16, maxcut = 5; L recomputed (sympy)  OK
+G6.32  gap graph (excluded): L = 16/3, maxcut = 5; L recomputed (sympy)  OK
+G6.33  L = 121/20   maxcut = 6  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 9 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 121/20 == L
+G6.34  L = 25/4     maxcut = 6  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 4 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 25/4 == L
+G6.35  L = 7        maxcut = 7  [flattening (unconditional)]  identity OK  (1 cut, 10 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 7 == L
+G6.36  L = 7        maxcut = 7  [flattening (unconditional)]  identity OK  (1 cut, 9 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 7 == L
+G6.37  L = 6        maxcut = 6  [flattening (unconditional)]  identity OK  (6 cuts, 0 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 6 == L
+G6.38  L = 6        maxcut = 6  [flattening (unconditional)]  identity OK  (1 cut, 8 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 6 == L
+G6.39  L = 121/20   maxcut = 6  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 4 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 121/20 == L
+G6.40  L = 49/8     maxcut = 6  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 4 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 49/8 == L
+G6.41  L = 7        maxcut = 7  [flattening (unconditional)]  identity OK  (7 cuts, 0 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 7 == L
+G6.42  L = 7        maxcut = 7  [flattening (unconditional)]  identity OK  (1 cut, 9 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 7 == L
+G6.43  L = 121/20   maxcut = 6  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 4 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 121/20 == L
+G6.44  L = 25/4     maxcut = 6  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 4 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 25/4 == L
+G6.45  L = 169/24   maxcut = 7  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 3 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 169/24 == L
+G6.46  L = 169/24   maxcut = 7  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 3 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 169/24 == L
+G6.47  L = 8        maxcut = 8  [flattening (unconditional)]  identity OK  (1 cut, 1 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 8 == L
+G6.48  L = 8        maxcut = 8  [flattening (unconditional)]  identity OK  (1 cut, 2 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 8 == L
+G6.49  L = 6        maxcut = 6  [flattening (unconditional)]  identity OK  (1 cut, 10 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 6 == L
+G6.50  L = 7        maxcut = 7  [flattening (unconditional)]  identity OK  (1 cut, 10 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 7 == L
+G6.51  L = 169/24   maxcut = 7  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 5 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 169/24 == L
+G6.52  L = 6        maxcut = 6  [flattening (unconditional)]  identity OK  (1 cut, 11 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 6 == L
+G6.53  L = 25/4     maxcut = 6  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 4 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 25/4 == L
+G6.54  L = 7        maxcut = 7  [flattening (unconditional)]  identity OK  (1 cut, 10 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 7 == L
+G6.55  L = 7        maxcut = 7  [flattening (unconditional)]  identity OK  (1 cut, 12 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 7 == L
+G6.56  L = 36/5     maxcut = 7  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 6 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 36/5 == L
+G6.57  gap graph (excluded): L = 36/5, maxcut = 7; L recomputed (sympy)  OK
+G6.58  L = 6        maxcut = 6  [flattening (unconditional)]  identity OK  (6 cuts, 0 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 6 == L
+G6.59  L = 6        maxcut = 6  [flattening (unconditional)]  identity OK  (1 cut, 11 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 6 == L
+G6.60  L = 25/4     maxcut = 6  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 4 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 25/4 == L
+G6.61  L = 7        maxcut = 7  [flattening (unconditional)]  identity OK  (7 cuts, 0 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 7 == L
+G6.62  L = 7        maxcut = 7  [flattening (unconditional)]  identity OK  (1 cut, 10 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 7 == L
+G6.63  L = 169/24   maxcut = 7  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 4 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 169/24 == L
+G6.64  L = 27/4     maxcut = 6  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 6 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 27/4 == L
+G6.65  L = 7        maxcut = 7  [flattening (unconditional)]  identity OK  (1 cut, 9 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 7 == L
+G6.66  L = 36/5     maxcut = 7  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 8 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 36/5 == L
+G6.67  L = 36/5     maxcut = 7  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 6 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 36/5 == L
+G6.68  L = 8        maxcut = 8  [flattening (unconditional)]  identity OK  (8 cuts, 0 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 8 == L
+G6.69  L = 8        maxcut = 8  [flattening (unconditional)]  identity OK  (1 cut, 9 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 8 == L
+G6.70  L = 8        maxcut = 8  [flattening (unconditional)]  identity OK  (1 cut, 10 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 8 == L
+G6.71  L = 961/120  maxcut = 8  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 5 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 961/120 == L
+G6.72  L = 49/6     maxcut = 8  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 2 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 49/6 == L
+G6.73  L = 49/6     maxcut = 8  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 2 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 49/6 == L
+G6.74  L = 9        maxcut = 9  [flattening (unconditional)]  identity OK  (9 cuts, 0 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 9 == L
+G6.75  L = 9        maxcut = 9  [flattening (unconditional)]  identity OK  (1 cut, 1 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 9 == L
+G6.76  L = 9        maxcut = 9  [flattening (unconditional)]  identity OK  (1 cut, 0 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 9 == L
+G6.77  L = 9        maxcut = 9  [flattening (unconditional)]  identity OK  (1 cut, 0 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 9 == L
+G6.78  L = 6        maxcut = 6  [flattening (unconditional)]  identity OK  (2 cuts, 0 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 6 == L
+G6.79  L = 7        maxcut = 7  [flattening (unconditional)]  identity OK  (1 cut, 12 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 7 == L
+G6.80  L = 36/5     maxcut = 7  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 4 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 36/5 == L
+G6.81  gap graph (excluded): L = 36/5, maxcut = 7; L recomputed (sympy)  OK
+G6.82  L = 16/3     maxcut = 5  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (2 cuts, 2 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 16/3 == L
+G6.83  L = 49/8     maxcut = 6  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 8 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 49/8 == L
+G6.84  gap graph (excluded): L = 49/8, maxcut = 6; L recomputed (sympy)  OK
+G6.85  L = 25/4     maxcut = 6  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 4 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 25/4 == L
+G6.86  L = 7        maxcut = 7  [flattening (unconditional)]  identity OK  (1 cut, 11 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 7 == L
+G6.87  L = 49/8     maxcut = 6  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 8 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 49/8 == L
+G6.88  L = 169/24   maxcut = 7  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 4 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 169/24 == L
+G6.89  L = 7        maxcut = 7  [flattening (unconditional)]  identity OK  (1 cut, 11 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 7 == L
+G6.90  L = 169/24   maxcut = 7  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 4 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 169/24 == L
+G6.91  L = 8        maxcut = 8  [flattening (unconditional)]  identity OK  (1 cut, 10 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 8 == L
+G6.92  L = 7        maxcut = 7  [flattening (unconditional)]  identity OK  (1 cut, 12 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 7 == L
+G6.93  L = 121/16   maxcut = 7  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 2 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 121/16 == L
+G6.94  L = 8        maxcut = 8  [flattening (unconditional)]  identity OK  (1 cut, 11 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 8 == L
+G6.95  L = 961/120  maxcut = 8  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 7 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 961/120 == L
+G6.96  L = 49/6     maxcut = 8  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 3 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 49/6 == L
+G6.97  L = 49/6     maxcut = 8  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 3 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 49/6 == L
+G6.98  L = 8        maxcut = 8  [flattening (unconditional)]  identity OK  (1 cut, 4 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 8 == L
+G6.99  L = 8        maxcut = 8  [flattening (unconditional)]  identity OK  (1 cut, 4 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 8 == L
+G6.100 L = 169/24   maxcut = 7  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 5 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 169/24 == L
+G6.101 L = 7        maxcut = 7  [flattening (unconditional)]  identity OK  (1 cut, 12 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 7 == L
+G6.102 L = 8        maxcut = 8  [flattening (unconditional)]  identity OK  (1 cut, 10 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 8 == L
+G6.103 L = 961/120  maxcut = 8  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 6 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 961/120 == L
+G6.104 L = 25/3     maxcut = 8  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 3 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 25/3 == L
+G6.105 L = 25/3     maxcut = 8  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 3 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 25/3 == L
+G6.106 L = 9        maxcut = 9  [flattening (unconditional)]  identity OK  (1 cut, 1 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 9 == L
+G6.107 L = 9        maxcut = 9  [flattening (unconditional)]  identity OK  (1 cut, 0 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 9 == L
+G6.108 L = 9        maxcut = 9  [flattening (unconditional)]  identity OK  (1 cut, 0 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 9 == L
+G6.109 L = 9        maxcut = 8  [(T) via GRAPH_TENSORS Thm G1]  identity OK  (1 cut, 0 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 9 == L
+G6.110 L = 9        maxcut = 9  [flattening (unconditional)]  identity OK  (1 cut, 0 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 9 == L
+G6.111 L = 9        maxcut = 9  [flattening (unconditional)]  identity OK  (1 cut, 0 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 9 == L
+G6.112 L = 9        maxcut = 9  [flattening (unconditional)]  identity OK  (1 cut, 0 triangle ineq.)   sympy lpmax over these cuts + all triangle ineq. = 9 == L
+
+SUMMARY: 129 certificates re-verified (identity in sympy; independent exact LP optimum == L for all 129); 25 bipartite, non-bipartite by number of cuts {1: 100, 2: 4}; 10 gap graphs skipped.
+  L(G) recomputed for all 139 graphs: sympy (defining equation sum sqrt(1-c/r) = 1) == Fraction value in the json.
+  lower bound: flattening (no input) for 78, grouping with exact rectangular exponents (H13) for 51 of the certified graphs.
+  time 15.6 s

@@ -1,0 +1,18 @@
+RESULT: Conjecture K for C5 PROVED (computer-assisted, rigorous)
+AUDIT RESULT: all checks passed
+RESULT: Conjecture K for G5 PROVED (computer-assisted, rigorous)
+AUDIT RESULT: all checks passed
+RESULT: Conjecture K for net PROVED (computer-assisted, rigorous)
+AUDIT RESULT: all checks passed
+RESULT: Conjecture K for C5pend PROVED (computer-assisted, rigorous)
+AUDIT RESULT: all checks passed
+RESULT: Conjecture K for triP3 PROVED (computer-assisted, rigorous)
+AUDIT RESULT: all checks passed
+RESULT: Conjecture K for G5pend PROVED (computer-assisted, rigorous)
+AUDIT RESULT: all checks passed
+RESULT: Conjecture K for bowtiepend PROVED (computer-assisted, rigorous)
+AUDIT RESULT: all checks passed
+RESULT: Conjecture K for K1K4epend PROVED (computer-assisted, rigorous)
+AUDIT RESULT: all checks passed
+RESULT: Conjecture K for K5pend PROVED (computer-assisted, rigorous)
+AUDIT RESULT: all checks passed

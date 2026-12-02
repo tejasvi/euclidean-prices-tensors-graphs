@@ -1,0 +1,19 @@
+# Independent set of the 4th strong power of the complement of C_9, 16 vertices.
+# Labelling: vertices Z_9; two distinct vertices are NON-adjacent iff they differ by +-4 (mod 9).
+# Independence: every two vectors differ by +-4 in some coordinate.
+3 8 7 1
+3 8 7 5
+4 0 2 0
+4 0 2 4
+4 3 6 0
+4 3 6 4
+4 4 1 0
+4 4 1 4
+7 7 6 0
+7 7 6 4
+8 0 1 0
+8 0 1 4
+8 2 5 0
+8 2 5 4
+8 4 1 0
+8 4 1 4

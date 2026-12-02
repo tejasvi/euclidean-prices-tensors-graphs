@@ -1,0 +1,4 @@
+B(4^5) case [1, 1, 1, 1, 4]: NOT GOOD (451.1s, vars=3196, clauses=9072)
+B(4^5) case [1, 1, 1, 2, 4]: UNKNOWN (killed at 30 min)
+B(4^5) case [1, 1, 1, 4, 4]: NOT GOOD (45.0s, vars=3196, clauses=9072)
+STREAM B3 DONE Tue Dec  1 08:43:48 UTC 2026

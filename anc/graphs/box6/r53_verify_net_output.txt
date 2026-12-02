@@ -1,0 +1,9 @@
+== net_F01_e01_edge.jsonl: graph net n=6 L=5 frame [0, 1] enorm [0, 1] cap edge
+   root box = [0, graph distance] (resp. [0,1]) on all 8 coordinates: True
+   leaves 8, unfinished 0; volume identity True; guillotine tiling True
+   leaf kinds {'lp': 8}; failed 0  ->  ALL CHECKS PASSED
+== net_F05_e05_edge.jsonl: graph net n=6 L=5 frame [0, 5] enorm [0, 5] cap edge
+   root box = [0, graph distance] (resp. [0,1]) on all 8 coordinates: True
+   leaves 16, unfinished 0; volume identity True; guillotine tiling True
+   leaf kinds {'lp': 16}; failed 0  ->  ALL CHECKS PASSED
+SUMMARY: 2 of 2 files verified

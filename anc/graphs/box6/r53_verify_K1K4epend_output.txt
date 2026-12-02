@@ -1,0 +1,21 @@
+== K1K4epend_F01_e01_edge.jsonl: graph K1K4epend n=6 L=36/5 frame [0, 1] enorm [0, 1] cap edge
+   root box = [0, graph distance] (resp. [0,1]) on all 8 coordinates: True
+   leaves 8, unfinished 0; volume identity True; guillotine tiling True
+   leaf kinds {'lp': 8}; failed 0  ->  ALL CHECKS PASSED
+== K1K4epend_F03_e03_edge.jsonl: graph K1K4epend n=6 L=36/5 frame [0, 3] enorm [0, 3] cap edge
+   root box = [0, graph distance] (resp. [0,1]) on all 8 coordinates: True
+   leaves 12, unfinished 0; volume identity True; guillotine tiling True
+   leaf kinds {'lp': 12}; failed 0  ->  ALL CHECKS PASSED
+== K1K4epend_F05_e05_edge.jsonl: graph K1K4epend n=6 L=36/5 frame [0, 5] enorm [0, 5] cap edge
+   root box = [0, graph distance] (resp. [0,1]) on all 8 coordinates: True
+   leaves 16, unfinished 0; volume identity True; guillotine tiling True
+   leaf kinds {'lp': 16}; failed 0  ->  ALL CHECKS PASSED
+== K1K4epend_F12_e12_edge.jsonl: graph K1K4epend n=6 L=36/5 frame [1, 2] enorm [1, 2] cap edge
+   root box = [0, graph distance] (resp. [0,1]) on all 8 coordinates: True
+   leaves 8, unfinished 0; volume identity True; guillotine tiling True
+   leaf kinds {'lp': 8}; failed 0  ->  ALL CHECKS PASSED
+== K1K4epend_F13_e13_edge.jsonl: graph K1K4epend n=6 L=36/5 frame [1, 3] enorm [1, 3] cap edge
+   root box = [0, graph distance] (resp. [0,1]) on all 8 coordinates: True
+   leaves 8, unfinished 0; volume identity True; guillotine tiling True
+   leaf kinds {'lp': 8}; failed 0  ->  ALL CHECKS PASSED
+SUMMARY: 5 of 5 files verified

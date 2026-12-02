@@ -1,0 +1,15 @@
+start Mon Nov 30 06:02:28 UTC 2026 deadline Thu Dec  3 06:02:28 UTC 2026
+phase1: 461 pairs to generate, Mon Nov 30 06:02:28 UTC 2026
+phase1 done Mon Nov 30 06:02:38 UTC 2026:  of 630 pairs generated
+phase2: total matrices 8982401 Mon Nov 30 06:02:57 UTC 2026
+phase2: 459 chunks Mon Nov 30 06:03:05 UTC 2026
+restart with fixed driver Mon Nov 30 06:04:46 UTC 2026
+in-flight chunks from first driver finished Mon Nov 30 06:19:27 UTC 2026
+phase2a: 0 E<=59 chunks to (re)run Mon Nov 30 06:19:27 UTC 2026
+phase2a done Mon Nov 30 06:19:27 UTC 2026
+phase1: 461 pairs to generate Mon Nov 30 06:19:27 UTC 2026
+phase1 done Mon Nov 30 11:47:54 UTC 2026: pairs still missing = 0
+total matrices over 630 pairs: 12744052 | phase-2b matrices: 12717695 | new-pair lines with E<=59: 0
+buckets: [(60, 38002), (61, 80903), (62, 169933), (63, 319404), (64, 591870), (65, 1074402), (66, 1909868), (67, 3245359), (68, 5287954)]
+phase2b: 640 chunks Mon Nov 30 11:48:17 UTC 2026
+ALL DONE Tue Dec  1 06:51:21 UTC 2026

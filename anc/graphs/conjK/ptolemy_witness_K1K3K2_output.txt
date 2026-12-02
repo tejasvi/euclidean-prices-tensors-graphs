@@ -1,0 +1,6 @@
+triangle inequalities: min slack 0.19855638412549748 >= 0: True
+Ptolemy inequalities (all quadruples, all labellings): min slack 6.153e-10 >= 0: True
+sum_E d = 7.4531253554532055 ; C(d) exact = 1.2165837623623708 ; ratio = 6.126273904051353
+ratio > L = 49/8: True
+smallest Berg-Nikolaev value: -0.0325 (negative => not CAT(0))
+VERIFIED

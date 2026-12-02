@@ -1,0 +1,1 @@
+DONE: all tasks NOT GOOD (29 leaves, 1 splits, 18.48 CPU-h) => B(4^5) is NOT good

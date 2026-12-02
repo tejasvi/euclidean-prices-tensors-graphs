@@ -1,0 +1,9 @@
+C5          cases 1 leaves 13 = 13; empty 0; exact-zero 13; max depth 8; rows (#leaves): {'P': 9, 'EPI': 13, 'T': 13, 'MC': 9}
+G5          cases 4 leaves 8+15+8+8 = 39; empty 0; exact-zero 21; max depth 10; rows (#leaves): {'P': 24, 'EPI': 39, 'T': 23, 'MC': 24}
+net         cases 2 leaves 8+16 = 24; empty 0; exact-zero 7; max depth 11; rows (#leaves): {'P': 16, 'EPI': 24, 'T': 22, 'MC': 17}
+C5pend      cases 4 leaves 14+30+14+8 = 66; empty 1; exact-zero 53; max depth 16; rows (#leaves): {'P': 52, 'EPI': 65, 'T': 62, 'MC': 53}
+triP3       cases 5 leaves 19+21+8+8+8 = 64; empty 1; exact-zero 33; max depth 16; rows (#leaves): {'P': 50, 'EPI': 63, 'T': 50, 'MC': 50}
+G5pend      cases 4 leaves 8+28+8+8 = 52; empty 0; exact-zero 24; max depth 14; rows (#leaves): {'P': 38, 'EPI': 52, 'T': 36, 'MC': 38}
+bowtiepend  cases 6 leaves 8+8+61+8+8+8 = 101; empty 0; exact-zero 65; max depth 20; rows (#leaves): {'P': 81, 'EPI': 101, 'T': 94, 'MC': 83, 'PD': 1}
+K1K4epend   cases 5 leaves 8+12+16+8+8 = 52; empty 0; exact-zero 25; max depth 10; rows (#leaves): {'P': 47, 'EPI': 52, 'T': 49, 'MC': 48}
+K5pend      cases 3 leaves 109+303+93 = 505; empty 22; exact-zero 142; max depth 19; rows (#leaves): {'P': 483, 'EPI': 483, 'MC': 483, 'T': 296, 'PD': 20}

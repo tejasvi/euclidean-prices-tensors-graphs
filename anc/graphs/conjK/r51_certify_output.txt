@@ -1,0 +1,11 @@
+(1) K1v(K3+K2) Ptolemaic witness: triangle>=0 True, Ptolemy>=0 True (min 6.153e-10), BN min -0.0325 (<0: not CAT(0)), ratio = 6.126273904 > 49/8: True, KKT residual 0.0e+00  ->  PASS
+    D (rational, 9-digit denominators) =
+                           0                       1     682336179/850321501     748356847/932595889     786402339/980007860     694727921/694727930
+                           1                       0     168926319/336148831     280846759/558860869     216429719/430676508      72225033/115328669
+         682336179/850321501     168926319/336148831                       0     677423334/839941817     345348595/428200083     463716005/922754938
+         748356847/932595889     280846759/558860869     677423334/839941817                       0     660357177/818781374     191096220/380265029
+         786402339/980007860     216429719/430676508     345348595/428200083     660357177/818781374                       0     109412233/217720927
+         694727921/694727930      72225033/115328669     463716005/922754938     191096220/380265029     109412233/217720927                       0
+    exact C(d): rational with 237-digit denominator, = 1.216583762362371; lam* = [0.295670243, 0.109098797, 0.162044058, 0.16204406, 0.162044057, 0.109098786]
+(2) K1v(K3+K2) frame-only witness (designated longest edge (0, 1)): triangle True, longest True, Ptolemy on frame quads True, exact 4-pt CAT(0) on frame quads True , ratio 6.250000000 vs L = 49/8 = 6.125000000: PASS
+(2) G7.275 frame-only witness (designated longest edge (2, 5)): triangle True, longest True, Ptolemy on frame quads True, exact 4-pt CAT(0) on frame quads True , ratio 7.081402036 vs L = 169/24 = 7.041666667: PASS

@@ -1,0 +1,27 @@
+triP3: |Aut| = 2, edge orbits ['04(1)', '05(1)', '12(2)', '14(1)', '23(1)']
+== triP3_F04_e04_edge.jsonl: graph triP3 n=6 L=81/16 frame [0, 4] enorm [0, 4] cap edge
+   root box = [0, graph distance] (resp. [0,1]) on all 8 coordinates: True
+   leaves 19, unfinished 0; volume identity True; guillotine tiling True
+   leaf kinds {'lp': 19}; failed 0  ->  ALL CHECKS PASSED
+== triP3_F05_e05_edge.jsonl: graph triP3 n=6 L=81/16 frame [0, 5] enorm [0, 5] cap edge
+   root box = [0, graph distance] (resp. [0,1]) on all 8 coordinates: True
+   leaves 21, unfinished 0; volume identity True; guillotine tiling True
+   leaf kinds {'lp': 20, 'empty': 1}; failed 0  ->  ALL CHECKS PASSED
+== triP3_F12_e12_edge.jsonl: graph triP3 n=6 L=81/16 frame [1, 2] enorm [1, 2] cap edge
+   root box = [0, graph distance] (resp. [0,1]) on all 8 coordinates: True
+   leaves 8, unfinished 0; volume identity True; guillotine tiling True
+   leaf kinds {'lp': 8}; failed 0  ->  ALL CHECKS PASSED
+== triP3_F14_e14_edge.jsonl: graph triP3 n=6 L=81/16 frame [1, 4] enorm [1, 4] cap edge
+   root box = [0, graph distance] (resp. [0,1]) on all 8 coordinates: True
+   leaves 8, unfinished 0; volume identity True; guillotine tiling True
+   leaf kinds {'lp': 8}; failed 0  ->  ALL CHECKS PASSED
+== triP3_F23_e23_edge.jsonl: graph triP3 n=6 L=81/16 frame [2, 3] enorm [2, 3] cap edge
+   root box = [0, graph distance] (resp. [0,1]) on all 8 coordinates: True
+   leaves 8, unfinished 0; volume identity True; guillotine tiling True
+   leaf kinds {'lp': 8}; failed 0  ->  ALL CHECKS PASSED
+   orbit [(0, 4)]: covered by triP3_F04_e04_edge.jsonl
+   orbit [(0, 5)]: covered by triP3_F05_e05_edge.jsonl
+   orbit [(1, 2), (1, 3)]: covered by triP3_F12_e12_edge.jsonl
+   orbit [(1, 4)]: covered by triP3_F14_e14_edge.jsonl
+   orbit [(2, 3)]: covered by triP3_F23_e23_edge.jsonl
+RESULT: Conjecture K for triP3 PROVED (computer-assisted, rigorous)

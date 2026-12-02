@@ -1,0 +1,46 @@
+== A B
+all matrices: 502107
+group order 4 Burnside orbits: 125759.0
+canonical forms: 125759
+independent kept: 125642  file kept: 125642  identical sets: True  E values agree: True
+== A C
+all matrices: 536090
+group order 4 Burnside orbits: 134281.0
+canonical forms: 134281
+independent kept: 134138  file kept: 134138  identical sets: True  E values agree: True
+== A Dd
+all matrices: 517766
+group order 4 Burnside orbits: 129669.0
+canonical forms: 129669
+independent kept: 129243  file kept: 129243  identical sets: True  E values agree: True
+== B B
+all matrices: 854809
+group order 8 Burnside orbits: 107356.0
+canonical forms: 107356
+independent kept: 107265  file kept: 107265  identical sets: True  E values agree: True
+== B C
+all matrices: 912369
+group order 4 Burnside orbits: 228346.0
+canonical forms: 228346
+independent kept: 228048  file kept: 228048  identical sets: True  E values agree: True
+== B Dd
+all matrices: 888399
+group order 4 Burnside orbits: 222346.0
+canonical forms: 222346
+independent kept: 221522  file kept: 221522  identical sets: True  E values agree: True
+== C C
+all matrices: 989514
+group order 8 Burnside orbits: 124283.0
+canonical forms: 124283
+independent kept: 123924  file kept: 123924  identical sets: True  E values agree: True
+== C Dd
+all matrices: 950722
+group order 4 Burnside orbits: 237976.0
+canonical forms: 237976
+independent kept: 236138  file kept: 236138  identical sets: True  E values agree: True
+== Dd Dd
+all matrices: 921316
+group order 8 Burnside orbits: 115709.0
+canonical forms: 115709
+independent kept: 113242  file kept: 113242  identical sets: True  E values agree: True
+ALL DONE Mon Nov 30 04:41:05 UTC 2026

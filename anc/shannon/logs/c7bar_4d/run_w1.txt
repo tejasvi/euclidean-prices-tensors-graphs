@@ -1,0 +1,1 @@
+END start=1 stride=4 done=364068 sat=0 nodes=25757090595

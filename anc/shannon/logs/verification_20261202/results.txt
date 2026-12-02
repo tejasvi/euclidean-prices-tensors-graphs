@@ -1,0 +1,98 @@
+# driver start 2026-12-01 22:11:38 UTC; queue 97 tasks
+KEY L:1 1 1 2 4:1:0:3;2:1:3;4:2:4;8:3:2;16:4:1 bf74002f3ae7 UNSAT [1 1 1 2 4] FIX=1:0:3;2:1:3;4:2:4;8:3:2;16:4:1 cnf=87612fed4422cb30 proof=5949231027B/869193a10e405851 solve=3507.675872859s check=316.997467177s cake_lpr: s VERIFIED UNSAT
+KEY L:1 1 1 3 4:1:0:3;2:1:3;4:2:4;8:3:1;16:4:1 42cd3ff70723 UNSAT [1 1 1 3 4] FIX=1:0:3;2:1:3;4:2:4;8:3:1;16:4:1 cnf=f7184da714e70716 proof=7404114225B/459740d637e46185 solve=5000.917780131s check=521.849766068s cake_lpr: s VERIFIED UNSAT
+KEY L:1 1 1 3 4:1:0:3;2:1:3;4:2:4;8:3:2;16:4:1 f51d82b03b0e UNSAT [1 1 1 3 4] FIX=1:0:3;2:1:3;4:2:4;8:3:2;16:4:1 cnf=a0833155135de24a proof=7440298432B/d93ba87be3f70b6a solve=5076.362036737s check=482.583477189s cake_lpr: s VERIFIED UNSAT
+KEY L:1 1 1 3 4:1:0:3;2:1:3;4:2:3;8:3:2;16:4:1 fe8ab88ce871 UNSAT [1 1 1 3 4] FIX=1:0:3;2:1:3;4:2:3;8:3:2;16:4:1 cnf=6bf521ee6b12b56a proof=7904228775B/d2385bb760243ac2 solve=5467.914865144s check=496.043376717s cake_lpr: s VERIFIED UNSAT
+KEY L:1 1 1 2 4:1:0:3;2:1:3;4:2:3;8:3:3;16:4:1 d104913a9cbd UNSAT [1 1 1 2 4] FIX=1:0:3;2:1:3;4:2:3;8:3:3;16:4:1 cnf=98ad0b3995c8d04b proof=6324056065B/faf2b04150529248 solve=3884.341271286s check=356.165233015s cake_lpr: s VERIFIED UNSAT
+KEY L:1 1 1 2 4:1:0:3;2:1:4;4:2:4;8:3:2;16:4:1 3666059fcc8c UNSAT [1 1 1 2 4] FIX=1:0:3;2:1:4;4:2:4;8:3:2;16:4:1 cnf=d5c2c91ab7eaeab6 proof=5367156703B/187bf06450d53095 solve=3246.169500384s check=284.957983902s cake_lpr: s VERIFIED UNSAT
+KEY L:1 1 1 2 4:1:0:3;2:1:3;4:2:4;8:3:3;16:4:1 488f69e065d2 UNSAT [1 1 1 2 4] FIX=1:0:3;2:1:3;4:2:4;8:3:3;16:4:1 cnf=4ca98fc3181a7302 proof=5538260114B/e41c5ff1971b6b6f solve=3144.942268604s check=350.025275100s cake_lpr: s VERIFIED UNSAT
+KEY L:1 1 1 3 4:1:0:3;2:1:4;4:2:4;8:3:1;16:4:1 71afe5be9a99 UNSAT [1 1 1 3 4] FIX=1:0:3;2:1:4;4:2:4;8:3:1;16:4:1 cnf=4dc59074d245a6c6 proof=6048724575B/c5799eb88a8a9b37 solve=3707.421624036s check=339.946521620s cake_lpr: s VERIFIED UNSAT
+KEY L:1 1 1 3 4:1:0:4;2:1:4;4:2:4;8:3:1;16:4:1 d1a382df684b UNSAT [1 1 1 3 4] FIX=1:0:4;2:1:4;4:2:4;8:3:1;16:4:1 cnf=858387f857fd6b7a proof=3726545754B/4fd8a9c76a513a60 solve=1891.091167630s check=181.861566043s cake_lpr: s VERIFIED UNSAT
+KEY L:1 1 2 2 4:1:0:3;2:1:4;4:2:2;8:3:2;16:4:1 3ae96883c257 UNSAT [1 1 2 2 4] FIX=1:0:3;2:1:4;4:2:2;8:3:2;16:4:1 cnf=f1629dc11e691a5a proof=3686017145B/eb672bc07c6bf599 solve=2096.098472868s check=186.730770485s cake_lpr: s VERIFIED UNSAT
+KEY L:1 1 2 2 4:1:0:3;2:1:3;4:2:2;8:3:2;16:4:1 ce4e64729952 UNSAT [1 1 2 2 4] FIX=1:0:3;2:1:3;4:2:2;8:3:2;16:4:1 cnf=e67813c070e19bc7 proof=4310162173B/5166ee090a1d8cd0 solve=2580.479199604s check=213.480280371s cake_lpr: s VERIFIED UNSAT
+KEY L:1 1 2 2 4:1:0:3;2:1:3;4:2:2;8:3:3;16:4:1 bfbcbdb22fcb UNSAT [1 1 2 2 4] FIX=1:0:3;2:1:3;4:2:2;8:3:3;16:4:1 cnf=a4ad76e522bb6f1f proof=2943377005B/2a00854d87ba1bcd solve=1377.315784665s check=132.870156379s cake_lpr: s VERIFIED UNSAT
+KEY L:1 1 1 3 4:1:0:3;2:1:4;4:2:4;8:3:2;16:4:1 21cd465a3758 UNSAT [1 1 1 3 4] FIX=1:0:3;2:1:4;4:2:4;8:3:2;16:4:1 cnf=c80ce727c33c1be5 proof=6762174867B/3a1d2d849aa3eb73 solve=4429.747861533s check=373.720066338s cake_lpr: s VERIFIED UNSAT
+KEY L:1 1 1 2 4:1:0:3;2:1:4;4:2:4;8:3:3;16:4:1 88c427888a3e UNSAT [1 1 1 2 4] FIX=1:0:3;2:1:4;4:2:4;8:3:3;16:4:1 cnf=6a285f9ce2eb6b39 proof=4561831239B/0aa933b20bbf2612 solve=2218.544102099s check=212.899834833s cake_lpr: s VERIFIED UNSAT
+KEY L:1 1 1 3 4:1:0:4;2:1:4;4:2:4;8:3:2;16:4:1 f582ba188a0d UNSAT [1 1 1 3 4] FIX=1:0:4;2:1:4;4:2:4;8:3:2;16:4:1 cnf=1b3f957d6e872b5d proof=4374330127B/43e7c66522ea38bb solve=2225.861917002s check=216.755169442s cake_lpr: s VERIFIED UNSAT
+KEY L:1 1 1 2 4:1:0:4;2:1:4;4:2:4;8:3:3;16:4:1 613d2b294329 UNSAT [1 1 1 2 4] FIX=1:0:4;2:1:4;4:2:4;8:3:3;16:4:1 cnf=6bd38f6b4bef8ad5 proof=3781726565B/9bf71ab08ce3bfdb solve=1543.386928038s check=187.524740114s cake_lpr: s VERIFIED UNSAT
+KEY L:1 1 1 3 4:1:0:3;2:1:3;4:2:3;8:3:1;16:4:1;16:0:2 82d18323b7af UNSAT [1 1 1 3 4] FIX=1:0:3;2:1:3;4:2:3;8:3:1;16:4:1;16:0:2 cnf=e68c6c1ed28ed2e7 proof=2476754398B/22eb7185acdfa1bd solve=944.567702492s check=117.006288923s cake_lpr: s VERIFIED UNSAT
+KEY L:1 1 1 2 4:1:0:4;2:1:4;4:2:4;8:3:2;16:4:1 0deadb23d530 UNSAT [1 1 1 2 4] FIX=1:0:4;2:1:4;4:2:4;8:3:2;16:4:1 cnf=a4bc8738a738d243 proof=4029774705B/2a910a832af9c931 solve=1829.096944721s check=226.661912711s cake_lpr: s VERIFIED UNSAT
+KEY L:1 1 2 2 4:1:0:4;2:1:4;4:2:2;8:3:2;16:4:1 f933b42332b6 UNSAT [1 1 2 2 4] FIX=1:0:4;2:1:4;4:2:2;8:3:2;16:4:1 cnf=3bf855541566c9cd proof=2712768987B/a74154d8f2384220 solve=1219.808766952s check=141.942572491s cake_lpr: s VERIFIED UNSAT
+KEY L:1 1 2 2 4:1:0:3;2:1:4;4:2:2;8:3:3;16:4:1 dd4a518ce634 UNSAT [1 1 2 2 4] FIX=1:0:3;2:1:4;4:2:2;8:3:3;16:4:1 cnf=406de47f47b11b15 proof=2208060730B/6405eb6a14cc3658 solve=961.408779565s check=103.199914152s cake_lpr: s VERIFIED UNSAT
+KEY L:1 1 2 3 4:1:0:3;2:1:3;4:2:2;8:3:2;16:4:1 5dcc1d81e260 UNSAT [1 1 2 3 4] FIX=1:0:3;2:1:3;4:2:2;8:3:2;16:4:1 cnf=1486bd55cc617be4 proof=1994359653B/b878f0e45858c6bd solve=838.322496040s check=87.796830519s cake_lpr: s VERIFIED UNSAT
+KEY L:1 1 2 3 4:1:0:3;2:1:3;4:2:2;8:3:1;16:4:1 32df72980f21 UNSAT [1 1 2 3 4] FIX=1:0:3;2:1:3;4:2:2;8:3:1;16:4:1 cnf=6d20a6c970736785 proof=2089597085B/80b541a2222c8cc9 solve=881.642236508s check=94.237897401s cake_lpr: s VERIFIED UNSAT
+KEY L:1 1 1 3 4:1:0:3;2:1:3;4:2:3;8:3:1;16:4:1;16:0:3 13e45c34aca2 UNSAT [1 1 1 3 4] FIX=1:0:3;2:1:3;4:2:3;8:3:1;16:4:1;16:0:3 cnf=afb4daaffd80a67d proof=3102371243B/c4eaaf6c53e40dae solve=1453.268027599s check=146.586889502s cake_lpr: s VERIFIED UNSAT
+KEY L:1 1 2 3 4:1:0:3;2:1:3;4:2:3;8:3:2;16:4:1 0dfe5501645b UNSAT [1 1 2 3 4] FIX=1:0:3;2:1:3;4:2:3;8:3:2;16:4:1 cnf=056f973a9cd66e59 proof=1736753738B/e29daa7e2521ca20 solve=698.456030126s check=85.256406772s cake_lpr: s VERIFIED UNSAT
+KEY L:1 1 2 3 4:1:0:3;2:1:4;4:2:2;8:3:1;16:4:1 c7d09e0ce70a UNSAT [1 1 2 3 4] FIX=1:0:3;2:1:4;4:2:2;8:3:1;16:4:1 cnf=d6fb3374d912d94a proof=1763414605B/29c94b54fdf4857b solve=695.879383757s check=93.605220549s cake_lpr: s VERIFIED UNSAT
+KEY L:1 1 2 2 4:1:0:4;2:1:4;4:2:2;8:3:3;16:4:1 d13c4a6c1d99 UNSAT [1 1 2 2 4] FIX=1:0:4;2:1:4;4:2:2;8:3:3;16:4:1 cnf=c5f7f169043dcc8a proof=1940437364B/c1156d9420973dcb solve=779.175756658s check=114.812839762s cake_lpr: s VERIFIED UNSAT
+KEY L:1 1 1 3 4:1:0:3;2:1:3;4:2:3;8:3:1;16:4:1;16:0:4 1baef2decc9b UNSAT [1 1 1 3 4] FIX=1:0:3;2:1:3;4:2:3;8:3:1;16:4:1;16:0:4 cnf=9a8be96f2f001c71 proof=1972701537B/31bf20c81e587fa9 solve=752.026167699s check=106.552942551s cake_lpr: s VERIFIED UNSAT
+KEY L:1 1 2 2 4:1:0:3;2:1:3;4:2:3;8:3:3;16:4:1 e965aa244f9c UNSAT [1 1 2 2 4] FIX=1:0:3;2:1:3;4:2:3;8:3:3;16:4:1 cnf=314924ea8b44832a proof=2142608345B/eb5004e843bb7163 solve=875.189183883s check=114.947395416s cake_lpr: s VERIFIED UNSAT
+KEY L:1 1 2 2 4:1:0:3;2:1:4;4:2:3;8:3:3;16:4:1 d4d58d72a635 UNSAT [1 1 2 2 4] FIX=1:0:3;2:1:4;4:2:3;8:3:3;16:4:1 cnf=5a0c21904ecfb412 proof=1765516387B/e39380daf3c0383a solve=645.970111212s check=85.611182843s cake_lpr: s VERIFIED UNSAT
+KEY L:1 1 2 3 4:1:0:3;2:1:3;4:2:3;8:3:1;16:4:1 5a057f2e5c1f UNSAT [1 1 2 3 4] FIX=1:0:3;2:1:3;4:2:3;8:3:1;16:4:1 cnf=1c2cf08e2ded550b proof=1533492207B/85b6c71e14eecf89 solve=595.681886588s check=68.909706512s cake_lpr: s VERIFIED UNSAT
+KEY L:1 1 2 2 4:1:0:4;2:1:4;4:2:3;8:3:3;16:4:1 31391e77130b UNSAT [1 1 2 2 4] FIX=1:0:4;2:1:4;4:2:3;8:3:3;16:4:1 cnf=4c424d85a05a5eef proof=1506896103B/3db6548bbf15d863 solve=538.803736801s check=75.957729193s cake_lpr: s VERIFIED UNSAT
+KEY L:1 1 2 3 4:1:0:4;2:1:4;4:2:3;8:3:1;16:4:1 3637e7235162 UNSAT [1 1 2 3 4] FIX=1:0:4;2:1:4;4:2:3;8:3:1;16:4:1 cnf=3bded9c850ceb514 proof=885524308B/49bac80f7249558d solve=291.005174953s check=44.776847165s cake_lpr: s VERIFIED UNSAT
+KEY L:1 1 2 3 4:1:0:3;2:1:4;4:2:3;8:3:2;16:4:1 4ff26d0afafe UNSAT [1 1 2 3 4] FIX=1:0:3;2:1:4;4:2:3;8:3:2;16:4:1 cnf=19a7bc59add2e795 proof=1373941962B/36d43c0655b382f9 solve=508.954083774s check=74.184594851s cake_lpr: s VERIFIED UNSAT
+KEY L:1 1 2 3 4:1:0:4;2:1:4;4:2:2;8:3:1;16:4:1 dc0acaefc851 UNSAT [1 1 2 3 4] FIX=1:0:4;2:1:4;4:2:2;8:3:1;16:4:1 cnf=b9e35d1143a1d855 proof=1268175762B/464b5eed69a8d354 solve=450.631713179s check=71.039725019s cake_lpr: s VERIFIED UNSAT
+KEY L:1 1 2 3 4:1:0:3;2:1:4;4:2:2;8:3:2;16:4:1 6245afc8a603 UNSAT [1 1 2 3 4] FIX=1:0:3;2:1:4;4:2:2;8:3:2;16:4:1 cnf=9afbf9972035c78a proof=1904010426B/8adae61810326945 solve=815.356430878s check=112.480757625s cake_lpr: s VERIFIED UNSAT
+KEY L:1 1 1 3 4:1:0:3;2:1:3;4:2:3;8:3:1;16:4:1;16:0:1 1b3e52a067f4 UNSAT [1 1 1 3 4] FIX=1:0:3;2:1:3;4:2:3;8:3:1;16:4:1;16:0:1 cnf=2e67d777df47c42e proof=951364510B/5ef70254af8dae95 solve=312.864099057s check=46.504973029s cake_lpr: s VERIFIED UNSAT
+KEY L:1 1 2 3 4:1:0:4;2:1:4;4:2:3;8:3:2;16:4:1 cebc5a1bba33 UNSAT [1 1 2 3 4] FIX=1:0:4;2:1:4;4:2:3;8:3:2;16:4:1 cnf=b7ccf2b721eac324 proof=1047857439B/4f8fc8bb2624ec4d solve=376.658818615s check=66.734653589s cake_lpr: s VERIFIED UNSAT
+KEY L:1 1 2 3 4:1:0:4;2:1:4;4:2:2;8:3:2;16:4:1 7a54eeb9e85b UNSAT [1 1 2 3 4] FIX=1:0:4;2:1:4;4:2:2;8:3:2;16:4:1 cnf=2e9d706677784127 proof=1391028264B/4e9551a562afe464 solve=529.655501278s check=93.804973212s cake_lpr: s VERIFIED UNSAT
+KEY R:r7_00: END q=7 start=0 stride=1 done=36407 sat=0 nodes=3165107213
+KEY R:r7_01: END q=7 start=0 stride=1 done=36407 sat=0 nodes=3168508135
+KEY R:r7_02: END q=7 start=0 stride=1 done=36407 sat=0 nodes=2995370265
+KEY R:r7_03: END q=7 start=0 stride=1 done=36407 sat=0 nodes=2953960577
+KEY R:r7_05: END q=7 start=0 stride=1 done=36407 sat=0 nodes=2548073448
+KEY R:r7_04: END q=7 start=0 stride=1 done=36406 sat=0 nodes=3453960378
+KEY R:r7_06: END q=7 start=0 stride=1 done=36407 sat=0 nodes=2398567920
+KEY R:r7_07: END q=7 start=0 stride=1 done=36407 sat=0 nodes=2645465995
+KEY R:r7_08: END q=7 start=0 stride=1 done=36407 sat=0 nodes=2550131986
+KEY R:r7_09: END q=7 start=0 stride=1 done=36406 sat=0 nodes=2634089364
+KEY R:r7_10: END q=7 start=0 stride=1 done=36407 sat=0 nodes=2610620435
+KEY R:r7_11: END q=7 start=0 stride=1 done=36407 sat=0 nodes=3495446309
+KEY L:1 1 1 2 4:1:0:3;2:1:3;4:2:3;8:3:2;16:4:1 3e67018c0a1e UNSAT [1 1 1 2 4] FIX=1:0:3;2:1:3;4:2:3;8:3:2;16:4:1 cnf=9bfd6fea3b55f683 proof=7905985612B/e35a3b43f3522cc3 solve=4917.634459194s check=402.403170304s cake_lpr: s VERIFIED UNSAT
+KEY R:r7_12: END q=7 start=0 stride=1 done=36407 sat=0 nodes=2426510265
+KEY R:r7_13: END q=7 start=0 stride=1 done=36406 sat=0 nodes=2630727771
+KEY R:r7_16: END q=7 start=0 stride=1 done=36407 sat=0 nodes=1870546642
+KEY R:r7_15: END q=7 start=0 stride=1 done=36407 sat=0 nodes=2693952716
+KEY R:r7_14: END q=7 start=0 stride=1 done=36407 sat=0 nodes=3210061534
+KEY R:r7_17: END q=7 start=0 stride=1 done=36407 sat=0 nodes=2228561672
+KEY R:r7_18: END q=7 start=0 stride=1 done=36406 sat=0 nodes=2130064836
+KEY R:r7_19: END q=7 start=0 stride=1 done=36407 sat=0 nodes=2368053310
+KEY R:r7_21: END q=7 start=0 stride=1 done=36407 sat=0 nodes=2200563229
+KEY R:r7_20: END q=7 start=0 stride=1 done=36407 sat=0 nodes=2599633762
+KEY R:r7_22: END q=7 start=0 stride=1 done=36406 sat=0 nodes=2178915905
+KEY R:r7_23: END q=7 start=0 stride=1 done=36407 sat=0 nodes=2451128475
+KEY R:r7_24: END q=7 start=0 stride=1 done=36407 sat=0 nodes=2402468062
+KEY R:r7_25: END q=7 start=0 stride=1 done=36407 sat=0 nodes=2273230158
+KEY R:r7_26: END q=7 start=0 stride=1 done=36406 sat=0 nodes=2560705917
+KEY R:r7_28: END q=7 start=0 stride=1 done=36407 sat=0 nodes=2175654116
+KEY R:r7_29: END q=7 start=0 stride=1 done=36407 sat=0 nodes=2273161436
+KEY R:r7_27: END q=7 start=0 stride=1 done=36407 sat=0 nodes=3438256800
+KEY R:r7_31: END q=7 start=0 stride=1 done=36406 sat=0 nodes=1711701430
+KEY R:r7_30: END q=7 start=0 stride=1 done=36407 sat=0 nodes=3060816568
+KEY R:r7_32: END q=7 start=0 stride=1 done=36407 sat=0 nodes=2527799399
+KEY R:r7_33: END q=7 start=0 stride=1 done=36407 sat=0 nodes=2676612507
+KEY R:r7_34: END q=7 start=0 stride=1 done=36407 sat=0 nodes=2624291663
+KEY R:r7_35: END q=7 start=0 stride=1 done=36406 sat=0 nodes=2308249022
+KEY R:r7_37: END q=7 start=0 stride=1 done=36407 sat=0 nodes=1842881601
+KEY S:q7s_00: END sat/q7s_00 start=0 stride=1 done=250 found=0 time=37.4s
+KEY S:q7s_01: END sat/q7s_01 start=0 stride=1 done=250 found=0 time=40.6s
+KEY R:r7_36: END q=7 start=0 stride=1 done=36407 sat=0 nodes=3114401642
+KEY S:q7s_02: END sat/q7s_02 start=0 stride=1 done=250 found=0 time=39.7s
+KEY S:q7s_03: END sat/q7s_03 start=0 stride=1 done=250 found=0 time=38.4s
+KEY S:q7s_04: END sat/q7s_04 start=0 stride=1 done=250 found=0 time=35.7s
+KEY S:q7s_05: END sat/q7s_05 start=0 stride=1 done=250 found=0 time=35.9s
+KEY S:q7s_06: END sat/q7s_06 start=0 stride=1 done=250 found=0 time=38.9s
+KEY S:q7s_07: END sat/q7s_07 start=0 stride=1 done=250 found=0 time=39.1s
+KEY R:r7_38: END q=7 start=0 stride=1 done=36407 sat=0 nodes=2062527828
+KEY S:q7s_08: END sat/q7s_08 start=0 stride=1 done=250 found=0 time=197.4s
+KEY R:r7_39: END q=7 start=0 stride=1 done=36406 sat=0 nodes=2328892955
+KEY S:q7s_09: END sat/q7s_09 start=0 stride=1 done=250 found=0 time=189.6s
+KEY S:q7s_10: END sat/q7s_10 start=0 stride=1 done=250 found=0 time=191.1s
+KEY S:q9s_00: END sat/q9s_00 start=0 stride=1 done=250 found=0 time=58.8s
+KEY S:q9s_01: END sat/q9s_01 start=0 stride=1 done=250 found=0 time=60.2s
+KEY S:q9s_02: END sat/q9s_02 start=0 stride=1 done=250 found=0 time=54.1s
+KEY S:q9s_03: END sat/q9s_03 start=0 stride=1 done=250 found=0 time=59.2s
+KEY S:q7s_11: END sat/q7s_11 start=0 stride=1 done=250 found=0 time=183.1s
+KEY S:q9s_04: END sat/q9s_04 start=0 stride=1 done=250 found=0 time=281.4s
+KEY S:q9s_05: END sat/q9s_05 start=0 stride=1 done=250 found=0 time=302.8s
