@@ -1,0 +1,45 @@
+module
+
+public import CapsetPaper.PartII.Box.Data.bowtiepend.F4_0
+
+@[expose] public section
+
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+
+namespace CapsetPaper.PartII.Box.Data.bowtiepend.F4
+
+open CapsetPaper.PartII CapsetPaper.PartII.Box CapsetPaper.PartII.Census
+open CapsetPaper.PartII.Box.Data.bowtiepend
+
+def leafAt (i : ℕ) : Leaf :=
+  match i / 40 with
+  | 0 => leaves_0.getD (i % 40) ⟨[], [], [], true, []⟩
+  | _ => ⟨[], [], [], true, []⟩
+
+theorem leaves_ok : ∀ i < numLeaves, ctx.leafOK (boxes.getD i []) (leafAt i) = true := by
+  intro i hi
+  have hm : i = 40 * (i / 40) + i % 40 := (Nat.div_add_mod i 40).symm
+  have hj : i % 40 < 40 := Nat.mod_lt _ (by norm_num)
+  have hnl : numLeaves = 8 := rfl
+  have hc : i / 40 < 1 := by omega
+  unfold leafAt
+  generalize hq : i / 40 = c at hc hm
+  generalize hr : i % 40 = r at hj hm
+  subst hm
+  match c, hc with
+  | 0, _ => exact leaves_0_ok r (by rw [hnl] at hi; omega)
+  | _ + 1, h => exact absurd h (by omega)
+
+theorem file_ok : ∀ d : Fin 6 → Fin 6 → ℝ, IsPseudometric d → IsPtolemaic d →
+    ∀ a b : Fin 6, (a : ℕ) = 1 → (b : ℕ) = 4 → d a b = 1 → (∀ u v, Gr.Adj u v → d u v ≤ 1) →
+      edgeSum Gr d ≤ (Lc : ℝ) * Cq d := by
+  intro d hd hpt a b ha hb hab1 hcap
+  have hab : a ≠ b := by intro h; rw [h] at ha; omega
+  have hke : ctx.ke = pix ctx.n a b := by rw [ha, hb]; decide
+  exact @Ctx.file_bound ctx pairsOK hN hN4 Gr instDecGr hG numLeaves boxes root tree tree_ok leafAt
+    leaves_ok paths paths_ok root_ok d hd hpt a b hab hke hab1 hcap
+
+end CapsetPaper.PartII.Box.Data.bowtiepend.F4
+
+end

@@ -1,7 +1,10 @@
 # LRAT certification of the 71 unsatisfiable formulas behind Theorem 9.3 (B(4^5) is not good).
 # Formula: goodbox_mu2.py 4 5 "<case>" with env FIX=<subcase units> and DUMP=<file>  (b45_cnfs.tar.xz holds all 71).
 # Solver: CaDiCaL 3.1.0 (git e4d9bd9), command: cadical -q --lrat=true <cnf> <proof>  (binary LRAT, exit code 20).
-# Checker: cake_lpr (git 033aad5; sources match the released cake_lpr.sha256), command: cake_lpr --CML_HEAP_SIZE=16384 --CML_STACK_SIZE=8192 <cnf> <proof>.
+# Checker: cake_lpr (git 033aad5; sources match the released cake_lpr.sha256), command: cake_lpr [heap/stack flags] <cnf> <proof>.
+# The 32 pilot formulas (the first 31 entries, i.e. the 31 cases, and entry 429032237535; src/drat_one.sh) were checked with
+# cake_lpr's default heap and stack sizes, the other 39 (src/lrat_task.sh) with --CML_HEAP_SIZE=16384 --CML_STACK_SIZE=8192,
+# retried with 49152/16384 if the first attempt did not verify.  The flags only size memory; they do not affect the verdict.
 # Proofs were checked and then deleted (139 GB in total); proof hashes are SHA-256 truncated to 64 bits.
 # id = first 12 hex digits of sha256('<case>|<FIX>\n').
 d62456dcc401  [1 1 1 1 4]  FIX=-  cnf_sha256=b806a2135d4dea329f416ff616646f8351ae1c237bd15dc7e9e9f73d64eea3b8  proof_bytes=1426218310  proof_sha256_prefix=ada300caa6952906  solve_s=447.7  check_s=70.4  s VERIFIED UNSAT

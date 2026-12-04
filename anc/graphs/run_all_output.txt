@@ -12,6 +12,17 @@ K1K3K2_F015_e15_edge_sym.jsonl: OK
 K1K3K2_F015_e23_edge_sym.jsonl: OK
 K1K3K2_F015_e02_edge_sym.jsonl: OK
 K1K3K2_F015_e01_edge_sym_merged.jsonl: OK
+C13bar_F02_e02_edge_casehead_sub0.jsonl: OK
+C13bar_F03_e03_edge_casehead_sub0.jsonl: OK
+C13bar_F04_e04_edge_casehead_sub0.jsonl: OK
+C13bar_F05_e05_edge_casehead_sub0.jsonl: OK
+C13bar_F06_e06_edge_casehead_sub0.jsonl: OK
+C15bar_F02_e02_edge_casehead_sub0.jsonl: OK
+C15bar_F03_e03_edge_casehead_sub0.jsonl: OK
+C15bar_F04_e04_edge_casehead_sub0.jsonl: OK
+C15bar_F05_e05_edge_casehead_sub0.jsonl: OK
+C15bar_F06_e06_edge_casehead_sub0.jsonl: OK
+C15bar_F07_e07_edge_casehead_sub0.jsonl: OK
 C5_F03_e03_edge.jsonl: OK
 G5_F01_e01_edge.jsonl: OK
 G5_F04_e04_edge.jsonl: OK
@@ -50,7 +61,7 @@ K5pend_F12_e12_edge.jsonl: OK
 SUMMARY: 129 certificates re-verified (identity in sympy; independent exact LP optimum == L for all 129); 25 bipartite, non-bipartite by number of cuts {1: 100, 2: 4}; 10 gap graphs skipped.
   L(G) recomputed for all 139 graphs: sympy (defining equation sum sqrt(1-c/r) = 1) == Fraction value in the json.
   lower bound: flattening (no input) for 78, grouping with exact rectangular exponents (H13) for 51 of the certified graphs.
-  time 15.3 s
+  time 14.0 s
 == conjK: Conjecture K fails on CAT(0) configurations
    sum w d >= 28.946146252598; C(d) <= 1.998298369627 (exact); ratio >= 14.4853975225  ->  PASS (K violated)  (excess >= 3.5398e-02)
 ALL PASS
@@ -65,6 +76,10 @@ RESULT: Conjecture K for C7bar PROVED (computer-assisted, rigorous)
 RESULT: Conjecture K for C9bar PROVED (computer-assisted, rigorous)
    orbit [(0, 5), (0, 6), (1, 6), (1, 7), (2, 7), (2, 8), (3, 8), (3, 9), (4, 9), (4, 10), (5, 10)]: covered by C11bar_F05_e05_edge_casehead_sub0.jsonl
 RESULT: Conjecture K for C11bar PROVED (computer-assisted, rigorous)
+   orbit [(0, 6), (0, 7), (1, 7), (1, 8), (2, 8), (2, 9), (3, 9), (3, 10), (4, 10), (4, 11), (5, 11), (5, 12), (6, 12)]: covered by C13bar_F06_e06_edge_casehead_sub0.jsonl
+RESULT: Conjecture K for C13bar PROVED (computer-assisted, rigorous)
+   orbit [(0, 7), (0, 8), (1, 8), (1, 9), (2, 9), (2, 10), (3, 10), (3, 11), (4, 11), (4, 12), (5, 12), (5, 13), (6, 13), (6, 14), (7, 14)]: covered by C15bar_F07_e07_edge_casehead_sub0.jsonl
+RESULT: Conjecture K for C15bar PROVED (computer-assisted, rigorous)
    orbit [(2, 3), (2, 4), (3, 4)]: covered by K1K3K2_F015_e23_edge_sym.jsonl
 RESULT: Conjecture K for K1K3K2 PROVED (computer-assisted, rigorous)
 == cbar: independent checker (shares no code with r53_*.py)
@@ -76,6 +91,12 @@ AUDIT RESULT: all checks passed
 AUDIT RESULT: all checks passed
    orbit [(0, 4), (0, 7), (1, 5), (1, 8), (2, 6), (2, 9), (3, 7), (3, 10), (4, 8), (5, 9), (6, 10)]: covered by C11bar_F04_e04_edge_casehead_sub0.jsonl
    orbit [(0, 5), (0, 6), (1, 6), (1, 7), (2, 7), (2, 8), (3, 8), (3, 9), (4, 9), (4, 10), (5, 10)]: covered by C11bar_F05_e05_edge_casehead_sub0.jsonl
+AUDIT RESULT: all checks passed
+   orbit [(0, 5), (0, 8), (1, 6), (1, 9), (2, 7), (2, 10), (3, 8), (3, 11), (4, 9), (4, 12), (5, 10), (6, 11), (7, 12)]: covered by C13bar_F05_e05_edge_casehead_sub0.jsonl
+   orbit [(0, 6), (0, 7), (1, 7), (1, 8), (2, 8), (2, 9), (3, 9), (3, 10), (4, 10), (4, 11), (5, 11), (5, 12), (6, 12)]: covered by C13bar_F06_e06_edge_casehead_sub0.jsonl
+AUDIT RESULT: all checks passed
+   orbit [(0, 6), (0, 9), (1, 7), (1, 10), (2, 8), (2, 11), (3, 9), (3, 12), (4, 10), (4, 13), (5, 11), (5, 14), (6, 12), (7, 13), (8, 14)]: covered by C15bar_F06_e06_edge_casehead_sub0.jsonl
+   orbit [(0, 7), (0, 8), (1, 8), (1, 9), (2, 9), (2, 10), (3, 10), (3, 11), (4, 11), (4, 12), (5, 12), (5, 13), (6, 13), (6, 14), (7, 14)]: covered by C15bar_F07_e07_edge_casehead_sub0.jsonl
 AUDIT RESULT: all checks passed
    orbit [(1, 5)]: covered by K1K3K2_F015_e15_edge_sym.jsonl
    orbit [(2, 3), (2, 4), (3, 4)]: covered by K1K3K2_F015_e23_edge_sym.jsonl

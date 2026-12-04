@@ -8,7 +8,7 @@ Checks:
  1. (if TARGET != QUOTIENT) QUOTIENT is obtained from TARGET by merging classes of false twins (non-adjacent
     vertices with equal neighbourhoods), weights adding; and L(QUOTIENT) = L(TARGET) (exact).  By the Twin Reduction
     (Twin Reduction) K for QUOTIENT implies K for TARGET. All certificates shipped here have TARGET = QUOTIENT.
- 2. Every edge orbit of Aut(QUOTIENT) (weighted automorphisms, brute force) has a representative e* for which one of
+ 2. Every edge orbit of Aut(QUOTIENT) (weighted automorphisms, by backtracking) has a representative e* for which one of
     the files certifies the case 'e* is a longest edge, d(e*) = 1' (cap = edge, enorm = e*), and that file passes the
     independent verifier r53_verify.py.  Together with scaling and the trivial case 'all edges have length 0', this
     covers every configuration.
@@ -42,9 +42,20 @@ def quotient(n, W, classes):
 
 
 def autos(n, W):
-    Wn = {k: v for k, v in W.items() if v}
-    return [p for p in itertools.permutations(range(n))
-            if all(Wn.get(tuple(sorted((p[u], p[v]))), 0) == w for (u, v), w in Wn.items())]
+    """all weight-preserving permutations p (W(p(u), p(v)) = W(u, v) for all pairs), by backtracking: the image of
+    vertex k is chosen after those of 0..k-1, consistently with all pairs among them (brute force over n! permutations
+    is infeasible for n = 13)."""
+    def w(u, v): return W.get((min(u, v), max(u, v)), 0)
+    out = []
+    def extend(p):
+        k = len(p)
+        if k == n: out.append(tuple(p)); return
+        for c in range(n):
+            if c in p: continue
+            if all(w(k, i) == w(c, p[i]) for i in range(k)):
+                extend(p + [c])
+    extend([])
+    return out
 
 
 def main():

@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """
 check_independent.py -- packaged copy of the independent audit checker r63c_check.py.
-Only change: the graph table also contains C7bar (and, where listed below, the small graphs of box6/);
-the checking logic is unchanged.  Select the graph with the environment variable R63_GRAPH.
+Only changes: the graph table and the dihedral-group report also cover C7bar, C13bar and C15bar (and the graph table, where
+listed below, the small graphs of box6/); the checking logic is unchanged.  Select the graph with the environment
+variable R63_GRAPH.
 """
 """
 r63c_check.py -- independent audit checker for R53 certificates, extended to C11bar (R63c; env R63_GRAPH,
@@ -82,6 +83,14 @@ elif GRAPH == 'C11bar':
     # complement of the 11-cycle: i ~ j iff the cyclic distance min(|i-j|, 11-|i-j|) is 2, 3, 4 or 5
     N_PTS = 11
     EDGES = {(i, j): 1 for i in range(11) for j in range(i + 1, 11) if min(j - i, 11 - (j - i)) in (2, 3, 4, 5)}
+elif GRAPH == 'C13bar':
+    # complement of the 13-cycle: i ~ j iff the cyclic distance min(|i-j|, 13-|i-j|) is 2, 3, 4, 5 or 6
+    N_PTS = 13
+    EDGES = {(i, j): 1 for i in range(13) for j in range(i + 1, 13) if min(j - i, 13 - (j - i)) in (2, 3, 4, 5, 6)}
+elif GRAPH == 'C15bar':
+    # complement of the 15-cycle: i ~ j iff the cyclic distance min(|i-j|, 15-|i-j|) is 2, ..., 7
+    N_PTS = 15
+    EDGES = {(i, j): 1 for i in range(15) for j in range(i + 1, 15) if min(j - i, 15 - (j - i)) in (2, 3, 4, 5, 6, 7)}
 else:
     raise SystemExit('unknown graph')
 PAIRS = [(i, j) for i in range(N_PTS) for j in range(i + 1, N_PTS)]
@@ -368,7 +377,7 @@ def main():
         if e in seen: continue
         o = sorted({tuple(sorted((p[e[0]], p[e[1]]))) for p in AUT}); seen |= set(o); orbits.append(o)
     print("edge orbits:", orbits)
-    if GRAPH in ('C7bar', 'C9bar', 'C11bar'):
+    if GRAPH in ('C7bar', 'C9bar', 'C11bar', 'C13bar', 'C15bar'):
         nn = N_PTS
         print("   cyclic distances per orbit:", [sorted({min(v - u, nn - (v - u)) for u, v in o}) for o in orbits],
               "; |Aut| = %d = |D%d|:" % (2 * nn, nn), len(AUT) == 2 * nn,

@@ -31,10 +31,12 @@ cd "$WORK"
 "$PY" "$HERE/cbar/r53_assemble.py" C7bar C7bar C7bar_*.jsonl | tail -2
 "$PY" "$HERE/cbar/r53_assemble.py" C9bar C9bar C9bar_*.jsonl | tail -2
 "$PY" "$HERE/cbar/r53_assemble.py" C11bar C11bar C11bar_*.jsonl | tail -2
+"$PY" "$HERE/cbar/r53_assemble.py" C13bar C13bar C13bar_*.jsonl | tail -2
+"$PY" "$HERE/cbar/r53_assemble.py" C15bar C15bar C15bar_*.jsonl | tail -2
 "$PY" "$HERE/cbar/r53_assemble.py" K1K3K2 K1K3K2 K1K3K2_*.jsonl | tail -2
 
 echo "== cbar: independent checker (shares no code with r53_*.py)"
-for g in C7bar C9bar C11bar; do
+for g in C7bar C9bar C11bar C13bar C15bar; do
   R63_GRAPH=$g "$PY" "$HERE/cbar/independent/check_independent.py" ${g}_*.jsonl | tail -3
 done
 if [ "${1:-}" != "quick" ]; then

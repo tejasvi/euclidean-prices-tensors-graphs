@@ -16,8 +16,8 @@ Terminology
   The scripts print "Conjecture K for G PROVED". Here "Conjecture K for G" means
   the inequality  sum_{e in E(G)} d(e) <= L(G) C(d)  for every configuration of
   V(G) in a CAT(0) space, where C(d) = 2 max_lambda sum_{u,v} lambda_u lambda_v d(u,v).
-  For the graphs of box6/ and for C7bar, C9bar, C11bar the certificates prove it for
-  all Ptolemaic pseudometrics.
+  For the graphs of box6/ and for C7bar, C9bar, C11bar, C13bar, C15bar the certificates
+  prove it for all Ptolemaic pseudometrics.
   The certificate files are xz-compressed. run_all.sh decompresses them into a
   scratch directory, checks their SHA-256 sums against SHA256SUMS_uncompressed.txt,
   and runs every verifier.
@@ -68,8 +68,8 @@ box6/      Box certificates for the remaining connected graphs on <= 6 vertices:
   these nine graphs the Ptolemy relaxation already equals L.
   run_box6.sh runs both verifiers; recorded output in run_box6_output.txt.
 
-cbar/      Box certificates for the odd-cycle complements C7bar, C9bar, C11bar
-           and for K1v(K3+K2), with two verifiers.
+cbar/      Box certificates for the odd-cycle complements C7bar, C9bar, C11bar,
+           C13bar, C15bar and for K1v(K3+K2), with two verifiers.
   r53_verify.py     Verifier for one certificate file. (It reads the graph of a
                     small certificate from the copy of r13_certificates.json kept next to it.)
                     - header: graph, frame, normalised longest edge e*, root box
@@ -80,14 +80,16 @@ cbar/      Box certificates for the odd-cycle complements C7bar, C9bar, C11bar
                       McCormick bounds, Ptolemy difference form, Berg-Nikolaev, book);
                       then the weak-duality bound <= 0 is checked in exact arithmetic.
   r53_assemble.py   Runs r53_verify.py on every file of a graph and checks that every
-                    edge orbit of the automorphism group is covered by one file. That
-                    file certifies the case "e* is a longest edge, d(e*) = 1".
+                    edge orbit of the automorphism group (computed by backtracking)
+                    is covered by one file. That file certifies the case "e* is a
+                    longest edge, d(e*) = 1".
   independent/check_independent.py
                     A second checker written from the definitions only. It shares no
                     code with r53_*.py: own automorphisms, own L(G), own row
                     derivations, own tiling check.
-                    It covers C7bar, C9bar, C11bar, K1K3K2 and the nine graphs of
-                    box6/ (selected with the environment variable R63_GRAPH).
+                    It covers C7bar, C9bar, C11bar, C13bar, C15bar, K1K3K2 and the
+                    nine graphs of box6/ (selected with the environment variable
+                    R63_GRAPH).
                     (r63_check.py, r63_check_graph.py and r63c_check.py are the
                     original audit versions.)
   Notes on the file format. The bounds d(e) <= 1 for edges e and d(e*) = 1 are
@@ -100,6 +102,8 @@ cbar/      Box certificates for the odd-cycle complements C7bar, C9bar, C11bar
       C7bar  : 2 files, 119 leaves   (L = 81/8)
       C9bar  : 3 files, 737 leaves   (L = 363/20)
       C11bar : 4 files, 1495 leaves  (L = 169/6)
+      C13bar : 5 files, 2906 leaves  (L = 1125/28)
+      C15bar : 6 files, 11764 leaves (L = 867/16)
       K1K3K2 : 4 files, 39417 leaves (L = 49/8)
 
 conjK/     The CAT(0) counterexample to Conjecture K for G = K1v(K4+K2) (L = 169/20).
@@ -149,20 +153,24 @@ certified bound is exactly 0, and the number of leaves that use a difference row
   C7bar                                             2      119        40         0
   C9bar                                             3      737        72        50
   C11bar                                            4     1495       104       531
+  C13bar                                            5     2906       150      1394
+  C15bar                                            6    11764       185      8423
 
   By orbit, in the order of the cyclic distance 2, 3, ... of the normalized edge,
-  the trees have 46 and 73 leaves for C7bar; 157, 248 and 332 for C9bar; and
-  189, 321, 440 and 545 for C11bar.
+  the trees have 46 and 73 leaves for C7bar; 157, 248 and 332 for C9bar;
+  189, 321, 440 and 545 for C11bar; 220, 412, 595, 758 and 921 for C13bar; and
+  750, 2192, 2504, 1814, 2318 and 2186 for C15bar.
 
   A few leaves contain no pseudometric and carry no certificate: one each for C5
   with a pendant edge and for the triangle with a pendant path of length 3, 22
-  for K5 with a pendant edge, and 126 for K1v(K3+K2). For K1v(K3+K2) the
-  Berg-Nikolaev rows occur in between 3% and 23% of the leaves of each tree, and
-  book rows in a similar proportion.
+  for K5 with a pendant edge, 126 for K1v(K3+K2), 5 for C13bar and 282 for
+  C15bar. For K1v(K3+K2) the Berg-Nikolaev rows occur in between 3% and 23% of
+  the leaves of each tree, and book rows in a similar proportion.
 
 Running times. The searches that produced the box certificates took at most a
 few CPU-minutes per graph for the first nine graphs of the table, except K5 with
 a pendant edge (about 50 CPU-minutes). They took about 8 CPU-hours for
-K1v(K3+K2) and roughly 30 CPU-hours for C11bar. Checking all certificates of the
-section with both verifiers takes a few CPU-minutes; run_all_output.txt records
-a complete run of all checks.
+K1v(K3+K2), roughly 30 CPU-hours for C11bar, roughly 60 CPU-hours for C13bar
+and roughly 350 CPU-hours for C15bar. Checking all certificates of the section
+with both verifiers takes about 50 minutes on 8 cores; run_all_output.txt
+records a complete run of all checks.

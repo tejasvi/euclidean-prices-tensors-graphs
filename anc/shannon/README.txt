@@ -41,6 +41,17 @@ iff every two of them differ by +-n in some coordinate.  (Multiply by n^{-1} for
                          symmetry breaking); logs/c7bar_4d/xcheck_nosym_*.txt, logs/c9bar_4d/xq9_*.out
      src/e2e17.py, src/e2e16q9.py  end-to-end runs of the whole reduction on known 17-sets (q = 7) and 16-sets (q = 9)
    Drivers as used: src/run_c9b.sh, src/gen_missing.py, src/bucket2.py (q = 9).
+     src/gen_c9_mats.py  first q = 9 generation round: cntcanonq 9 68 for the pairs in order, stopped after the first 169
+                         pairs (log logs/c9bar_4d/summary.txt); src/run_c9b.sh phase 1 generated the other 461
+                         (gen2_done.txt).
+   data/c9_classes.json the 35 classes of the 495 q = 9 profiles (sum 17, window sums <= 8), in the order used by the q = 9
+                        runs: entry i = [lexicographically least profile of class i, F = sum_j a_j a_{j+4}], sorted by F
+                        descending.  Pair (i, j), i <= j, has row sums entry i and column sums entry j.  Read by
+                        src/gen_missing.py and src/bucket2.py (as out18m/c9_classes.json); the Lean hypothesis Search4D_q9
+                        uses the same list.
+   Re-check (2026-12-03): cntcanonE.c and cntcanonq.c, rebuilt from these sources, reproduce all 10 q = 7 and all 630
+   q = 9 matrix lists byte for byte (the 188 empty q = 9 pairs are empty), and the lines of the 646 q = 9 solver chunks
+   are exactly these matrices.
 
 5. Five dimensions: Zhu's box B(4,4,4,4,4) is not good (Theorem 9.3)
    src/goodbox_mu2.py   SAT encoding of conditions (i),(ii) with the lex-minimal class normalisation:
@@ -59,7 +70,7 @@ iff every two of them differ by +-n in some coordinate.  (Multiply by n^{-1} for
      Tools: CaDiCaL 3.1.0 (github.com/arminbiere/cadical, commit e4d9bd9), cake_lpr (github.com/tanyongkiam/cake_lpr,
      commit 033aad5; sources checked against its cake_lpr.sha256).  Scripts: src/lrat_task.sh, src/drat_one.sh,
      src/verify_driver.py; logs in logs/verification_20261202/.
-     The first 32 formulas (the 31 cases and one subcase) were certified by src/drat_one.sh in a pilot
+     The 32 pilot formulas (the 31 cases and subcase 429032237535) were certified by src/drat_one.sh in a pilot
      (logs/verification_20261202/pilot_results.txt).  Its one SOLVE-rc=124 line is a pilot timeout of a subcase that the
      driver later certified (results.txt), and its WHOLE-DONE line only marks the end of the 31 cases: 32 + 39 = 71.
      In logs/verification_20261202/FINAL.txt the coC7 count (800000) is a summarizer artifact of the driver; the 40 KEY R
