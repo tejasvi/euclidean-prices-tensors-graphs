@@ -9,8 +9,11 @@ Requirements
   than r51_verify_integer.py use only the standard library. census6/ and
   conjK/r51_verify_integer.py need sympy. cbar/independent/check_independent.py
   needs numpy and runs up to 8 worker processes (multiprocessing.Pool(8)).
+  petersen/a2_L_bruteforce.py and petersen/a5_bridged_cubic_L.py need numpy; the
+  other petersen/ scripts use only the standard library.
   Every verifier exits with status 1 if any check fails, and run_all.sh stops at
-  the first failure.
+  the first failure. The exceptions are petersen/a1, a2 and a4, which print their
+  checks; run_all.sh tests their printed results and stops if one is missing.
 
 Terminology
   The scripts print "Conjecture K for G PROVED". Here "Conjecture K for G" means
@@ -67,6 +70,33 @@ box6/      Box certificates for the remaining connected graphs on <= 6 vertices:
   difference form occurs in 1 leaf (bowtiepend) and 20 leaves (K5pend). So for
   these nine graphs the Ptolemy relaxation already equals L.
   run_box6.sh runs both verifiers; recorded output in run_box6_output.txt.
+
+petersen/  Exact checks for the line graph of the Petersen graph (Proposition on Lambda(P) in the
+           subsection "Random graphs and clique decompositions") and for two claims of the open
+           problems section.  Exact arithmetic; a2 and a5 enumerate with numpy integers and evaluate
+           omega exactly with Fraction.
+  a1_structure_exact.py   structure of Lambda(P): 15 vertices, 30 edges, 4-regular, the 10 stars as
+                          its triangles, the distance classes; the 120 triangle equalities of the proof
+                          have rank 60 and the unique solution 3/8; the 15 bowtie pairs; Ptolemy at the
+                          forced values fails (9/16 > 9/32); Lambda(P) is not properly 3-colourable.
+  a2_L_bruteforce.py      L(Lambda(P)) = 64/3 by enumeration of all 3^15 maps V -> {1,2,3}, attained
+                          only at the permutations of the weights (12,8,8); next value 169/8;
+                          maxcut(Lambda(P)) = 20.  About 10 s.
+  a4_spn_certificate.py   J - 2D' = (3/4)P for the metric d' of the proof (3/4 on edges and on pairs
+                          at distance 3, 3/8 at distance 2), where P = 4E is 4 times the projection E
+                          onto the eigenspace of -2 (called Pi in the paper), so J - 2D' = 3E is
+                          positive semidefinite; also an exact certificate that J - 2D = (3/4)(P + A_3)
+                          is a positive semidefinite plus a nonnegative matrix for the metric D with 3/8
+                          on all non-edges, and the odd girth 5 of the auxiliary graph of the triangle
+                          equalities.
+  a5_bridged_cubic_L.py   L(Lambda(X)) = 64/3 for the other cubic graph of class two on ten vertices
+                          (two copies of K4 with one edge subdivided, joined by an edge between the two
+                          subdivision vertices), attained only at the permutations of (12,8,8); next
+                          value 169/8.  About 10 s.  Exits 1 if a value differs.
+  a6_johnson_j73.py       J(7,3): no map to three classes gives all 21 pair cliques the profile (2,2,1)
+                          (class 3 must be a Fano plane, fixed up to symmetry; exhaustive search over
+                          the rest), and kappa_m(J(7,3)) = 525/4 via the metric 5/8, 5/12 with
+                          J - 2D = (5/2) times a projection.  Exits 1 if a check fails.
 
 cbar/      Box certificates for the odd-cycle complements C7bar, C9bar, C11bar,
            C13bar, C15bar and for K1v(K3+K2), with two verifiers.
@@ -172,5 +202,6 @@ few CPU-minutes per graph for the first nine graphs of the table, except K5 with
 a pendant edge (about 50 CPU-minutes). They took about 8 CPU-hours for
 K1v(K3+K2), roughly 30 CPU-hours for C11bar, roughly 60 CPU-hours for C13bar
 and roughly 350 CPU-hours for C15bar. Checking all certificates of the section
-with both verifiers takes about 50 minutes on 8 cores; run_all_output.txt
-records a complete run of all checks.
+with both verifiers takes about 50 minutes on 8 cores. run_all.sh runs the
+checks one after another; the complete run recorded in run_all_output.txt took
+about 70 minutes.

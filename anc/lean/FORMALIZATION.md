@@ -1,11 +1,13 @@
-# Formalization inventory: *Euclidean prices for tensors and graphs* (v2)
+# Formalization inventory: *Euclidean prices for tensors and graphs* (v2, v3)
 
 This document lists what the Lean 4 development proves, in the numbering of version 2 of the
-paper:
+paper.  Version 3 keeps every number of version 2 and adds material that is not formalized (§5).
+The document lists:
 1. the paper-to-Lean key;
 2. the named hypotheses;
 3. every difference in form between a Lean statement and the paper's;
-4. what is not formalized.
+4. what is not formalized;
+5. the additions of version 3, which are not formalized.
 
 Building and checking are described in `README.md`.  Lean names are given relative to the
 namespace `CapsetPaper`, and file paths relative to `CapsetPaper/`.
@@ -394,3 +396,19 @@ Conventions that apply throughout:
 
   They enter only through the hypotheses `ConeCert`, `Search4D` and `B45Unsat` (§2).
 * **Theorem 8.3**, which is H14 and assumed by design.
+
+## 5. Version 3 additions (not formalized)
+
+Version 3 of the paper adds the following, none of which is formalized in this package:
+* **Section 8.6** ("Random graphs and clique decompositions"): Lemma 8.16 (clique covers),
+  Proposition 8.17 (dense random graphs), Theorem 8.18 (prices of negative type and the semidefinite
+  relaxation), Remark 8.19 (expanders), Proposition 8.20 (rainbow decompositions), Corollary 8.21
+  with its examples (Paley graphs of square order, Latin square graphs, line graphs, Johnson graphs
+  J(v,3)), and Proposition 8.22 (the line graph of the Petersen graph).  The finite checks for
+  Proposition 8.22, and for two claims of §10.2, are in the ancillary directory `graphs/petersen/`.
+* **The new prose of §10.2** (two open questions).
+* **The footnote to Remark 9.8**, which quotes a published bound on independent subgroups
+  (Guruswami and Riazanov, ISIT 2021, Theorem 1).
+
+The Lean statements, proofs and checks of this package are unchanged from its version 2; only this
+document differs.

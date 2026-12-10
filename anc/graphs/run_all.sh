@@ -26,6 +26,21 @@ echo "== census6: metric certificates (connected graphs on 4-6 vertices)"
 echo "== conjK: Conjecture K fails on CAT(0) configurations"
 (cd "$HERE/conjK" && "$PY" r51_counterexample.py | tail -2 && "$PY" r51_verify_integer.py | tail -2 && "$PY" ptolemy_witness_K1K3K2.py | tail -2)
 
+echo "== petersen: line graph of the Petersen graph, and two open-problem claims (exact)"
+pcheck() {  # run a script, print its output, and require each expected line
+  local script="$1"; shift
+  local out; out="$(cd "$HERE/petersen" && "$PY" "$script")"
+  printf '%s\n' "$out"
+  for pat in "$@"; do
+    printf '%s\n' "$out" | grep -qF -- "$pat" || { echo "petersen: missing expected line in $script: $pat"; exit 1; }
+  done
+}
+pcheck a1_structure_exact.py "triangle rows only = 60" "9/16 <= 9/32 ? False" "properly 3-colourable (P 3-edge-colourable)? False"
+pcheck a2_L_bruteforce.py "L(L(P)) = 64/3" "(= maxcut): 20" "('64/3', (8, 8, 12)), ('169/8'"
+pcheck a4_spn_certificate.py "J - 2D == (3/4)(P + A_3): True" "proof (so J - 2D' = 3E is PSD): True" "3P*(A+2I) == 0 : True"
+pcheck a5_bridged_cubic_L.py "expected values (64/3 at the permutations of (12,8,8), next 169/8): True"
+pcheck a6_johnson_j73.py "class 3 = a fixed Fano plane: 0" "kappa_m(J(7,3)) = 525/4 certified: True"
+
 echo "== cbar: odd-cycle complements and K1v(K3+K2), verifier r53_verify.py"
 cd "$WORK"
 "$PY" "$HERE/cbar/r53_assemble.py" C7bar C7bar C7bar_*.jsonl | tail -2
