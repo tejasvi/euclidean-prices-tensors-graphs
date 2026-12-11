@@ -71,6 +71,9 @@ elab "#audit_exact " s:ident t:ident : command => liftTermElabM do
 #audit_exact CapsetPaper.PartI.TheoremB CapsetPaper.PartI.theoremB
 #audit_exact CapsetPaper.PartI.Thm4_6 CapsetPaper.PartI.thm4_6
 #audit_exact CapsetPaper.PartII.Conj_10_3_evidence CapsetPaper.PartII.conj_10_3_evidence
+#audit_exact CapsetPaper.PartII.Corollary_8_24_kappaP CapsetPaper.PartII.corollary_8_24_kappaP
+#audit_exact CapsetPaper.PartII.Corollary_8_24_tau_iff CapsetPaper.PartII.corollary_8_24_tau_iff
+#audit_exact CapsetPaper.PartII.Corollary_8_24_tau_lt CapsetPaper.PartII.corollary_8_24_tau_lt
 #audit_exact CapsetPaper.PartII.Corollary_8_7 CapsetPaper.corollary_8_7
 #audit_exact CapsetPaper.PartII.Lemma_8_13 CapsetPaper.PartII.lemma_8_13
 #audit_exact CapsetPaper.PartII.Lemma_8_5 CapsetPaper.PartII.lemma_8_5
@@ -86,6 +89,9 @@ elab "#audit_exact " s:ident t:ident : command => liftTermElabM do
 #audit_exact CapsetPaper.PartII.Theorem_8_11_ii CapsetPaper.PartII.theorem_8_11_ii
 #audit_exact CapsetPaper.PartII.Theorem_8_11_iii CapsetPaper.theorem_8_11_iii
 #audit_exact CapsetPaper.PartII.Theorem_8_14 CapsetPaper.PartII.theorem_8_14
+#audit_exact CapsetPaper.PartII.Theorem_8_23_chain CapsetPaper.PartII.theorem_8_23_chain
+#audit_exact CapsetPaper.PartII.Theorem_8_23_equiv CapsetPaper.PartII.theorem_8_23_equiv
+#audit_exact CapsetPaper.PartII.Theorem_8_23_gap CapsetPaper.PartII.theorem_8_23_gap
 #audit_exact CapsetPaper.PartII.Theorem_8_6_i CapsetPaper.PartII.theorem_8_6_i
 #audit_exact CapsetPaper.PartII.Theorem_8_6_ii CapsetPaper.theorem_8_6_ii
 #audit_exact CapsetPaper.Shannon.Cor_9_4 CapsetPaper.Shannon.cor_9_4
@@ -166,6 +172,9 @@ elab "#audit_exact " s:ident t:ident : command => liftTermElabM do
 #print axioms CapsetPaper.PartI.theoremB
 #print axioms CapsetPaper.PartI.thm4_6
 #print axioms CapsetPaper.PartII.conj_10_3_evidence
+#print axioms CapsetPaper.PartII.corollary_8_24_kappaP
+#print axioms CapsetPaper.PartII.corollary_8_24_tau_iff
+#print axioms CapsetPaper.PartII.corollary_8_24_tau_lt
 #print axioms CapsetPaper.corollary_8_7
 #print axioms CapsetPaper.PartII.lemma_8_13
 #print axioms CapsetPaper.PartII.lemma_8_5
@@ -181,6 +190,9 @@ elab "#audit_exact " s:ident t:ident : command => liftTermElabM do
 #print axioms CapsetPaper.PartII.theorem_8_11_ii
 #print axioms CapsetPaper.theorem_8_11_iii
 #print axioms CapsetPaper.PartII.theorem_8_14
+#print axioms CapsetPaper.PartII.theorem_8_23_chain
+#print axioms CapsetPaper.PartII.theorem_8_23_equiv
+#print axioms CapsetPaper.PartII.theorem_8_23_gap
 #print axioms CapsetPaper.PartII.theorem_8_6_i
 #print axioms CapsetPaper.theorem_8_6_ii
 #print axioms CapsetPaper.Shannon.cor_9_4

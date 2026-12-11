@@ -31,3 +31,5 @@ a74715d0e94cc8fcf360649e8201c2a502115d8c4dcdef2bf0532ef0b3f4c9f6  CapsetPaper/Pa
 fcf3d50396d8e1e4bdd0b1e84aa490663416d77cb09697c042eaa2f0d0d46f85  CapsetPaper/CompHyp/ConeCert.lean
 ee5eab12e04163864a9940d94d5f6e87d2e44fb7848324ab6f6dd1523d619d44  CapsetPaper/PartII/Conj103.lean
 fd990a86330d79ccb3761720bcfb5cedf08ff6a4f80250fd665ccebc89bab96a  CapsetPaper/PartII/PropLStatement.lean
+# added in version 4 of the paper (Theorem 8.23 and Corollary 8.24)
+5e5112f1353874c205e1bdceb501f6cf9e4f2482577d196b798af822acaf6f1a  CapsetPaper/PartII/Colour/Statements.lean

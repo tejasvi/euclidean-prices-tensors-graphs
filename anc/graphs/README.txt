@@ -98,6 +98,19 @@ petersen/  Exact checks for the line graph of the Petersen graph (Proposition on
                           the rest), and kappa_m(J(7,3)) = 525/4 via the metric 5/8, 5/12 with
                           J - 2D = (5/2) times a projection.  Exits 1 if a check fails.
 
+colour/    Checks for the subsection on triangle decompositions and 3-colourability (end of the
+           subsection "Random graphs and clique decompositions").  Standard library only, exact
+           arithmetic; README_colour.txt describes both scripts.
+  verify_colour.py        the computer-search claim at the end of the subsection: for the Petersen
+                          graph, the two Blanusa snarks, the flower snarks J5, J7, J9 and the bridged
+                          10-vertex graph (exactly these seven), each stored graph is isomorphic to
+                          the graph built from its definition (backtracking; |Aut| also checked), is
+                          cubic and not 3-edge-colourable, and the stored map (colour_maps.json) has
+                          weights (n+2, n-2, n-2) on the line graph.  Exits 1 if a check fails.
+  verify_uniform_gap_constants.py   the numerical constants in the proof of the uniform-gap
+                          proposition (gap 10^-6), in exact rational arithmetic.  Exits nonzero
+                          if a check fails.
+
 cbar/      Box certificates for the odd-cycle complements C7bar, C9bar, C11bar,
            C13bar, C15bar and for K1v(K3+K2), with two verifiers.
   r53_verify.py     Verifier for one certificate file. (It reads the graph of a
@@ -204,4 +217,4 @@ K1v(K3+K2), roughly 30 CPU-hours for C11bar, roughly 60 CPU-hours for C13bar
 and roughly 350 CPU-hours for C15bar. Checking all certificates of the section
 with both verifiers takes about 50 minutes on 8 cores. run_all.sh runs the
 checks one after another; the complete run recorded in run_all_output.txt took
-about 70 minutes.
+about 80 minutes.

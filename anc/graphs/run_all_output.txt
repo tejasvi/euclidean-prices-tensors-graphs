@@ -61,7 +61,7 @@ K5pend_F12_e12_edge.jsonl: OK
 SUMMARY: 129 certificates re-verified (identity in sympy; independent exact LP optimum == L for all 129); 25 bipartite, non-bipartite by number of cuts {1: 100, 2: 4}; 10 gap graphs skipped.
   L(G) recomputed for all 139 graphs: sympy (defining equation sum sqrt(1-c/r) = 1) == Fraction value in the json.
   lower bound: flattening (no input) for 78, grouping with exact rectangular exponents (H13) for 51 of the certified graphs.
-  time 15.5 s
+  time 20.6 s
 == conjK: Conjecture K fails on CAT(0) configurations
    sum w d >= 28.946146252598; C(d) <= 1.998298369627 (exact); ratio >= 14.4853975225  ->  PASS (K violated)  (excess >= 3.5398e-02)
 ALL PASS
@@ -110,6 +110,25 @@ maps giving every pair clique of J(7,3) the profile (2,2,1), class 3 = a fixed F
 d is a metric: True ; (J-2D)^2 = c(J-2D) with c = 5/2 (so J-2D is PSD, rank 14 )
 number of edges: 210 ; edge sum of d = 525/4
 kappa_m(J(7,3)) = 525/4 certified: True
+== colour: triangle decompositions and 3-colourability (exact)
+Petersen     n=10  definition=yes  |Aut|=120  pentagons= 12  bad vertices=2  weights=[8, 8, 12]  omega=64/3  PASS
+Blanusa-aut4 n=18  definition=yes  |Aut|=  4  pentagons= 10  bad vertices=2  weights=[16, 16, 20]  omega=196/5  PASS
+Blanusa-aut8 n=18  definition=yes  |Aut|=  8  pentagons=  8  bad vertices=2  weights=[16, 16, 20]  omega=196/5  PASS
+J5           n=20  definition=yes  |Aut|= 20  pentagons=  1  bad vertices=2  weights=[18, 18, 22]  omega=961/22  PASS
+J7           n=28  definition=yes  |Aut|= 28  pentagons=  0  bad vertices=2  weights=[26, 26, 30]  omega=1849/30  PASS
+J9           n=36  definition=yes  |Aut|= 36  pentagons=  0  bad vertices=2  weights=[34, 34, 38]  omega=3025/38  PASS
+bridged10    n=10  definition=yes  |Aut|= 32  pentagons=  4  bad vertices=2  weights=[8, 8, 12]  omega=64/3  PASS
+ALL CHECKS PASSED
+K<0.141                                                 True
+eta<0.0021                                              True
+b<0.0014                                                True
+two small entries impossible: 4K < 1-(4/3)eta           True
+no row with all entries >= 1-2K: 3(1-2K) > 2+b          True
+g<0.212                                                 True
+2*0.212 < 3/4 - eta                                     True
+unique nearest point: 2g < 3/4 - eta                    True
+K = 0.1400586897837037  g = 0.21008803467555556  eta = 0.002000333333333333  rho = 0.0010006666666666666
+ALL CONSTANT CHECKS PASS (eps < 1e-6)
 == cbar: odd-cycle complements and K1v(K3+K2), verifier r53_verify.py
    orbit [(0, 3), (0, 4), (1, 4), (1, 5), (2, 5), (2, 6), (3, 6)]: covered by C7bar_F03_e03_edge.jsonl
 RESULT: Conjecture K for C7bar PROVED (computer-assisted, rigorous)

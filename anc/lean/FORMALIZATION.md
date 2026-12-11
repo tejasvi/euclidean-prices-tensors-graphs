@@ -1,13 +1,16 @@
-# Formalization inventory: *Euclidean prices for tensors and graphs* (v2, v3)
+# Formalization inventory: *Euclidean prices for tensors and graphs* (v2, v3, v4)
 
 This document lists what the Lean 4 development proves, in the numbering of version 2 of the
 paper.  Version 3 keeps every number of version 2 and adds material that is not formalized (§5).
+Version 4 keeps every number of version 3 and adds Theorem 8.23, Corollary 8.24 and Proposition 8.25;
+the first two are formalized (§1, §6), the third is not.
 The document lists:
 1. the paper-to-Lean key;
 2. the named hypotheses;
 3. every difference in form between a Lean statement and the paper's;
 4. what is not formalized;
-5. the additions of version 3, which are not formalized.
+5. the additions of version 3, which are not formalized;
+6. the additions of version 4: Theorem 8.23 and Corollary 8.24 are formalized, the rest is not.
 
 Building and checking are described in `README.md`.  Lean names are given relative to the
 namespace `CapsetPaper`, and file paths relative to `CapsetPaper/`.
@@ -16,8 +19,8 @@ namespace `CapsetPaper`, and file paths relative to `CapsetPaper/`.
 
 Each statement is a `def … : Prop` in a statement file, frozen before the proofs; its SHA-256 is in
 `tools/STATEMENT_HASHES.txt`.  A theorem proves it with exactly that type.  This is checked by
-`tools/axioms/TypeCheck.lean`: all 94 statements with a theorem, including the two added in
-version 2, report `AUDIT EXACT`; the 95th statement, Theorem 8.3, is H14.  The hypotheses column lists the premises of the statement: the
+`tools/axioms/TypeCheck.lean`: all 100 statements with a theorem, including the two added in
+version 2 and the six added in version 4, report `AUDIT EXACT`; the 101st statement, Theorem 8.3, is H14.  The hypotheses column lists the premises of the statement: the
 named hypotheses of §2 below, written `H1`–`H15`, and the computational hypotheses `ConeCert`,
 `Search4D` and `B45Unsat`.
 
@@ -84,6 +87,12 @@ become 8.11–8.15.  The Lean identifiers keep the version 1 numbers, so for exa
 | Theorem 8.15 | `PartII.Theorem_8_14` | `PartII.theorem_8_14` | — | `PartII/StarCAT0.lean` |
 | Proposition 10.4 | `PartII.Proposition_10_4` | `PartII.Maj.prop_10_4` | — | `PartII/Maj/Main.lean` |
 | Evidence for Conjecture 10.3 | `PartII.Conj_10_3_evidence` (`PartII/Conj103.lean`) | `PartII.conj_10_3_evidence`; also `PartII.Lm_eq_of_n` | H13 (lower bound), H14 (upper bound) | `PartII/Conj103.lean` |
+| Theorem 8.23, the chain `L ≤ κ ≤ κ_P ≤ κ_m ≤ 9t/4` | `PartII.Theorem_8_23_chain` (`PartII/Colour/Statements.lean`) | `PartII.theorem_8_23_chain` | — | `PartII/Colour/Main.lean` |
+| Theorem 8.23, the equivalence of (i)–(iv) | `PartII.Theorem_8_23_equiv` (`PartII/Colour/Statements.lean`) | `PartII.theorem_8_23_equiv` | — | `PartII/Colour/Main.lean` |
+| Theorem 8.23, the gap `1/(200t²)` | `PartII.Theorem_8_23_gap` (`PartII/Colour/Statements.lean`) | `PartII.theorem_8_23_gap` | — | `PartII/Colour/Gap.lean` |
+| Corollary 8.24, `κ_P(Λ(X))` | `PartII.Corollary_8_24_kappaP` (`PartII/Colour/Statements.lean`) | `PartII.corollary_8_24_kappaP` | — | `PartII/Colour/Cor.lean` |
+| Corollary 8.24, class two: `τ(Λ(X)) < 9n/4` | `PartII.Corollary_8_24_tau_lt` (`PartII/Colour/Statements.lean`) | `PartII.corollary_8_24_tau_lt` | H1, H5, H6, H14 | `PartII/Colour/Cor.lean` |
+| Corollary 8.24, `τ(Λ(X)) = 9n/4` iff `X` is 3-edge-colourable | `PartII.Corollary_8_24_tau_iff` (`PartII/Colour/Statements.lean`) | `PartII.corollary_8_24_tau_iff` | H1, H5, H6, H13, H14 | `PartII/Colour/Cor.lean` |
 
 * **Theorem C and Theorem 8.12** cover `m ∈ {3, 4, 5, 6, 7}`, that is, `C̄₇, C̄₉, C̄₁₁, C̄₁₃, C̄₁₅`,
   with `τ(C̄₁₃) = 1125/28` and `τ(C̄₁₅) = 867/16` new in version 2.
@@ -410,5 +419,29 @@ Version 3 of the paper adds the following, none of which is formalized in this p
 * **The footnote to Remark 9.8**, which quotes a published bound on independent subgroups
   (Guruswami and Riazanov, ISIT 2021, Theorem 1).
 
-The Lean statements, proofs and checks of this package are unchanged from its version 2; only this
-document differs.
+In package versions 2 and 2.1 the Lean statements, proofs and checks were those of version 2;
+version 2.1 changed only this document.
+
+## 6. Version 4 additions
+
+Version 4 of the paper ends Section 8.6 with three results on graphs whose edges split into
+triangles.  Package version 2.2 formalizes the first two:
+* **Theorem 8.23** (`PartII.Theorem_8_23_chain`, `PartII.Theorem_8_23_equiv`,
+  `PartII.Theorem_8_23_gap`): for a graph with a partition of its edges into `t` triangles,
+  `L ≤ κ ≤ κ_P ≤ κ_m ≤ 9t/4`; 3-colourability is equivalent to each of `L = 9t/4`, `κ = 9t/4` and
+  `κ_P = 9t/4`; and otherwise `κ_P ≤ 9t/4 − 1/(200t²)`.  No hypothesis.
+* **Corollary 8.24** (`PartII.Corollary_8_24_kappaP`, `_tau_lt`, `_tau_iff`): for a cubic graph `X`
+  with `n` vertices, the value of `κ_P(Λ(X))`; `τ(Λ(X)) < 9n/4` for `X` of class two, assuming
+  H1, H5, H6 and H14; and `τ(Λ(X)) = 9n/4` exactly when `X` is 3-edge-colourable, assuming also H13.
+
+The statements are in `PartII/Colour/Statements.lean` (frozen; SHA-256 in `tools/STATEMENT_HASHES.txt`);
+its docstrings quote the paper and record the differences in form: a triangle is given by its
+vertex set, and a partition of the edges into triangles is the structure
+`PartII.IsTriangleDecomposition` (every edge lies in exactly one member).  The proofs are in
+`PartII/Colour/` (`Basic`, `StepA`, `StepBC`, `Chain`, `Weights`, `Main`, `Gap`, `Cor`); they use the
+formalized Lemma 8.5 and Propositions 8.2 and 8.4 of the package.
+
+Not formalized: Proposition 8.25 (the uniform gap `10⁻⁶`), the remark after Theorem 8.23, the
+paragraphs after Corollary 8.24 and Proposition 8.25 (including the NP-completeness remark, which
+cites Holyer), and the rewritten prose of §8.6 and §10.2.  The finite checks quoted at the end of
+Section 8.6 are in the ancillary directory `graphs/colour/`.

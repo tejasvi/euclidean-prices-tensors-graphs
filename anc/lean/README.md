@@ -1,6 +1,15 @@
 # Lean formalization of *Euclidean prices for tensors and graphs*
 
-Version 2, 2026-12-04.  This document describes the Lean 4 development that accompanies the paper.
+Version 2.2, 2026-12-10.  This document describes the Lean 4 development that accompanies the paper.
+
+**Version 2.2** follows version 4 of the paper.  It adds the statements and proofs of Theorem 8.23 and
+Corollary 8.24 in `PartII/Colour/`: six frozen statements (`PartII.Theorem_8_23_chain`, `_equiv`, `_gap`,
+`PartII.Corollary_8_24_kappaP`, `_tau_lt`, `_tau_iff`) in `Colour/Statements.lean` and their proofs in eight
+modules, registered in the root module, the proof finder and the generators of `tools/axioms/`.  All other
+files are as in version 2 (version 2.1 changed only `FORMALIZATION.md`).  The new modules were compiled on top
+of the from-scratch build of version 2 described below (under 3 CPU-minutes in all), and the axiom and
+exact-type checks of §7 were rerun.  The other additions of versions 3 and 4 of the paper are not formalized
+(`FORMALIZATION.md` §5 and §6).
 
 **Version 2** follows version 2 of the paper.  Theorem 8.12 and Theorem C now include `C̄₁₃` and
 `C̄₁₅` (`τ(C̄₁₃) = 1125/28`, `τ(C̄₁₅) = 867/16`), from new box certificates that check each leaf in
@@ -60,7 +69,7 @@ from the pinned revisions.
 lake exe cache get                     # prebuilt Mathlib (recommended; the figures below exclude Mathlib)
 LEAN_NUM_THREADS=8 lake build CapsetPaper CapsetPaper.AllChecks
 lake build CapsetPaper.AllChecks 2>&1 | python3 tools/axioms/axiom_table.py   # table; exit 1 on any non-standard axiom
-lake env lean tools/axioms/TypeCheck.lean 2>&1 | grep 'AUDIT '   # exact-type check: 94 lines AUDIT EXACT
+lake env lean tools/axioms/TypeCheck.lean 2>&1 | grep 'AUDIT '   # exact-type check: 100 lines AUDIT EXACT
 tools/check_forbidden.sh               # no sorry/admit/axiom/native_decide/...
 tools/check_statements.sh              # statement files unchanged (tools/STATEMENT_HASHES.txt)
 tools/b45/check_b45_export.sh          # B45 export check (§5.2); prints CHECK PASSED: 71/71
@@ -86,7 +95,7 @@ own kernel theorem, which keeps each of their modules under 9 GB.
 * Memory (sampled once a minute): at most 105.5 GB resident in total at 8 jobs, in the first
   15 minutes, while the largest certificate modules of version 1 ran, and 75.0 GB at 16 jobs.  The
   largest single process used 18.4 GB.
-* All 114 lines of `AllChecks` are standard, and `tools/axioms/axiom_table.py` reports PASS.
+* All 120 lines of `AllChecks` are standard, and `tools/axioms/axiom_table.py` reports PASS.
 * On machines with less than 128 GB of memory, use `LEAN_NUM_THREADS=4` (about 60 GB).
 * The build directory takes about 12 GB.
 
@@ -94,7 +103,7 @@ Most of the time goes to the certificate modules of Part II: 2,758 generated dat
 (`PartII/Box/Data/`, `PartII/Data/`; among them 87 for `C̄₁₁`, 87 for `C̄₁₃`, 310 for `C̄₁₅` and
 2,061 for `K₁ ∨ (K₃ ⊔ K₂)`) plus the hand-written `PartII/Data/IdCertsUnion.lean`.  Their
 certificates are checked by `decide +kernel`.  The other modules are handwritten (about 190 files,
-41k lines); `CapsetPaper/` has 2,949 Lean files in all.
+41k lines, plus the nine files of `PartII/Colour/`); `CapsetPaper/` has 2,958 Lean files in all.
 
 `tools/` holds what is needed to reproduce the generated parts and to run the checks (see
 `tools/README.md`):
@@ -118,7 +127,7 @@ committed files byte for byte.
 | `Hyp/` | the hypotheses (H1)–(H12) (`PartI.lean`) and (H13)–(H15) (`PartII.lean`) |
 | `CompHyp/` | the computational hypotheses `ConeCert`, `Search4D`, `B45Unsat` |
 | `PartI/` | `Defs.lean`, `Statements.lean` (frozen); proofs in `PartI/Euclid/` and `PartI/Proof/` |
-| `PartII/` | `Defs.lean`, `Statements.lean`, `PropLStatement.lean`, `Conj103.lean` (frozen statements); proofs in `PartII/*.lean` and `PartII/Maj/` (polygon majorization); certificate data in `PartII/Data/`, `PartII/Box/Data/` |
+| `PartII/` | `Defs.lean`, `Statements.lean`, `PropLStatement.lean`, `Conj103.lean`, `Colour/Statements.lean` (frozen statements); proofs in `PartII/*.lean` and `PartII/Maj/` (polygon majorization); certificate data in `PartII/Data/`, `PartII/Box/Data/` |
 | `PartIII/` | `Defs.lean`, `Statements.lean`, `CountMatrix.lean`, `GoodboxCnf.lean`, `Dimacs.lean` (frozen); proofs in `PartIII/Proofs/` |
 | `Staircase.lean`, `TreeCriterion.lean`, `HarmonicMean.lean` | Stage 1: Lemma 6.1's staircase, the §7.3 criterion, the derivative range of Lemma 5.2 |
 | `Statements.lean` | index of all statements and hypotheses |
@@ -273,11 +282,11 @@ and comments use the numbers of version 2.
 ## 7. Axiom check and exact-type check
 
 Building `CapsetPaper.AllChecks` and running `tools/axioms/axiom_table.py` on the log gives:
-* 114 `#print axioms` lines;
+* 120 `#print axioms` lines;
 * every line reports exactly `propext`, `Classical.choice` and `Quot.sound`;
 * no line is missing.
 
-The 114 lines cover:
+The 120 lines cover:
 * Stage 1;
 * the 22 metric statements (21 in `Library.lean`, plus `CAT0_iff_comparison`);
 * `StrassenDuality`, `AsymptoticRankIsLimit`, `TauSpec` and `MeanWidthThreePoints`;
@@ -290,23 +299,26 @@ The 114 lines cover:
   The internal premises of `theorem_8_6_i_of_K1K3K2`, `theorem_8_14_of_cat0` and
   `prop_10_4_of_maj` are discharged by `theorem_8_6_i`, `theorem_8_14` and
   `polygon_majorization`;
+* the six statements added in version 4 of the paper (`PartII/Colour/Statements.lean`), with one
+  unconditional theorem each;
 * the bridge required by the docstring of `CompHyp/ConeCert.lean`
   (`PartI.Euclid.harm3_bridge`: `ConeCert.Dstar = CapsetPaper.Dstar` for nonnegative arms);
 * `PartII.Maj.polygon_majorization`.
 
 **Exact-type check** (`tools/axioms/TypeCheck.lean`; regeneration in `tools/README.md`):
-* 94 of the 95 frozen statements are proved by a theorem of exactly their type; the 95th is
-  Theorem 8.3 = (H14).  The 94 include the two statements added in version 2,
-  `PartII.Proposition_L` and `PartII.Conj_10_3_evidence`.
-* All 94 checks report `AUDIT EXACT`, with 0 mismatches.
+* 100 of the 101 frozen statements are proved by a theorem of exactly their type; the 101st is
+  Theorem 8.3 = (H14).  The 100 include the two statements added in version 2,
+  `PartII.Proposition_L` and `PartII.Conj_10_3_evidence`, and the six added in version 2.2
+  (`PartII/Colour/Statements.lean`).
+* All 100 checks report `AUDIT EXACT`, with 0 mismatches.
 * "Exactly" means that the theorem's type is alpha-equivalent to `∀ params, S params` after the
   universe parameters are matched.
-* The 94 theorems depend only on the standard axioms.
+* The 100 theorems depend only on the standard axioms.
 
 The only statement without a theorem is `Theorem_8_3`, which is (H14) by design.
 
 The generator (`tools/axioms/FindProofs.lean`) scans:
-* the statement files of Parts I–III;
+* the statement files of Parts I–III, including `PartII/Colour/Statements.lean`;
 * `Metric/Library.lean`, `Spectral/Point.lean`, `Spectral/MeanWidth.lean`, `Tensor/Basic.lean`;
 * the frozen statements `CAT0_iff_comparison` (`Metric/CAT0.lean`) and `TauSpec`
   (`Tensor/Graph.lean`).

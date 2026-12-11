@@ -44,6 +44,8 @@ SECTIONS = [
     ('Part II (PartII/Statements.lean)', 'CapsetPaper.PartII.Statements', 'CapsetPaper/PartII/Statements.lean'),
     ('Part III (PartIII/Statements.lean)', 'CapsetPaper.PartIII.Statements', 'CapsetPaper/PartIII/Statements.lean'),
     ('Part II, statements added in version 2 (PartII/PropLStatement.lean, PartII/Conj103.lean)', 'V2', None),
+    ('Part II, statements added in version 4 (PartII/Colour/Statements.lean)', 'CapsetPaper.PartII.Colour.Statements',
+     'CapsetPaper/PartII/Colour/Statements.lean'),
 ]
 V2 = ['CapsetPaper.PartII.Proposition_L', 'CapsetPaper.PartII.Conj_10_3_evidence']
 CLASSICAL = ['CapsetPaper.Geom.CAT0_iff_comparison', 'CapsetPaper.StrassenDuality',
@@ -93,7 +95,8 @@ def short(n):
 def main():
     stmts, proofs = parse()
     ns = {'CapsetPaper.Metric.Library': 'CapsetPaper.Geom', 'CapsetPaper.PartI.Statements': 'CapsetPaper.PartI',
-          'CapsetPaper.PartII.Statements': 'CapsetPaper.PartII', 'CapsetPaper.PartIII.Statements': 'CapsetPaper.Shannon'}
+          'CapsetPaper.PartII.Statements': 'CapsetPaper.PartII', 'CapsetPaper.PartIII.Statements': 'CapsetPaper.Shannon',
+          'CapsetPaper.PartII.Colour.Statements': 'CapsetPaper.PartII'}
     out = ['module', '', 'public import CapsetPaper', 'public import CapsetPaper.PartI.Proof.All', '',
            '/-!', '# Axiom check of every theorem proving a frozen statement',
            '',

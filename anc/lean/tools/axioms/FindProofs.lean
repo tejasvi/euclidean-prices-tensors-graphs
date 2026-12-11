@@ -14,7 +14,8 @@ open Lean Meta Elab Command
 
 def stmtModules : Array Name := #[`CapsetPaper.PartI.Statements, `CapsetPaper.PartII.Statements,
   `CapsetPaper.PartIII.Statements, `CapsetPaper.Metric.Library, `CapsetPaper.Spectral.Point,
-  `CapsetPaper.Spectral.MeanWidth, `CapsetPaper.Tensor.Basic]
+  `CapsetPaper.Spectral.MeanWidth, `CapsetPaper.Tensor.Basic,
+  `CapsetPaper.PartII.Colour.Statements]
 
 /-- frozen statements that live outside the statement files above (the last two are the
 statements added in version 2 of the paper, in `PartII/PropLStatement.lean` and `PartII/Conj103.lean`) -/

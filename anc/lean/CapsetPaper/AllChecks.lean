@@ -144,6 +144,14 @@ Statements without an unconditional theorem are listed as comments `-- MISSING`.
 #print axioms CapsetPaper.PartII.proposition_L -- PartII.Proposition_L
 #print axioms CapsetPaper.PartII.conj_10_3_evidence -- PartII.Conj_10_3_evidence
 
+/-! ## Part II, statements added in version 4 (PartII/Colour/Statements.lean) -/
+#print axioms CapsetPaper.PartII.theorem_8_23_chain -- PartII.Theorem_8_23_chain
+#print axioms CapsetPaper.PartII.theorem_8_23_equiv -- PartII.Theorem_8_23_equiv
+#print axioms CapsetPaper.PartII.theorem_8_23_gap -- PartII.Theorem_8_23_gap
+#print axioms CapsetPaper.PartII.corollary_8_24_kappaP -- PartII.Corollary_8_24_kappaP
+#print axioms CapsetPaper.PartII.corollary_8_24_tau_lt -- PartII.Corollary_8_24_tau_lt
+#print axioms CapsetPaper.PartII.corollary_8_24_tau_iff -- PartII.Corollary_8_24_tau_iff
+
 /-! ## Docstring obligations of frozen files; classical results proved along the way -/
 #print axioms CapsetPaper.PartI.Euclid.harm3_bridge -- ConeCert bridge: ConeCert.Dstar = CapsetPaper.Dstar for α ≥ 0 (docstring of CompHyp/ConeCert.lean)
 #print axioms CapsetPaper.PartII.Maj.polygon_majorization -- classical, proved along the way: PolygonMaj (Reshetnyak-type polygon majorization, PartII/Prop104.lean)
