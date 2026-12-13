@@ -1,0 +1,154 @@
+PART A: local certificates
+   r39_certs.json                   A        leaves   1  min vertex value per kappa: 0: 0, 1/7: 0
+   r39_certs.json                   C        leaves   1  min vertex value per kappa: 0: 0, 1/7: 0
+   r39_certs.json                   A2       leaves   1  min vertex value per kappa: 0: 0, 1/7: 0
+   r39_certs.json                   C2       leaves   1  min vertex value per kappa: 0: 0, 1/7: 0
+   r39_certs.json                   L1a      leaves   1  min vertex value per kappa: 0: 0, 1/7: 0
+   r39_certs.json                   L1b      leaves   1  min vertex value per kappa: 0: 0, 1/7: 0
+   r39_certs.json                   L2a      leaves   1  min vertex value per kappa: 0: 0, 1/7: 0
+   r39_certs.json                   L2b      leaves   1  min vertex value per kappa: 0: 0, 1/7: 0
+   r39_certs.json                   L3a      leaves   1  min vertex value per kappa: 0: 0, 1/7: 0
+   r39_certs.json                   L3b      leaves   1  min vertex value per kappa: 0: 0, 1/7: 0
+   r39_certs.json                   R0       leaves   1  min vertex value per kappa: 0: 0, 1/7: 0
+   r39_certs.json                   R1       leaves   1  min vertex value per kappa: 0: 0, 1/7: 0
+   r39_certs.json                   R2a      leaves   1  min vertex value per kappa: 0: 0, 1/7: 0
+   r39_certs.json                   R2b      leaves   1  min vertex value per kappa: 0: 1/2, 1/7: 9771252/35874265
+   r43_caseII_certs_k1_8.json       L1a      leaves   1  min vertex value per kappa: 0: 0, 1/8: 0
+   r43_caseII_certs_k1_8.json       L1b      leaves   1  min vertex value per kappa: 0: 0, 1/8: 0
+   r43_caseII_certs_k1_8.json       L2a      leaves   1  min vertex value per kappa: 0: 0, 1/8: 0
+   r43_caseII_certs_k1_8.json       L2b      leaves   1  min vertex value per kappa: 0: 0, 1/8: 0
+   r43_caseII_certs_k1_8.json       L3a      leaves   1  min vertex value per kappa: 0: 0, 1/8: 0
+   r43_caseII_certs_k1_8.json       L3b      leaves   1  min vertex value per kappa: 0: 0, 1/8: 0
+   r43_inner_certs_k1_7.json        D5       leaves   1  min vertex value per kappa: 0: 0, 1/7: 0
+   r43_inner_certs_k1_8.json        D5       leaves   1  min vertex value per kappa: 0: 0, 1/8: 0
+   r43_inner_certs_k1_6.json        D5       leaves   1  min vertex value per kappa: 0: 0, 1/6: 0
+   r43_inner_certs_k1_6.json        A        leaves   2  min vertex value per kappa: 0: 0, 1/6: 0
+   r43_inner_certs_k1_6.json        C        leaves   1  min vertex value per kappa: 0: 0, 1/6: 0
+   r43_inner_certs_k1_6.json        A2       leaves   2  min vertex value per kappa: 0: 0, 1/6: 0
+   r43_inner_certs_k1_6.json        C2       leaves   1  min vertex value per kappa: 0: 0, 1/6: 0
+   r43_small_I_m1_certs.json        y1       leaves   1  min vertex value per kappa: 0: 0, 1/2: 0
+   r43_small_I_m1_certs.json        y2       leaves   1  min vertex value per kappa: 0: 0, 1/2: 0
+   r43_small_I_m2_certs.json        y1b      leaves   1  min vertex value per kappa: 0: 4/15, 1/4: 2/15
+   r43_small_I_m2_certs.json        y1a      leaves   1  min vertex value per kappa: 0: 0, 1/4: 0
+   r43_small_I_m2_certs.json        y2b      leaves   1  min vertex value per kappa: 0: 4/15, 1/4: 1/15
+   r43_small_I_m2_certs.json        y2a      leaves   1  min vertex value per kappa: 0: 0, 1/4: 0
+   r43_small_I_m2_certs.json        y3       leaves   1  min vertex value per kappa: 0: 0, 1/4: 0
+   r43_small_I_m2_certs.json        y4       leaves   1  min vertex value per kappa: 0: 0, 1/4: 0
+   r43_small_I_m3_certs.json        y1b      leaves   1  min vertex value per kappa: 0: 2/7, 1/6: 4/21
+   r43_small_I_m3_certs.json        y1a      leaves   1  min vertex value per kappa: 0: 0, 1/6: 0
+   r43_small_I_m3_certs.json        y2b      leaves   1  min vertex value per kappa: 0: 3/11, 1/6: 3/22
+   r43_small_I_m3_certs.json        y2a      leaves   1  min vertex value per kappa: 0: 0, 1/6: 0
+   r43_small_I_m3_certs.json        y3b      leaves   1  min vertex value per kappa: 0: 3/11, 1/6: 3/22
+   r43_small_I_m3_certs.json        y3a      leaves   1  min vertex value per kappa: 0: 0, 1/6: 0
+   r43_small_I_m3_certs.json        y4b      leaves   1  min vertex value per kappa: 0: 2/7, 1/6: 1/7
+   r43_small_I_m3_certs.json        y4a      leaves   1  min vertex value per kappa: 0: 0, 1/6: 0
+   r43_small_I_m3_certs.json        y5       leaves   1  min vertex value per kappa: 0: 0, 1/6: 0
+   r43_small_I_m3_certs.json        y6       leaves   1  min vertex value per kappa: 0: 0, 1/6: 0
+   r43_small_IIa_m1_certs.json      y1b      leaves   1  min vertex value per kappa: 0: 48/121, 1/2: 3/22
+   r43_small_IIa_m1_certs.json      y1a      leaves   1  min vertex value per kappa: 0: 0, 1/2: 0
+   r43_small_IIa_m1_certs.json      y2       leaves   1  min vertex value per kappa: 0: 0, 1/2: 0
+   r43_small_IIa_m1_certs.json      y3       leaves   1  min vertex value per kappa: 0: 0, 1/2: 0
+   r43_small_IIa_m2_certs.json      y1b      leaves   1  min vertex value per kappa: 0: 5/18, 1/4: 5/36
+   r43_small_IIa_m2_certs.json      y1a      leaves   1  min vertex value per kappa: 0: 0, 1/4: 0
+   r43_small_IIa_m2_certs.json      y2b      leaves   1  min vertex value per kappa: 0: 5/19, 1/4: 5/76
+   r43_small_IIa_m2_certs.json      y2a      leaves   1  min vertex value per kappa: 0: 0, 1/4: 0
+   r43_small_IIa_m2_certs.json      y3b      leaves   1  min vertex value per kappa: 0: 5/18, 1/4: 5/72
+   r43_small_IIa_m2_certs.json      y3a      leaves   5  min vertex value per kappa: 0: 0, 1/4: 0
+   r43_small_IIa_m2_certs.json      y4       leaves   1  min vertex value per kappa: 0: 0, 1/4: 0
+   r43_small_IIa_m2_certs.json      y5       leaves   1  min vertex value per kappa: 0: 0, 1/4: 0
+   r43_small_IIa_m3_certs.json      y1b      leaves   1  min vertex value per kappa: 0: 7/24, 1/6: 1603/10692
+   r43_small_IIa_m3_certs.json      y1a      leaves   1  min vertex value per kappa: 0: 0, 1/6: 0
+   r43_small_IIa_m3_certs.json      y2b      leaves   1  min vertex value per kappa: 0: 7/25, 1/6: 7/50
+   r43_small_IIa_m3_certs.json      y2a      leaves   1  min vertex value per kappa: 0: 0, 1/6: 0
+   r43_small_IIa_m3_certs.json      y3b      leaves   1  min vertex value per kappa: 0: 7/25, 1/6: 7/50
+   r43_small_IIa_m3_certs.json      y3a      leaves   1  min vertex value per kappa: 0: 0, 1/6: 0
+   r43_small_IIa_m3_certs.json      y4b      leaves   1  min vertex value per kappa: 0: 7/25, 1/6: 7/50
+   r43_small_IIa_m3_certs.json      y4a      leaves   1  min vertex value per kappa: 0: 0, 1/6: 0
+   r43_small_IIa_m3_certs.json      y5b      leaves   1  min vertex value per kappa: 0: 7/24, 1/6: 7/48
+   r43_small_IIa_m3_certs.json      y5a      leaves   1  min vertex value per kappa: 0: 0, 1/6: 0
+   r43_small_IIa_m3_certs.json      y6       leaves   1  min vertex value per kappa: 0: 0, 1/6: 0
+   r43_small_IIa_m3_certs.json      y7       leaves   1  min vertex value per kappa: 0: 0, 1/6: 0
+   r43_small_IIi_m1_certs.json      s+++     leaves   1  min vertex value per kappa: 0: 44368/169215, 1/3: 2962/33843
+   r43_small_IIi_m1_certs.json      s++-     leaves   4  min vertex value per kappa: 0: 0, 1/3: 0
+   r43_small_IIi_m2_certs.json      s+++++   leaves   1  min vertex value per kappa: 0: 24/23, 1/5: 39/115
+   r43_small_IIi_m2_certs.json      s++++-   leaves   1  min vertex value per kappa: 0: 1/2, 1/5: 13/50
+   r43_small_IIi_m2_certs.json      s+++--   leaves   1  min vertex value per kappa: 0: 57/70, 1/5: 3/10
+   r43_small_IIi_m2_certs.json      s++-+-   leaves   1  min vertex value per kappa: 0: 0, 1/5: 0
+   r43_small_IIi_m2_disc_certs.json s+++++   leaves   1  min vertex value per kappa: 0: 12/23, 1/4: 15/92
+   r43_small_IIi_m2_disc_certs.json s++++-   leaves   1  min vertex value per kappa: 0: 1/2, 1/4: 4528206188405148082030489000537771/33495731607593420306386590263404920
+   r43_small_IIi_m2_disc_certs.json s+++--   leaves   1  min vertex value per kappa: 0: 744/1495, 1/4: 15/92
+   r43_small_IIi_m2_disc_certs.json s++-+-   leaves   3  min vertex value per kappa: 0: 0, 1/4: 0
+PART A: 90 leaf certificates checked in 5.0s
+PART B: coverage
+   stored case patterns / window structures match the coverage rules
+   case I (R39) m=4: all 2^7 sign vectors covered by 14 cases
+   case I (R39) m=5: all 2^9 sign vectors covered by 14 cases
+   case I (R39) m=6: all 2^11 sign vectors covered by 14 cases
+   case I (R39) m=7: all 2^13 sign vectors covered by 14 cases
+   case I (R39) m=8: all 2^15 sign vectors covered by 14 cases
+   case I (R39) m=9: all 2^17 sign vectors covered by 14 cases
+   case I (R39) m=10: all 2^19 sign vectors covered by 14 cases
+   II-anchor m=4: all 2^8 sign vectors covered: {'L1a': 66, 'L2a': 33, 'L1b': 66, 'L3a': 17, 'L2b': 33, 'A2': 9, 'C': 4, 'A': 4, 'C2': 8, 'L3b': 16}
+   II-anchor m=5: all 2^10 sign vectors covered: {'L1a': 260, 'L2a': 130, 'L1b': 260, 'L3a': 65, 'L2b': 130, 'A2': 41, 'L3b': 65, 'A': 17, 'C2': 40, 'C': 16}
+   II-anchor m=6: all 2^12 sign vectors covered: {'L1a': 1032, 'L2a': 516, 'L1b': 1032, 'L3a': 258, 'L2b': 516, 'A2': 162, 'L3b': 258, 'A': 81, 'C2': 161, 'C': 80}
+   II-anchor m=7: all 2^14 sign vectors covered: {'L1a': 4112, 'L2a': 2056, 'L1b': 4112, 'L3a': 1028, 'L2b': 2056, 'A2': 675, 'L3b': 1028, 'A': 322, 'C2': 674, 'C': 321}
+   II-anchor m=8: all 2^16 sign vectors covered: {'L1a': 16416, 'L2a': 8208, 'L1b': 16416, 'L3a': 4104, 'L2b': 8208, 'A2': 2694, 'L3b': 4104, 'A': 1347, 'C2': 2693, 'C': 1346}
+   II-anchor m=9: all 2^18 sign vectors covered: {'L1a': 65600, 'L2a': 32800, 'L1b': 65600, 'L3a': 16400, 'L2b': 32800, 'A2': 10891, 'L3b': 16400, 'A': 5382, 'C2': 10890, 'C': 5381}
+   II-anchor m=10: all 2^20 sign vectors covered: {'L1a': 262272, 'L2a': 131136, 'L1b': 262272, 'L3a': 65568, 'L2b': 131136, 'A2': 43542, 'L3b': 65568, 'A': 21771, 'C2': 43541, 'C': 21770}
+   II-inner n=7: all 2^7 sign vectors covered: {'R39int': 28, 'D5': 100}
+   II-inner n=9: all 2^9 sign vectors covered: {'R39int': 78, 'D5': 434}
+   II-inner n=11: all 2^11 sign vectors covered: {'R39int': 198, 'D5': 1850}
+   II-inner n=13: all 2^13 sign vectors covered: {'R39int': 520, 'D5': 7672}
+   II-inner n=15: all 2^15 sign vectors covered: {'R39int': 1366, 'D5': 31402}
+   II-inner n=17: all 2^17 sign vectors covered: {'R39int': 3570, 'D5': 127502}
+   II-inner n=19: all 2^19 sign vectors covered: {'R39int': 9348, 'D5': 514940}
+   small I m=1: 2 first-change regions, partition of all sign vectors
+   small I m=2: 6 first-change regions, partition of all sign vectors
+   small I m=3: 10 first-change regions, partition of all sign vectors
+   small IIa m=1: 4 first-change regions, partition of all sign vectors
+   small IIa m=2: 8 first-change regions, partition of all sign vectors
+   small IIa m=3: 12 first-change regions, partition of all sign vectors
+   small IIi m=1: 2 classes cover all 2^3 sign vectors (dihedral + flip)
+   small IIi m=2: 4 classes cover all 2^5 sign vectors (dihedral + flip)
+PART C: end to end on explicit graphs (full functional, exact)
+PART C: 1250 placements checked in 62.3s; minimum vertex value 0 (I m=4 pend@a C2 W=[2, 3, 4, 5, 6, 7])
+PART M: mutation tests
+   rejected: r39_certs.json A: multiplier x 1.001  (negative vertex value -109/67200 at kappa 1/7)
+   rejected: r39_certs.json A: theta shifted  (negative vertex value -1/1440 at kappa 0)
+   rejected: r39_certs.json A: weight +1/2  (negative vertex value -253/2688 at kappa 1/7)
+   rejected: r39_certs.json A: one multiplier dropped  (negative coefficient of D_27_28: -11/24)
+   rejected: r39_certs.json L2b: multiplier x 1.001  (negative vertex value -23/28000 at kappa 1/7)
+   rejected: r39_certs.json L2b: theta shifted  (negative vertex value -3/500 at kappa 0)
+   rejected: r39_certs.json L2b: weight +1/2  (negative vertex value -1/14 at kappa 1/7)
+   rejected: r39_certs.json L2b: one multiplier dropped  (negative vertex value -5/14 at kappa 1/7)
+   rejected: r43_caseII_certs_k1_8.json L3a: multiplier x 1.001  (negative vertex value -1259908741268289/809177668247906000 at kappa 1/)
+   rejected: r43_caseII_certs_k1_8.json L3a: theta shifted  (negative vertex value -747258277038/2022944170619765 at kappa 0)
+   rejected: r43_caseII_certs_k1_8.json L3a: weight +1/2  (negative vertex value -3736291385190/404588834123953 at kappa 1/8)
+   rejected: r43_caseII_certs_k1_8.json L3a: one multiplier dropped  (negative vertex value -526851017643137/1618355336495812 at kappa 1/8)
+   rejected: r43_caseII_certs_k1_8.json L1b: multiplier x 1.001  (negative vertex value -9/11750 at kappa 1/8)
+   rejected: r43_caseII_certs_k1_8.json L1b: theta shifted  (negative vertex value -1/235 at kappa 0)
+   rejected: r43_caseII_certs_k1_8.json L1b: weight +1/2  (negative vertex value -91/376 at kappa 1/8)
+   rejected: r43_caseII_certs_k1_8.json L1b: one multiplier dropped  (negative vertex value -115/376 at kappa 1/8)
+   rejected: r43_inner_certs_k1_7.json D5: multiplier x 1.001  (negative vertex value -111/82000 at kappa 1/7)
+   rejected: r43_inner_certs_k1_7.json D5: theta shifted  (negative vertex value -29/8200 at kappa 0)
+   rejected: r43_inner_certs_k1_7.json D5: weight +1/2  (negative vertex value -255/1148 at kappa 1/7)
+   rejected: r43_inner_certs_k1_7.json D5: one multiplier dropped  (negative coefficient of D_4_5: -97/574)
+   rejected: r43_small_I_m3_certs.json y4a: multiplier x 1.001  (negative vertex value -1/1000 at kappa 1/6)
+   rejected: r43_small_I_m3_certs.json y4a: theta shifted  (negative vertex value -561/280600 at kappa 0)
+   rejected: r43_small_I_m3_certs.json y4a: weight +1/2  (negative vertex value -2805/22448 at kappa 1/6)
+   rejected: r43_small_I_m3_certs.json y4a: one multiplier dropped  (negative coefficient of D_5_6: -19577/50508)
+   rejected: r43_small_IIa_m3_certs.json y6: multiplier x 1.001  (negative vertex value -2059/3528000 at kappa 1/6)
+   rejected: r43_small_IIa_m3_certs.json y6: theta shifted  (negative coefficient of D_2_4: -11/12600)
+   rejected: r43_small_IIa_m3_certs.json y6: weight +1/2  (negative vertex value -187/1008 at kappa 1/6)
+   rejected: r43_small_IIa_m3_certs.json y6: one multiplier dropped  (negative vertex value -1363/21168 at kappa 1/6)
+   rejected: r43_small_IIi_m2_certs.json s++-+-: multiplier x 1.001  (negative vertex value -2536/2654375 at kappa 1/5)
+   rejected: r43_small_IIi_m2_certs.json s++-+-: theta shifted  (negative coefficient of D_1_3: -177/2123500)
+   rejected: r43_small_IIi_m2_certs.json s++-+-: weight +1/2  (negative vertex value -891/21235 at kappa 1/5)
+   rejected: r43_small_IIi_m2_certs.json s++-+-: one multiplier dropped  (negative coefficient of D_2_3: -1473/4247)
+   rejected: r43_small_IIa_m1_certs.json y2: multiplier x 1.001  (negative vertex value -1/1000 at kappa 1/2)
+   rejected: r43_small_IIa_m1_certs.json y2: weight +1/2  (negative vertex value -1/2 at kappa 1/2)
+   rejected: r43_small_IIa_m1_certs.json y2: one multiplier dropped  (negative coefficient of D_2_3: -1/2)
+   rejected: IIa m=4 pend L2a [anchors swapped]  (local edge [1, 9] is not an edge of G)
+PART M: 35/35 leaf mutations rejected
+================================================================================
+ALL CHECKS PASSED

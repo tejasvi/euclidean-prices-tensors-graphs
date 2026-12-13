@@ -28,3 +28,11 @@ Usage:  python3 verify_colour.py     (one line per graph ending in PASS, then AL
   (K = 6a + 15b + 18p + 3ab + 3b^2 as in the proof). It also checks, as exact identities on a grid of rationals, the
   two steps that hold for every eps: the row-sum bound (with h = (2/3)sqrt(eps)) and (1 - 4eta/3)^2 >= 1 - 8eta/3.
   Usage:  python3 verify_uniform_gap_constants.py   (exits nonzero if a check fails)
+
+  verify_resistance.py   standard library only, exact rational arithmetic (seeded random instances); reads
+  colour_maps.json. Checks for Proposition 8.27 and Corollaries 8.28 and 8.29:
+  omega is non-decreasing in each argument (polynomial identity on a grid, continuity across the regime boundary);
+  for the seven graphs of colour_maps.json the vertex resistance is 2 and 9n/4 - omega(w) <= 9/2; the extension step
+  on random cubic graphs; the reduction beta(G) = mono_3(H) (exhaustive on random graphs); the octahedron gadget
+  (exhaustive); and the assembled gadget graphs (simple, triangles partition the edges).
+  Usage:  python3 verify_resistance.py   (exits nonzero if a check fails; last line ALL RESISTANCE CHECKS PASSED)

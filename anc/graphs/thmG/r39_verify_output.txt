@@ -1,0 +1,133 @@
+PART 1: 14 leaves in 14 cases; leaf boxes tile the case boxes
+  case A    leaf 0: kappa=0: min vertex value 0, kappa=1/7: min vertex value 0
+  case A2   leaf 0: kappa=0: min vertex value 0, kappa=1/7: min vertex value 0
+  case C    leaf 0: kappa=0: min vertex value 0, kappa=1/7: min vertex value 0
+  case C2   leaf 0: kappa=0: min vertex value 0, kappa=1/7: min vertex value 0
+  case L1a  leaf 0: kappa=0: min vertex value 0, kappa=1/7: min vertex value 0
+  case L1b  leaf 0: kappa=0: min vertex value 0, kappa=1/7: min vertex value 0
+  case L2a  leaf 0: kappa=0: min vertex value 0, kappa=1/7: min vertex value 0
+  case L2b  leaf 0: kappa=0: min vertex value 0, kappa=1/7: min vertex value 0
+  case L3a  leaf 0: kappa=0: min vertex value 0, kappa=1/7: min vertex value 0
+  case L3b  leaf 0: kappa=0: min vertex value 0, kappa=1/7: min vertex value 0
+  case R0   leaf 0: kappa=0: min vertex value 0, kappa=1/7: min vertex value 0
+  case R1   leaf 0: kappa=0: min vertex value 0, kappa=1/7: min vertex value 0
+  case R2a  leaf 0: kappa=0: min vertex value 0, kappa=1/7: min vertex value 0
+  case R2b  leaf 0: kappa=0: min vertex value 1/2, kappa=1/7: min vertex value 9771252/35874265
+PART 1 PASSED: every leaf certificate is exact at kappa = 0 and kappa = 1/7, F affine in kappa, anchors >= 0 for m >= 4
+  m= 4 case A   : window [3, 4, 5, 6, 7, 8] min 0; window [3, 4, 5, 6, 7, 8] min 0
+  m= 4 case A2  : window [2, 3, 4, 5, 6, 7] min 0; window [2, 3, 4, 5, 6, 7] min 0
+  m= 4 case C   : window [3, 4, 5, 6, 7, 8] min 0; window [3, 4, 5, 6, 7, 8] min 0
+  m= 4 case C2  : window [2, 3, 4, 5, 6, 7] min 0; window [2, 3, 4, 5, 6, 7] min 0
+  m= 4 case L1a : window [2, 3, 4, 5, 6, 8] min 0
+  m= 4 case L1b : window [2, 3, 4, 5, 6, 8] min 0
+  m= 4 case L2a : window [2, 3, 4, 5, 6, 8] min 0
+  m= 4 case L2b : window [2, 3, 4, 5, 6, 8] min 0
+  m= 4 case L3a : window [2, 3, 4, 5, 6, 8] min 0
+  m= 4 case L3b : window [2, 3, 4, 5, 6, 8] min 0
+  m= 4 case R0  : window [2, 4, 5, 6, 7, 8] min 0
+  m= 4 case R1  : window [2, 4, 5, 6, 7, 8] min 0
+  m= 4 case R2a : window [2, 4, 5, 6, 7, 8] min 0
+  m= 4 case R2b : window [2, 4, 5, 6, 7, 8] min 9771252/35874265
+  m= 5 case A   : window [3, 4, 5, 6, 7, 8] min 0; window [5, 6, 7, 8, 9, 10] min 0
+  m= 5 case A2  : window [2, 3, 4, 5, 6, 7] min 0; window [4, 5, 6, 7, 8, 9] min 0
+  m= 5 case C   : window [3, 4, 5, 6, 7, 8] min 0; window [5, 6, 7, 8, 9, 10] min 0
+  m= 5 case C2  : window [2, 3, 4, 5, 6, 7] min 0; window [4, 5, 6, 7, 8, 9] min 0
+  m= 5 case L1a : window [2, 3, 4, 5, 6, 10] min 0
+  m= 5 case L1b : window [2, 3, 4, 5, 6, 10] min 0
+  m= 5 case L2a : window [2, 3, 4, 5, 6, 10] min 0
+  m= 5 case L2b : window [2, 3, 4, 5, 6, 10] min 0
+  m= 5 case L3a : window [2, 3, 4, 5, 6, 10] min 0
+  m= 5 case L3b : window [2, 3, 4, 5, 6, 10] min 0
+  m= 5 case R0  : window [2, 6, 7, 8, 9, 10] min 0
+  m= 5 case R1  : window [2, 6, 7, 8, 9, 10] min 0
+  m= 5 case R2a : window [2, 6, 7, 8, 9, 10] min 0
+  m= 5 case R2b : window [2, 6, 7, 8, 9, 10] min 14896147/46124055
+  m= 6 case A   : window [3, 4, 5, 6, 7, 8] min 0; window [7, 8, 9, 10, 11, 12] min 0
+  m= 6 case A2  : window [2, 3, 4, 5, 6, 7] min 0; window [6, 7, 8, 9, 10, 11] min 0
+  m= 6 case C   : window [3, 4, 5, 6, 7, 8] min 0; window [7, 8, 9, 10, 11, 12] min 0
+  m= 6 case C2  : window [2, 3, 4, 5, 6, 7] min 0; window [6, 7, 8, 9, 10, 11] min 0
+  m= 6 case L1a : window [2, 3, 4, 5, 6, 12] min 0
+  m= 6 case L1b : window [2, 3, 4, 5, 6, 12] min 0
+  m= 6 case L2a : window [2, 3, 4, 5, 6, 12] min 0
+  m= 6 case L2b : window [2, 3, 4, 5, 6, 12] min 0
+  m= 6 case L3a : window [2, 3, 4, 5, 6, 12] min 0
+  m= 6 case L3b : window [2, 3, 4, 5, 6, 12] min 0
+  m= 6 case R0  : window [2, 8, 9, 10, 11, 12] min 0
+  m= 6 case R1  : window [2, 8, 9, 10, 11, 12] min 0
+  m= 6 case R2a : window [2, 8, 9, 10, 11, 12] min 0
+  m= 6 case R2b : window [2, 8, 9, 10, 11, 12] min 20021042/56373845
+  m= 7 case A   : window [3, 4, 5, 6, 7, 8] min 0; window [9, 10, 11, 12, 13, 14] min 0
+  m= 7 case A2  : window [2, 3, 4, 5, 6, 7] min 0; window [8, 9, 10, 11, 12, 13] min 0
+  m= 7 case C   : window [3, 4, 5, 6, 7, 8] min 0; window [9, 10, 11, 12, 13, 14] min 0
+  m= 7 case C2  : window [2, 3, 4, 5, 6, 7] min 0; window [8, 9, 10, 11, 12, 13] min 0
+  m= 7 case L1a : window [2, 3, 4, 5, 6, 14] min 0
+  m= 7 case L1b : window [2, 3, 4, 5, 6, 14] min 0
+  m= 7 case L2a : window [2, 3, 4, 5, 6, 14] min 0
+  m= 7 case L2b : window [2, 3, 4, 5, 6, 14] min 0
+  m= 7 case L3a : window [2, 3, 4, 5, 6, 14] min 0
+  m= 7 case L3b : window [2, 3, 4, 5, 6, 14] min 0
+  m= 7 case R0  : window [2, 10, 11, 12, 13, 14] min 0
+  m= 7 case R1  : window [2, 10, 11, 12, 13, 14] min 0
+  m= 7 case R2a : window [2, 10, 11, 12, 13, 14] min 0
+  m= 7 case R2b : window [2, 10, 11, 12, 13, 14] min 25145937/66623635
+  m=11 case A   : window [3, 4, 5, 6, 7, 8] min 0; window [17, 18, 19, 20, 21, 22] min 0
+  m=11 case A2  : window [2, 3, 4, 5, 6, 7] min 0; window [16, 17, 18, 19, 20, 21] min 0
+  m=11 case C   : window [3, 4, 5, 6, 7, 8] min 0; window [17, 18, 19, 20, 21, 22] min 0
+  m=11 case C2  : window [2, 3, 4, 5, 6, 7] min 0; window [16, 17, 18, 19, 20, 21] min 0
+  m=11 case L1a : window [2, 3, 4, 5, 6, 22] min 0
+  m=11 case L1b : window [2, 3, 4, 5, 6, 22] min 0
+  m=11 case L2a : window [2, 3, 4, 5, 6, 22] min 0
+  m=11 case L2b : window [2, 3, 4, 5, 6, 22] min 0
+  m=11 case L3a : window [2, 3, 4, 5, 6, 22] min 0
+  m=11 case L3b : window [2, 3, 4, 5, 6, 22] min 0
+  m=11 case R0  : window [2, 18, 19, 20, 21, 22] min 0
+  m=11 case R1  : window [2, 18, 19, 20, 21, 22] min 0
+  m=11 case R2a : window [2, 18, 19, 20, 21, 22] min 0
+  m=11 case R2b : window [2, 18, 19, 20, 21, 22] min 45645517/107622795
+  m=24 case A   : window [3, 4, 5, 6, 7, 8] min 0; window [43, 44, 45, 46, 47, 48] min 0
+  m=24 case A2  : window [2, 3, 4, 5, 6, 7] min 0; window [42, 43, 44, 45, 46, 47] min 0
+  m=24 case C   : window [3, 4, 5, 6, 7, 8] min 0; window [43, 44, 45, 46, 47, 48] min 0
+  m=24 case C2  : window [2, 3, 4, 5, 6, 7] min 0; window [42, 43, 44, 45, 46, 47] min 0
+  m=24 case L1a : window [2, 3, 4, 5, 6, 48] min 0
+  m=24 case L1b : window [2, 3, 4, 5, 6, 48] min 0
+  m=24 case L2a : window [2, 3, 4, 5, 6, 48] min 0
+  m=24 case L2b : window [2, 3, 4, 5, 6, 48] min 0
+  m=24 case L3a : window [2, 3, 4, 5, 6, 48] min 0
+  m=24 case L3b : window [2, 3, 4, 5, 6, 48] min 0
+  m=24 case R0  : window [2, 44, 45, 46, 47, 48] min 0
+  m=24 case R1  : window [2, 44, 45, 46, 47, 48] min 0
+  m=24 case R2a : window [2, 44, 45, 46, 47, 48] min 0
+  m=24 case R2b : window [2, 44, 45, 46, 47, 48] min 112269152/240870065
+PART 2 PASSED: end-to-end identities for m = 4, 5, 6, 7, 11, 24 (full n-point functional)
+  m=4: 128 sign vectors, cases used: {'A': 2, 'A2': 4, 'C': 2, 'C2': 4, 'L1a': 32, 'L1b': 32, 'L2a': 16, 'L2b': 16, 'L3a': 8, 'L3b': 8, 'R0': 1, 'R1': 1, 'R2a': 1, 'R2b': 1}
+  m=5: 512 sign vectors, cases used: {'A': 10, 'A2': 20, 'C': 10, 'C2': 20, 'L1a': 128, 'L1b': 128, 'L2a': 64, 'L2b': 64, 'L3a': 32, 'L3b': 32, 'R0': 1, 'R1': 1, 'R2a': 1, 'R2b': 1}
+  m=6: 2048 sign vectors, cases used: {'A': 42, 'A2': 84, 'C': 42, 'C2': 84, 'L1a': 512, 'L1b': 512, 'L2a': 256, 'L2b': 256, 'L3a': 128, 'L3b': 128, 'R0': 1, 'R1': 1, 'R2a': 1, 'R2b': 1}
+  m=7: 8192 sign vectors, cases used: {'A': 170, 'A2': 340, 'C': 170, 'C2': 340, 'L1a': 2048, 'L1b': 2048, 'L2a': 1024, 'L2b': 1024, 'L3a': 512, 'L3b': 512, 'R0': 1, 'R1': 1, 'R2a': 1, 'R2b': 1}
+  m=8: 32768 sign vectors, cases used: {'A': 682, 'A2': 1364, 'C': 682, 'C2': 1364, 'L1a': 8192, 'L1b': 8192, 'L2a': 4096, 'L2b': 4096, 'L3a': 2048, 'L3b': 2048, 'R0': 1, 'R1': 1, 'R2a': 1, 'R2b': 1}
+  m=9: 131072 sign vectors, cases used: {'A': 2730, 'A2': 5460, 'C': 2730, 'C2': 5460, 'L1a': 32768, 'L1b': 32768, 'L2a': 16384, 'L2b': 16384, 'L3a': 8192, 'L3b': 8192, 'R0': 1, 'R1': 1, 'R2a': 1, 'R2b': 1}
+PART 3 PASSED: coverage of all sign vectors for m = 4..9
+  m=2 region y1a  leaf 0: min vertex value 0
+  m=2 region y1b  leaf 0: min vertex value 4/45
+  m=2 region y2a  leaf 0: min vertex value 0
+  m=2 region y2a  leaf 1: min vertex value 0
+  m=2 region y2a  leaf 2: min vertex value 3/62
+  m=2 region y2b  leaf 0: min vertex value 4/45
+  m=2 region y3   leaf 0: min vertex value 0
+  m=2 region y3   leaf 1: min vertex value 0
+  m=2 region y3   leaf 2: min vertex value 1/16
+  m=2 region y3   leaf 3: min vertex value 24125/266394
+  m=2 region y3   leaf 4: min vertex value 157841779684500519067/1876059661125220318416
+  m=2 region y4   leaf 0: min vertex value 0
+  m=3 region y1a  leaf 0: min vertex value 75133/198140
+  m=3 region y1a  leaf 1: min vertex value 0
+  m=3 region y1b  leaf 0: min vertex value 6/37
+  m=3 region y2a  leaf 0: min vertex value 0
+  m=3 region y2b  leaf 0: min vertex value 8/75
+  m=3 region y3a  leaf 0: min vertex value 0
+  m=3 region y3b  leaf 0: min vertex value 6/55
+  m=3 region y4a  leaf 0: min vertex value 0
+  m=3 region y4b  leaf 0: min vertex value 6/35
+  m=3 region y5   leaf 0: min vertex value 0
+  m=3 region y6   leaf 0: min vertex value 0
+PART 4 PASSED: m = 2, 3 full-window certificates (23 leaves), leaves tile the regions, regions cover all sign vectors
+ALL CHECKS PASSED

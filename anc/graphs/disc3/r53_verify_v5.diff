@@ -1,0 +1,26 @@
+25a26,30
+> DISC3 = {'K3uK2': (5, [(0, 1), (0, 2), (1, 2), (3, 4)]),
+>          'K3uP3': (6, [(0, 1), (0, 2), (1, 2), (3, 4), (4, 5)]),
+>          'pawuK2': (6, [(0, 1), (0, 2), (1, 2), (0, 3), (4, 5)])}
+> 
+> 
+26a32,35
+>     if name in DISC3:                   # disconnected graphs of Corollary 8.7 (added for version 5)
+>         n, E = DISC3[name]; W = {}
+>         for u, v in E: W[(u, v)] = W.get((u, v), 0) + 1
+>         return n, W
+106a116,123
+>         # rows permitted by the declared constraint classes: auxiliary-variable rows (MC products, SQs/SQt squares, EPI
+>         # for C(d)) are always valid; T, P, PD need 'T', 'P', 'PD'; the CAT(0)-only rows BN and CN/CNG need 'B' and 'CN'
+>         self.use = list(cfg.get('use', []))
+>         al = {'MC', 'EPI', 'SQs', 'SQt'}
+>         for u_, labs in (('T', {'T'}), ('P', {'P'}), ('PD', {'PD'}), ('B', {'BN'}), ('CN', {'CN', 'CNG'})):
+>             if u_ in self.use: al |= labs
+>         if cfg.get('sym'): al.add('SYM')
+>         self.allowed = al
+193a211,212
+>             if lab[0] not in self.allowed:
+>                 return False, 'row ' + str(lab[0]) + ' not permitted by use=' + ','.join(self.use)
+208a228,229
+>                 if k1 == k2:
+>                     return False, 'bad MC (repeated coordinate)'

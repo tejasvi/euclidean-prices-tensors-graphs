@@ -1,0 +1,865 @@
+R42 independent verification of r42_certificates.json (sympy / own code; no code shared with the search)
+
+(a) census: 853 graph6 strings decode to the json edge lists; 853 connected, pairwise non-isomorphic
+    graphs on 7 vertices = OEIS A001349(7), so the census is complete; 44 bipartite.  OK
+G7.0    L = 6         maxcut = 6  [flat] bipartite: identity OK (6 pair cuts)
+G7.1    L = 6         maxcut = 6  [flat] bipartite: identity OK (6 pair cuts)
+G7.2    L = 121/20    maxcut = 6  [T] identity OK (1 cut, 4 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000012 (class distances 11/20, 99/100, 11/20), C = 1
+G7.3    L = 6         maxcut = 6  [flat] bipartite: identity OK (6 pair cuts)
+G7.4    L = 6         maxcut = 6  [flat] bipartite: identity OK (6 pair cuts)
+G7.5    L = 7         maxcut = 7  [flat] bipartite: identity OK (7 pair cuts)
+G7.6    L = 121/20    maxcut = 6  [T] identity OK (1 cut, 12 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0122221 (class distances 11/20, 11/20, 99/100), C = 1
+G7.7    L = 7         maxcut = 7  [flat] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 01234, C = 1
+G7.8    L = 6         maxcut = 6  [flat] bipartite: identity OK (6 pair cuts)
+G7.9    L = 7         maxcut = 7  [flat] bipartite: identity OK (7 pair cuts)
+G7.10   L = 121/20    maxcut = 6  [T] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0112221 (class distances 11/20, 11/20, 99/100), C = 1
+G7.11   L = 8         maxcut = 8  [flat] bipartite: identity OK (8 pair cuts)
+G7.12   L = 7         maxcut = 7  [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 01234, C = 1
+G7.13   L = 8         maxcut = 8  [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 01234, C = 1
+G7.14   L = 8         maxcut = 8  [flat] bipartite: identity OK (8 pair cuts)
+G7.15   L = 9         maxcut = 9  [flat] bipartite: identity OK (9 pair cuts)
+G7.16   L = 8         maxcut = 8  [flat] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 01234, C = 1
+G7.17   L = 9         maxcut = 9  [flat] identity OK (1 cut, 12 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 01234, C = 1
+G7.18   L = 10        maxcut = 10 [flat] bipartite: identity OK (10 pair cuts)
+G7.19   L = 10        maxcut = 10 [flat] identity OK (1 cut, 3 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 01234, C = 1
+G7.20   L = 6         maxcut = 6  [flat] bipartite: identity OK (6 pair cuts)
+G7.21   L = 121/20    maxcut = 6  [T] identity OK (1 cut, 10 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 11/20, 99/100, 11/20), C = 1
+G7.22   L = 25/4      maxcut = 6  [T] identity OK (1 cut, 8 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000112 (class distances 5/8, 15/16, 5/8), C = 1
+G7.23   L = 6         maxcut = 6  [flat] bipartite: identity OK (6 pair cuts)
+G7.24   L = 7         maxcut = 7  [flat] bipartite: identity OK (7 pair cuts)
+G7.25   L = 121/20    maxcut = 6  [T] identity OK (1 cut, 11 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 11/20, 99/100, 11/20), C = 1
+G7.26   L = 121/20    maxcut = 6  [T] GAP witness OK: semimetric, C(d) = 0.999257121871 <= 1, sum_E d = 6.060901935 > L
+G7.27   L = 6         maxcut = 6  [flat] GAP witness OK: semimetric, C(d) = 0.999998042987 <= 1, sum_E d = 6.000035080 > L
+G7.28   L = 169/24    maxcut = 7  [T] identity OK (1 cut, 7 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 13/24, 143/144, 13/24), C = 1
+G7.29   L = 7         maxcut = 7  [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.30   L = 169/24    maxcut = 7  [T] GAP witness OK: semimetric, C(d) = 0.999645285073 <= 1, sum_E d = 7.048768747 > L
+G7.31   L = 6         maxcut = 6  [flat] bipartite: identity OK (6 pair cuts)
+G7.32   L = 6         maxcut = 6  [flat] bipartite: identity OK (6 pair cuts)
+G7.33   L = 7         maxcut = 7  [flat] bipartite: identity OK (7 pair cuts)
+G7.34   L = 121/20    maxcut = 6  [T] identity OK (1 cut, 12 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 11/20, 99/100, 11/20), C = 1
+G7.35   L = 121/20    maxcut = 6  [T] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0120202 (class distances 11/20, 99/100, 11/20), C = 1
+G7.36   L = 121/20    maxcut = 6  [T] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0110201 (class distances 99/100, 11/20, 11/20), C = 1
+G7.37   L = 169/24    maxcut = 7  [T] identity OK (1 cut, 12 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 13/24, 143/144, 13/24), C = 1
+G7.38   L = 7         maxcut = 7  [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.39   L = 25/4      maxcut = 6  [T] identity OK (2 cuts, 2 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0012221 (class distances 5/8, 5/8, 15/16), C = 1
+G7.40   L = 169/24    maxcut = 7  [T] GAP witness OK: semimetric, C(d) = 0.998898637058 <= 1, sum_E d = 7.065382141 > L
+G7.41   L = 121/20    maxcut = 6  [T] GAP witness OK: semimetric, C(d) = 13253235818032/13284698827233 <= 1, sum_E d = 6.093299009 > L
+G7.42   L = 7         maxcut = 7  [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 01234, C = 1
+G7.43   L = 7         maxcut = 7  [flat] identity OK (3 cuts, 0 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 01234, C = 1
+G7.44   L = 121/20    maxcut = 6  [T] GAP witness OK: semimetric, C(d) = 0.999282869183 <= 1, sum_E d = 6.060871014 > L
+G7.45   L = 8         maxcut = 8  [flat] bipartite: identity OK (8 pair cuts)
+G7.46   L = 169/24    maxcut = 7  [T] identity OK (1 cut, 7 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 13/24, 143/144, 13/24), C = 1
+G7.47   L = 169/24    maxcut = 7  [T] identity OK (1 cut, 10 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 13/24, 143/144, 13/24), C = 1
+G7.48   L = 7         maxcut = 7  [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.49   L = 7         maxcut = 7  [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 345, C = 1
+G7.50   L = 169/24    maxcut = 7  [T] identity OK (1 cut, 12 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0102220 (class distances 13/24, 143/144, 13/24), C = 1
+G7.51   L = 225/28    maxcut = 8  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 15/28, 195/196, 15/28), C = 1
+G7.52   L = 8         maxcut = 8  [flat] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.53   L = 169/24    maxcut = 7  [T] GAP witness OK: semimetric, C(d) = 0.999034511716 <= 1, sum_E d = 7.054096545 > L
+G7.54   L = 36/5      maxcut = 7  [T] identity OK (1 cut, 10 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0111120 (class distances 24/25, 3/5, 3/5), C = 1
+G7.55   L = 225/28    maxcut = 8  [T] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 15/28, 195/196, 15/28), C = 1
+G7.56   L = 7         maxcut = 7  [flat] bipartite: identity OK (7 pair cuts)
+G7.57   L = 121/20    maxcut = 6  [T] GAP witness OK: semimetric, C(d) = 13253235818032/13284698827233 <= 1, sum_E d = 6.093299009 > L
+G7.58   L = 8         maxcut = 8  [flat] bipartite: identity OK (8 pair cuts)
+G7.59   L = 169/24    maxcut = 7  [T] identity OK (1 cut, 11 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 13/24, 143/144, 13/24), C = 1
+G7.60   L = 7         maxcut = 7  [flat] identity OK (1 cut, 18 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.61   L = 25/4      maxcut = 6  [T] GAP witness OK: semimetric, C(d) = 0.996711566044 <= 1, sum_E d = 6.311516708 > L
+G7.62   L = 225/28    maxcut = 8  [T] identity OK (1 cut, 5 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 15/28, 195/196, 15/28), C = 1
+G7.63   L = 8         maxcut = 8  [flat] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.64   L = 169/24    maxcut = 7  [T] GAP witness OK: semimetric, C(d) = 186869484699497325/187503702296845366 <= 1, sum_E d = 7.089790172 > L
+G7.65   L = 225/28    maxcut = 8  [T] GAP witness OK: semimetric, C(d) = 0.999460734318 <= 1, sum_E d = 8.050250723 > L
+G7.66   L = 169/24    maxcut = 7  [T] identity OK (1 cut, 7 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 13/24, 143/144, 13/24), C = 1
+G7.67   L = 7         maxcut = 7  [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 01234, C = 1
+G7.68   L = 8         maxcut = 8  [flat] identity OK (1 cut, 18 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 01234, C = 1
+G7.69   L = 36/5      maxcut = 7  [T] identity OK (1 cut, 12 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000121 (class distances 24/25, 3/5, 3/5), C = 1
+G7.70   L = 7         maxcut = 7  [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 01234, C = 1
+G7.71   L = 8         maxcut = 8  [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 01234, C = 1
+G7.72   L = 9         maxcut = 9  [flat] bipartite: identity OK (9 pair cuts)
+G7.73   L = 225/28    maxcut = 8  [T] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 15/28, 195/196, 15/28), C = 1
+G7.74   L = 225/28    maxcut = 8  [T] identity OK (1 cut, 5 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 15/28, 195/196, 15/28), C = 1
+G7.75   L = 289/32    maxcut = 9  [T] identity OK (1 cut, 4 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 17/32, 255/256, 17/32), C = 1
+G7.76   L = 9         maxcut = 9  [flat] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.77   L = 225/28    maxcut = 8  [T] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 15/28, 195/196, 15/28), C = 1
+G7.78   L = 225/28    maxcut = 8  [T] GAP witness OK: semimetric, C(d) = 0.999045416312 <= 1, sum_E d = 8.058828832 > L
+G7.79   L = 289/32    maxcut = 9  [T] identity OK (1 cut, 4 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 17/32, 255/256, 17/32), C = 1
+G7.80   L = 8         maxcut = 8  [flat] identity OK (1 cut, 18 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 01234, C = 1
+G7.81   L = 9         maxcut = 9  [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 01234, C = 1
+G7.82   L = 8         maxcut = 8  [flat] identity OK (1 cut, 18 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 01234, C = 1
+G7.83   L = 9         maxcut = 9  [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 01234, C = 1
+G7.84   L = 10        maxcut = 10 [flat] identity OK (1 cut, 2 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 01234, C = 1
+G7.85   L = 10        maxcut = 10 [flat] identity OK (1 cut, 2 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 01234, C = 1
+G7.86   L = 8         maxcut = 8  [flat] bipartite: identity OK (8 pair cuts)
+G7.87   L = 7         maxcut = 7  [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.88   L = 8         maxcut = 8  [flat] identity OK (1 cut, 4 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.89   L = 8         maxcut = 8  [flat] identity OK (1 cut, 8 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.90   L = 7         maxcut = 7  [flat] bipartite: identity OK (7 pair cuts)
+G7.91   L = 121/20    maxcut = 6  [T] GAP witness OK: semimetric, C(d) = 0.999331487434 <= 1, sum_E d = 6.061603437 > L
+G7.92   L = 7         maxcut = 7  [flat] bipartite: identity OK (7 pair cuts)
+G7.93   L = 8         maxcut = 8  [flat] bipartite: identity OK (8 pair cuts)
+G7.94   L = 7         maxcut = 7  [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.95   L = 7         maxcut = 7  [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.96   L = 7         maxcut = 7  [flat] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.97   L = 7         maxcut = 7  [flat] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 345, C = 1
+G7.98   L = 169/24    maxcut = 7  [T] identity OK (1 cut, 10 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0102220 (class distances 13/24, 143/144, 13/24), C = 1
+G7.99   L = 8         maxcut = 8  [flat] identity OK (1 cut, 7 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.100  L = 169/24    maxcut = 7  [T] identity OK (1 cut, 9 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000112 (class distances 91/96, 65/72, 13/48), C = 1
+G7.101  L = 36/5      maxcut = 7  [T] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0112220 (class distances 3/5, 24/25, 3/5), C = 1
+G7.102  L = 8         maxcut = 8  [flat] identity OK (1 cut, 4 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.103  L = 7         maxcut = 7  [flat] bipartite: identity OK (7 pair cuts)
+G7.104  L = 121/20    maxcut = 6  [T] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0122211 (class distances 11/20, 11/20, 99/100), C = 1
+G7.105  L = 7         maxcut = 7  [flat] bipartite: identity OK (7 pair cuts)
+G7.106  L = 121/20    maxcut = 6  [T] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0111221 (class distances 11/20, 11/20, 99/100), C = 1
+G7.107  L = 8         maxcut = 8  [flat] bipartite: identity OK (8 pair cuts)
+G7.108  L = 7         maxcut = 7  [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.109  L = 169/24    maxcut = 7  [T] identity OK (1 cut, 10 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0122211 (class distances 13/24, 13/24, 143/144), C = 1
+G7.110  L = 7         maxcut = 7  [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 015, C = 1
+G7.111  L = 25/4      maxcut = 6  [T] identity OK (2 cuts, 2 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000112 (class distances 15/16, 5/8, 5/8), C = 1
+G7.112  L = 8         maxcut = 8  [flat] identity OK (1 cut, 9 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.113  L = 169/24    maxcut = 7  [T] GAP witness OK: semimetric, C(d) = 61469232147408084/61553523901073989 <= 1, sum_E d = 7.069717968 > L
+G7.114  L = 8         maxcut = 8  [flat] identity OK (1 cut, 7 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.115  L = 8         maxcut = 8  [flat] bipartite: identity OK (8 pair cuts)
+G7.116  L = 9         maxcut = 9  [flat] bipartite: identity OK (9 pair cuts)
+G7.117  L = 8         maxcut = 8  [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.118  L = 8         maxcut = 8  [flat] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.119  L = 8         maxcut = 8  [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.120  L = 9         maxcut = 9  [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.121  L = 9         maxcut = 9  [flat] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.122  L = 961/120   maxcut = 8  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000112 (class distances 589/600, 341/360, 31/240), C = 1
+G7.123  L = 225/28    maxcut = 8  [T] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0012220 (class distances 15/28, 195/196, 15/28), C = 1
+G7.124  L = 9         maxcut = 9  [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.125  L = 8         maxcut = 8  [flat] bipartite: identity OK (8 pair cuts)
+G7.126  L = 7         maxcut = 7  [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.127  L = 169/24    maxcut = 7  [T] identity OK (1 cut, 10 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0122211 (class distances 13/24, 13/24, 143/144), C = 1
+G7.128  L = 9         maxcut = 9  [flat] bipartite: identity OK (9 pair cuts)
+G7.129  L = 8         maxcut = 8  [flat] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.130  L = 8         maxcut = 8  [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.131  L = 8         maxcut = 8  [flat] identity OK (1 cut, 12 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.132  L = 8         maxcut = 8  [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.133  L = 8         maxcut = 8  [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.134  L = 8         maxcut = 8  [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.135  L = 36/5      maxcut = 7  [T] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000112 (class distances 24/25, 3/5, 3/5), C = 1
+G7.136  L = 9         maxcut = 9  [flat] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.137  L = 9         maxcut = 9  [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.138  L = 961/120   maxcut = 8  [T] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000112 (class distances 589/600, 341/360, 31/240), C = 1
+G7.139  L = 961/120   maxcut = 8  [T] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000112 (class distances 589/600, 341/360, 31/240), C = 1
+G7.140  L = 961/120   maxcut = 8  [T] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000112 (class distances 589/600, 341/360, 31/240), C = 1
+G7.141  L = 9         maxcut = 9  [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.142  L = 8         maxcut = 8  [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.143  L = 49/6      maxcut = 8  [T] identity OK (1 cut, 7 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 7/12, 35/36, 7/12), C = 1
+G7.144  L = 8         maxcut = 8  [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 2345, C = 1
+G7.145  L = 49/6      maxcut = 8  [T] GAP witness OK: semimetric, C(d) = 32732714032/32769176841 <= 1, sum_E d = 8.210281626 > L
+G7.146  L = 8         maxcut = 8  [flat] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.147  L = 36/5      maxcut = 7  [T] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 3/5, 24/25, 3/5), C = 1
+G7.148  L = 8         maxcut = 8  [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0234, C = 1
+G7.149  L = 36/5      maxcut = 7  [T] identity OK (1 cut, 12 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 3/5, 24/25, 3/5), C = 1
+G7.150  L = 7         maxcut = 7  [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0234, C = 1
+G7.151  L = 49/6      maxcut = 8  [T] identity OK (1 cut, 11 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 7/12, 35/36, 7/12), C = 1
+G7.152  L = 8         maxcut = 8  [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0135, C = 1
+G7.153  L = 121/16    maxcut = 7  [T] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0121210 (class distances 55/64, 11/16, 11/16), C = 1
+G7.154  L = 49/6      maxcut = 8  [T] identity OK (1 cut, 12 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000121 (class distances 35/36, 7/12, 7/12), C = 1
+G7.155  L = 8         maxcut = 8  [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.156  L = 36/5      maxcut = 7  [T] GAP witness OK: semimetric, C(d) = 53857781/53916093 <= 1, sum_E d = 7.237373737 > L
+G7.157  L = 225/28    maxcut = 8  [T] identity OK (1 cut, 12 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0122211 (class distances 15/28, 15/28, 195/196), C = 1
+G7.158  L = 8         maxcut = 8  [flat] identity OK (1 cut, 12 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 015, C = 1
+G7.159  L = 36/5      maxcut = 7  [T] identity OK (1 cut, 12 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0011102 (class distances 24/25, 3/5, 3/5), C = 1
+G7.160  L = 49/6      maxcut = 8  [T] identity OK (1 cut, 9 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 7/12, 35/36, 7/12), C = 1
+G7.161  L = 225/28    maxcut = 8  [T] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0012202 (class distances 15/28, 195/196, 15/28), C = 1
+G7.162  L = 169/20    maxcut = 8  [T] identity OK (1 cut, 12 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0011102 (class distances 91/100, 13/20, 13/20), C = 1
+G7.163  L = 10        maxcut = 10 [flat] bipartite: identity OK (10 pair cuts)
+G7.164  L = 10        maxcut = 10 [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.165  L = 10        maxcut = 10 [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.166  L = 10        maxcut = 10 [flat] identity OK (1 cut, 10 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.167  L = 9         maxcut = 9  [flat] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.168  L = 64/7      maxcut = 9  [T] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 4/7, 48/49, 4/7), C = 1
+G7.169  L = 9         maxcut = 9  [flat] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.170  L = 49/6      maxcut = 8  [T] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 7/12, 35/36, 7/12), C = 1
+G7.171  L = 64/7      maxcut = 9  [T] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 4/7, 48/49, 4/7), C = 1
+G7.172  L = 9         maxcut = 9  [flat] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.173  L = 64/7      maxcut = 9  [T] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 4/7, 48/49, 4/7), C = 1
+G7.174  L = 9         maxcut = 9  [flat] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.175  L = 49/6      maxcut = 8  [T] identity OK (1 cut, 12 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 7/12, 35/36, 7/12), C = 1
+G7.176  L = 9         maxcut = 9  [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0234, C = 1
+G7.177  L = 25/3      maxcut = 8  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0122210 (class distances 5/9, 5/6, 5/6), C = 1
+G7.178  L = 64/7      maxcut = 9  [T] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 4/7, 48/49, 4/7), C = 1
+G7.179  L = 81/8      maxcut = 10 [T] identity OK (1 cut, 3 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 9/16, 63/64, 9/16), C = 1
+G7.180  L = 81/8      maxcut = 10 [T] identity OK (1 cut, 3 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 9/16, 63/64, 9/16), C = 1
+G7.181  L = 10        maxcut = 10 [flat] bipartite: identity OK (10 pair cuts)
+G7.182  L = 9         maxcut = 9  [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 345, C = 1
+G7.183  L = 10        maxcut = 10 [flat] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.184  L = 9         maxcut = 9  [flat] identity OK (1 cut, 11 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.185  L = 10        maxcut = 10 [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.186  L = 10        maxcut = 10 [flat] bipartite: identity OK (10 pair cuts)
+G7.187  L = 9         maxcut = 9  [flat] identity OK (1 cut, 11 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.188  L = 9         maxcut = 9  [flat] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.189  L = 9         maxcut = 9  [flat] identity OK (1 cut, 12 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.190  L = 49/6      maxcut = 8  [T] identity OK (1 cut, 9 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000112 (class distances 35/36, 7/12, 7/12), C = 1
+G7.191  L = 49/6      maxcut = 8  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000112 (class distances 35/36, 7/12, 7/12), C = 1
+G7.192  L = 49/6      maxcut = 8  [T] identity OK (1 cut, 7 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000112 (class distances 35/36, 7/12, 7/12), C = 1
+G7.193  L = 10        maxcut = 10 [flat] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.194  L = 9         maxcut = 9  [flat] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.195  L = 9         maxcut = 9  [flat] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.196  L = 10        maxcut = 10 [flat] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.197  L = 11        maxcut = 11 [flat] bipartite: identity OK (11 pair cuts)
+G7.198  L = 10        maxcut = 10 [flat] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.199  L = 10        maxcut = 10 [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.200  L = 11        maxcut = 11 [flat] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.201  L = 11        maxcut = 11 [flat] identity OK (1 cut, 12 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.202  L = 11        maxcut = 11 [flat] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.203  L = 10        maxcut = 10 [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.204  L = 9         maxcut = 9  [flat] identity OK (1 cut, 11 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.205  L = 10        maxcut = 10 [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.206  L = 10        maxcut = 10 [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.207  L = 9         maxcut = 9  [flat] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.208  L = 10        maxcut = 10 [flat] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.209  L = 11        maxcut = 11 [flat] identity OK (1 cut, 11 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.210  L = 12        maxcut = 12 [flat] bipartite: identity OK (12 pair cuts)
+G7.211  L = 12        maxcut = 12 [flat] identity OK (1 cut, 2 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.212  L = 11        maxcut = 11 [flat] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.213  L = 12        maxcut = 12 [flat] identity OK (1 cut, 1 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.214  L = 12        maxcut = 12 [flat] identity OK (1 cut, 2 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.215  L = 6         maxcut = 6  [flat] bipartite: identity OK (6 pair cuts)
+G7.216  L = 121/20    maxcut = 6  [T] identity OK (1 cut, 12 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 11/20, 99/100, 11/20), C = 1
+G7.217  L = 25/4      maxcut = 6  [T] GAP witness OK: semimetric, C(d) = 544198910/546028413 <= 1, sum_E d = 6.306710870 > L
+G7.218  L = 27/4      maxcut = 6  [T] identity OK (1 cut, 6 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 3/4, 3/4, 3/4), C = 1
+G7.219  L = 6         maxcut = 6  [flat] bipartite: identity OK (6 pair cuts)
+G7.220  L = 7         maxcut = 7  [flat] bipartite: identity OK (7 pair cuts)
+G7.221  L = 121/20    maxcut = 6  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 11/20, 99/100, 11/20), C = 1
+G7.222  L = 121/20    maxcut = 6  [T] GAP witness OK: semimetric, C(d) = 0.998669134457 <= 1, sum_E d = 6.069081697 > L
+G7.223  L = 121/20    maxcut = 6  [T] GAP witness OK: semimetric, C(d) = 13253235818032/13284698827233 <= 1, sum_E d = 6.093299009 > L
+G7.224  L = 121/20    maxcut = 6  [T] GAP witness OK: semimetric, C(d) = 2864677200/2873236511 <= 1, sum_E d = 6.091813358 > L
+G7.225  L = 6         maxcut = 6  [flat] GAP witness OK: semimetric, C(d) = 0.999841035768 <= 1, sum_E d = 6.002819512 > L
+G7.226  L = 169/24    maxcut = 7  [T] identity OK (1 cut, 12 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 13/24, 143/144, 13/24), C = 1
+G7.227  L = 169/24    maxcut = 7  [T] identity OK (1 cut, 12 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001211 (class distances 143/144, 13/24, 13/24), C = 1
+G7.228  L = 25/4      maxcut = 6  [T] GAP witness OK: semimetric, C(d) = 0.996090201855 <= 1, sum_E d = 6.328701172 > L
+G7.229  L = 25/4      maxcut = 6  [T] GAP witness OK: semimetric, C(d) = 0.993666076162 <= 1, sum_E d = 6.361657276 > L
+G7.230  L = 7         maxcut = 7  [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.231  L = 25/4      maxcut = 6  [T] GAP witness OK: semimetric, C(d) = 0.998051449165 <= 1, sum_E d = 6.289303059 > L
+G7.232  L = 36/5      maxcut = 7  [T] GAP witness OK: semimetric, C(d) = 0.999883266504 <= 1, sum_E d = 7.202680113 > L
+G7.233  L = 169/24    maxcut = 7  [T] GAP witness OK: semimetric, C(d) = 2062862668397344/2067548069907409 <= 1, sum_E d = 7.103864194 > L
+G7.234  L = 169/24    maxcut = 7  [T] GAP witness OK: semimetric, C(d) = 104227044501708480/104585862432529427 <= 1, sum_E d = 7.089293709 > L
+G7.235  L = 121/16    maxcut = 7  [T] identity OK (1 cut, 10 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 55/64, 11/16, 11/16), C = 1
+G7.236  L = 7         maxcut = 7  [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.237  L = 25/4      maxcut = 6  [T] identity OK (2 cuts, 2 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001122 (class distances 5/8, 15/16, 5/8), C = 1
+G7.238  L = 169/24    maxcut = 7  [T] identity OK (1 cut, 7 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 13/24, 143/144, 13/24), C = 1
+G7.239  L = 7         maxcut = 7  [flat] identity OK (2 cuts, 4 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.240  L = 169/24    maxcut = 7  [T] GAP witness OK: semimetric, C(d) = 0.996743177582 <= 1, sum_E d = 7.100885333 > L
+G7.241  L = 169/24    maxcut = 7  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0012220 (class distances 13/24, 143/144, 13/24), C = 1
+G7.242  L = 225/28    maxcut = 8  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 15/28, 195/196, 15/28), C = 1
+G7.243  L = 36/5      maxcut = 7  [T] GAP witness OK: semimetric, C(d) = 76783159284656/76875257243075 <= 1, sum_E d = 7.216050420 > L
+G7.244  L = 36/5      maxcut = 7  [T] GAP witness OK: semimetric, C(d) = 0.997568477294 <= 1, sum_E d = 7.254972662 > L
+G7.245  L = 8         maxcut = 8  [flat] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.246  L = 36/5      maxcut = 7  [T] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 24/25, 3/5, 3/5), C = 1
+G7.247  L = 36/5      maxcut = 7  [T] GAP witness OK: semimetric, C(d) = 0.999853161554 <= 1, sum_E d = 7.203105017 > L
+G7.248  L = 36/5      maxcut = 7  [T] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 24/25, 3/5, 3/5), C = 1
+G7.249  L = 8         maxcut = 8  [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 345, C = 1
+G7.250  L = 225/28    maxcut = 8  [T] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0012220 (class distances 15/28, 195/196, 15/28), C = 1
+G7.251  L = 49/6      maxcut = 8  [T] identity OK (1 cut, 8 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001122 (class distances 7/12, 35/36, 7/12), C = 1
+G7.252  L = 225/28    maxcut = 8  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 15/28, 195/196, 15/28), C = 1
+G7.253  L = 961/120   maxcut = 8  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 589/600, 31/240, 341/360), C = 1
+G7.254  L = 225/28    maxcut = 8  [T] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0012220 (class distances 15/28, 195/196, 15/28), C = 1
+G7.255  L = 169/20    maxcut = 8  [T] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 91/100, 13/20, 13/20), C = 1
+G7.256  L = 169/24    maxcut = 7  [T] identity OK (1 cut, 12 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 13/24, 143/144, 13/24), C = 1
+G7.257  L = 8         maxcut = 8  [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.258  L = 36/5      maxcut = 7  [T] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001122 (class distances 3/5, 24/25, 3/5), C = 1
+G7.259  L = 169/24    maxcut = 7  [T] identity OK (1 cut, 7 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 13/24, 143/144, 13/24), C = 1
+G7.260  L = 225/28    maxcut = 8  [T] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 15/28, 195/196, 15/28), C = 1
+G7.261  L = 8         maxcut = 8  [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.262  L = 8         maxcut = 8  [flat] identity OK (1 cut, 18 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0245, C = 1
+G7.263  L = 8         maxcut = 8  [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0245, C = 1
+G7.264  L = 225/28    maxcut = 8  [T] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 15/28, 195/196, 15/28), C = 1
+G7.265  L = 25/4      maxcut = 6  [T] identity OK (2 cuts, 2 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001122 (class distances 5/8, 15/16, 5/8), C = 1
+G7.266  L = 8         maxcut = 8  [flat] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.267  L = 36/5      maxcut = 7  [T] identity OK (2 cuts, 9 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001122 (class distances 3/5, 24/25, 3/5), C = 1
+G7.268  L = 169/24    maxcut = 7  [T] identity OK (1 cut, 7 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 13/24, 143/144, 13/24), C = 1
+G7.269  L = 7         maxcut = 7  [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.270  L = 169/24    maxcut = 7  [T] GAP witness OK: semimetric, C(d) = 0.999798718242 <= 1, sum_E d = 7.045371483 > L
+G7.271  L = 27/4      maxcut = 6  [T] identity OK (3 cuts, 0 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001221 (class distances 3/4, 3/4, 3/4), C = 1
+G7.272  L = 225/28    maxcut = 8  [T] identity OK (1 cut, 6 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 15/28, 195/196, 15/28), C = 1
+G7.273  L = 8         maxcut = 8  [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.274  L = 121/16    maxcut = 7  [T] identity OK (2 cuts, 13 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001221 (class distances 55/64, 11/16, 11/16), C = 1
+G7.275  L = 169/24    maxcut = 7  [T] GAP witness OK: semimetric, C(d) = 0.993045052688 <= 1, sum_E d = 7.194354846 > L
+G7.276  L = 225/28    maxcut = 8  [T] GAP witness OK: semimetric, C(d) = 0.999452635171 <= 1, sum_E d = 8.050267922 > L
+G7.277  L = 9         maxcut = 9  [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.278  L = 49/6      maxcut = 8  [T] identity OK (1 cut, 9 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001122 (class distances 7/12, 35/36, 7/12), C = 1
+G7.279  L = 225/28    maxcut = 8  [T] identity OK (1 cut, 10 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 15/28, 195/196, 15/28), C = 1
+G7.280  L = 225/28    maxcut = 8  [T] identity OK (1 cut, 6 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 15/28, 195/196, 15/28), C = 1
+G7.281  L = 289/32    maxcut = 9  [T] identity OK (1 cut, 7 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 17/32, 255/256, 17/32), C = 1
+G7.282  L = 9         maxcut = 9  [flat] identity OK (1 cut, 11 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.283  L = 25/3      maxcut = 8  [T] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001221 (class distances 5/6, 5/6, 5/9), C = 1
+G7.284  L = 225/28    maxcut = 8  [T] GAP witness OK: semimetric, C(d) = 0.999972594739 <= 1, sum_E d = 8.039095426 > L
+G7.285  L = 225/28    maxcut = 8  [T] GAP witness OK: semimetric, C(d) = 0.998777278587 <= 1, sum_E d = 8.065086984 > L
+G7.286  L = 289/32    maxcut = 9  [T] identity OK (1 cut, 7 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 17/32, 255/256, 17/32), C = 1
+G7.287  L = 9         maxcut = 9  [flat] identity OK (1 cut, 12 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 01234, C = 1
+G7.288  L = 9         maxcut = 9  [flat] identity OK (1 cut, 12 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 01234, C = 1
+G7.289  L = 10        maxcut = 10 [flat] identity OK (1 cut, 7 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 01234, C = 1
+G7.290  L = 10        maxcut = 10 [flat] identity OK (1 cut, 7 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 01234, C = 1
+G7.291  L = 121/20    maxcut = 6  [T] GAP witness OK: semimetric, C(d) = 0.996856219995 <= 1, sum_E d = 6.104092882 > L
+G7.292  L = 8         maxcut = 8  [flat] bipartite: identity OK (8 pair cuts)
+G7.293  L = 169/24    maxcut = 7  [T] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 13/24, 143/144, 13/24), C = 1
+G7.294  L = 169/24    maxcut = 7  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 13/24, 143/144, 13/24), C = 1
+G7.295  L = 169/24    maxcut = 7  [T] GAP witness OK: semimetric, C(d) = 70530521608940/70565477730759 <= 1, sum_E d = 7.048102455 > L
+G7.296  L = 7         maxcut = 7  [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.297  L = 7         maxcut = 7  [flat] identity OK (1 cut, 18 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.298  L = 7         maxcut = 7  [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.299  L = 7         maxcut = 7  [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.300  L = 7         maxcut = 7  [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.301  L = 225/28    maxcut = 8  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 15/28, 195/196, 15/28), C = 1
+G7.302  L = 8         maxcut = 8  [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.303  L = 36/5      maxcut = 7  [T] GAP witness OK: semimetric, C(d) = 110026901298428640/110041275482130649 <= 1, sum_E d = 7.202454984 > L
+G7.304  L = 36/5      maxcut = 7  [T] GAP witness OK: semimetric, C(d) = 0.998713322360 <= 1, sum_E d = 7.214905332 > L
+G7.305  L = 8         maxcut = 8  [flat] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 1234, C = 1
+G7.306  L = 8         maxcut = 8  [flat] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.307  L = 36/5      maxcut = 7  [T] identity OK (1 cut, 18 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 24/25, 3/5, 3/5), C = 1
+G7.308  L = 36/5      maxcut = 7  [T] GAP witness OK: semimetric, C(d) = 0.999981283860 <= 1, sum_E d = 7.200407452 > L
+G7.309  L = 36/5      maxcut = 7  [T] identity OK (1 cut, 12 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 24/25, 3/5, 3/5), C = 1
+G7.310  L = 225/28    maxcut = 8  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 15/28, 195/196, 15/28), C = 1
+G7.311  L = 225/28    maxcut = 8  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 15/28, 195/196, 15/28), C = 1
+G7.312  L = 961/120   maxcut = 8  [T] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 589/600, 341/360, 31/240), C = 1
+G7.313  L = 169/20    maxcut = 8  [T] identity OK (1 cut, 10 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 91/100, 13/20, 13/20), C = 1
+G7.314  L = 169/24    maxcut = 7  [T] identity OK (1 cut, 11 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001121 (class distances 143/144, 13/24, 13/24), C = 1
+G7.315  L = 8         maxcut = 8  [flat] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.316  L = 169/24    maxcut = 7  [T] identity OK (1 cut, 8 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001121 (class distances 143/144, 13/24, 13/24), C = 1
+G7.317  L = 8         maxcut = 8  [flat] identity OK (1 cut, 10 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.318  L = 8         maxcut = 8  [flat] identity OK (1 cut, 10 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.319  L = 289/32    maxcut = 9  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 17/32, 255/256, 17/32), C = 1
+G7.320  L = 9         maxcut = 9  [flat] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.321  L = 49/6      maxcut = 8  [T] identity OK (1 cut, 12 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 35/36, 7/12, 7/12), C = 1
+G7.322  L = 49/6      maxcut = 8  [T] identity OK (1 cut, 9 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 35/36, 7/12, 7/12), C = 1
+G7.323  L = 49/6      maxcut = 8  [T] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 35/36, 7/12, 7/12), C = 1
+G7.324  L = 49/6      maxcut = 8  [T] identity OK (1 cut, 11 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 35/36, 7/12, 7/12), C = 1
+G7.325  L = 289/32    maxcut = 9  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 17/32, 255/256, 17/32), C = 1
+G7.326  L = 289/32    maxcut = 9  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 17/32, 255/256, 17/32), C = 1
+G7.327  L = 9         maxcut = 9  [flat] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.328  L = 75/8      maxcut = 9  [T] identity OK (1 cut, 10 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 15/16, 5/8, 5/8), C = 1
+G7.329  L = 8         maxcut = 8  [flat] identity OK (1 cut, 11 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.330  L = 49/6      maxcut = 8  [T] identity OK (1 cut, 8 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001121 (class distances 35/36, 7/12, 7/12), C = 1
+G7.331  L = 9         maxcut = 9  [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.332  L = 9         maxcut = 9  [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.333  L = 25/3      maxcut = 8  [T] identity OK (1 cut, 9 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001221 (class distances 5/6, 5/6, 5/9), C = 1
+G7.334  L = 9         maxcut = 9  [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.335  L = 225/28    maxcut = 8  [T] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 15/28, 195/196, 15/28), C = 1
+G7.336  L = 169/24    maxcut = 7  [T] GAP witness OK: semimetric, C(d) = 0.994546423703 <= 1, sum_E d = 7.159279370 > L
+G7.337  L = 9         maxcut = 9  [flat] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.338  L = 225/28    maxcut = 8  [T] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 15/28, 195/196, 15/28), C = 1
+G7.339  L = 8         maxcut = 8  [flat] identity OK (1 cut, 11 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.340  L = 8         maxcut = 8  [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.341  L = 225/28    maxcut = 8  [T] identity OK (1 cut, 7 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0111200 (class distances 195/196, 15/28, 15/28), C = 1
+G7.342  L = 9         maxcut = 9  [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.343  L = 9         maxcut = 9  [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.344  L = 25/3      maxcut = 8  [T] identity OK (1 cut, 9 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001221 (class distances 5/6, 5/6, 5/9), C = 1
+G7.345  L = 961/120   maxcut = 8  [T] GAP witness OK: semimetric, C(d) = 0.998899665252 <= 1, sum_E d = 8.032394543 > L
+G7.346  L = 9         maxcut = 9  [flat] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.347  L = 8         maxcut = 8  [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 1234, C = 1
+G7.348  L = 8         maxcut = 8  [flat] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 2345, C = 1
+G7.349  L = 9         maxcut = 9  [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 2345, C = 1
+G7.350  L = 169/20    maxcut = 8  [T] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001122 (class distances 13/20, 91/100, 13/20), C = 1
+G7.351  L = 49/6      maxcut = 8  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001121 (class distances 35/36, 7/12, 7/12), C = 1
+G7.352  L = 9         maxcut = 9  [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 2345, C = 1
+G7.353  L = 9         maxcut = 9  [flat] identity OK (1 cut, 6 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 2345, C = 1
+G7.354  L = 9         maxcut = 9  [flat] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 2345, C = 1
+G7.355  L = 225/28    maxcut = 8  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 15/28, 195/196, 15/28), C = 1
+G7.356  L = 169/20    maxcut = 8  [T] identity OK (1 cut, 11 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001122 (class distances 13/20, 91/100, 13/20), C = 1
+G7.357  L = 49/6      maxcut = 8  [T] identity OK (1 cut, 7 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001121 (class distances 35/36, 7/12, 7/12), C = 1
+G7.358  L = 169/20    maxcut = 8  [T] GAP witness OK: semimetric, C(d) = 0.996634200068 <= 1, sum_E d = 8.533219507 > L
+G7.359  L = 9         maxcut = 9  [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.360  L = 10        maxcut = 10 [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.361  L = 10        maxcut = 10 [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.362  L = 9         maxcut = 9  [flat] identity OK (1 cut, 10 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.363  L = 289/32    maxcut = 9  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0012220 (class distances 17/32, 255/256, 17/32), C = 1
+G7.364  L = 10        maxcut = 10 [flat] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.365  L = 75/8      maxcut = 9  [T] identity OK (1 cut, 5 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001122 (class distances 5/8, 15/16, 5/8), C = 1
+G7.366  L = 2209/240  maxcut = 9  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001212 (class distances 799/960, 1081/1200, 329/720), C = 1
+G7.367  L = 64/7      maxcut = 9  [T] identity OK (1 cut, 11 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001211 (class distances 48/49, 4/7, 4/7), C = 1
+G7.368  L = 9         maxcut = 9  [flat] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 345, C = 1
+G7.369  L = 289/32    maxcut = 9  [T] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0012220 (class distances 17/32, 255/256, 17/32), C = 1
+G7.370  L = 289/32    maxcut = 9  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0012220 (class distances 17/32, 255/256, 17/32), C = 1
+G7.371  L = 75/8      maxcut = 9  [T] identity OK (1 cut, 5 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 15/16, 5/8, 5/8), C = 1
+G7.372  L = 2209/240  maxcut = 9  [T] identity OK (1 cut, 7 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001122 (class distances 329/720, 1081/1200, 799/960), C = 1
+G7.373  L = 2209/240  maxcut = 9  [T] identity OK (1 cut, 7 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001122 (class distances 329/720, 1081/1200, 799/960), C = 1
+G7.374  L = 81/8      maxcut = 10 [T] identity OK (1 cut, 4 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 9/16, 63/64, 9/16), C = 1
+G7.375  L = 81/8      maxcut = 10 [T] identity OK (1 cut, 4 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 9/16, 63/64, 9/16), C = 1
+G7.376  L = 8         maxcut = 8  [flat] bipartite: identity OK (8 pair cuts)
+G7.377  L = 169/24    maxcut = 7  [T] GAP witness OK: semimetric, C(d) = 41513170307328/41622797858593 <= 1, sum_E d = 7.087144523 > L
+G7.378  L = 225/28    maxcut = 8  [T] identity OK (1 cut, 7 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 15/28, 195/196, 15/28), C = 1
+G7.379  L = 8         maxcut = 8  [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.380  L = 36/5      maxcut = 7  [T] GAP witness OK: semimetric, C(d) = 84438385/84574216 <= 1, sum_E d = 7.234848485 > L
+G7.381  L = 225/28    maxcut = 8  [T] GAP witness OK: semimetric, C(d) = 26554/26607 <= 1, sum_E d = 8.093537415 > L
+G7.382  L = 961/120   maxcut = 8  [T] GAP witness OK: semimetric, C(d) = 0.999096662508 <= 1, sum_E d = 8.032953162 > L
+G7.383  L = 169/20    maxcut = 8  [T] identity OK (1 cut, 11 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 91/100, 13/20, 13/20), C = 1
+G7.384  L = 9         maxcut = 9  [flat] bipartite: identity OK (9 pair cuts)
+G7.385  L = 225/28    maxcut = 8  [T] identity OK (1 cut, 7 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 15/28, 195/196, 15/28), C = 1
+G7.386  L = 8         maxcut = 8  [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.387  L = 8         maxcut = 8  [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.388  L = 8         maxcut = 8  [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 345, C = 1
+G7.389  L = 289/32    maxcut = 9  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 17/32, 255/256, 17/32), C = 1
+G7.390  L = 9         maxcut = 9  [flat] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.391  L = 49/6      maxcut = 8  [T] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 35/36, 7/12, 7/12), C = 1
+G7.392  L = 49/6      maxcut = 8  [T] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 35/36, 7/12, 7/12), C = 1
+G7.393  L = 9         maxcut = 9  [flat] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.394  L = 49/6      maxcut = 8  [T] identity OK (1 cut, 10 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 35/36, 7/12, 7/12), C = 1
+G7.395  L = 49/6      maxcut = 8  [T] identity OK (1 cut, 11 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 35/36, 7/12, 7/12), C = 1
+G7.396  L = 289/32    maxcut = 9  [T] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 17/32, 255/256, 17/32), C = 1
+G7.397  L = 289/32    maxcut = 9  [T] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 17/32, 255/256, 17/32), C = 1
+G7.398  L = 9         maxcut = 9  [flat] identity OK (1 cut, 8 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.399  L = 9         maxcut = 9  [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 345, C = 1
+G7.400  L = 9         maxcut = 9  [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 345, C = 1
+G7.401  L = 75/8      maxcut = 9  [T] identity OK (1 cut, 6 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 15/16, 5/8, 5/8), C = 1
+G7.402  L = 225/28    maxcut = 8  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 15/28, 195/196, 15/28), C = 1
+G7.403  L = 169/24    maxcut = 7  [T] GAP witness OK: semimetric, C(d) = 0.997822520926 <= 1, sum_E d = 7.087734221 > L
+G7.404  L = 169/24    maxcut = 7  [T] GAP witness OK: semimetric, C(d) = 0.997093033135 <= 1, sum_E d = 7.096805651 > L
+G7.405  L = 169/24    maxcut = 7  [T] GAP witness OK: semimetric, C(d) = 0.998900212748 <= 1, sum_E d = 7.062681044 > L
+G7.406  L = 9         maxcut = 9  [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.407  L = 225/28    maxcut = 8  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 15/28, 195/196, 15/28), C = 1
+G7.408  L = 8         maxcut = 8  [flat] identity OK (2 cuts, 2 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.409  L = 8         maxcut = 8  [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.410  L = 8         maxcut = 8  [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.411  L = 8         maxcut = 8  [flat] identity OK (1 cut, 18 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.412  L = 9         maxcut = 9  [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.413  L = 9         maxcut = 9  [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.414  L = 25/3      maxcut = 8  [T] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001221 (class distances 5/6, 5/6, 5/9), C = 1
+G7.415  L = 961/120   maxcut = 8  [T] GAP witness OK: semimetric, C(d) = 0.999582983954 <= 1, sum_E d = 8.017253114 > L
+G7.416  L = 225/28    maxcut = 8  [T] GAP witness OK: semimetric, C(d) = 0.998176025843 <= 1, sum_E d = 8.089736436 > L
+G7.417  L = 9         maxcut = 9  [flat] identity OK (1 cut, 19 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.418  L = 225/28    maxcut = 8  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 15/28, 195/196, 15/28), C = 1
+G7.419  L = 225/28    maxcut = 8  [T] identity OK (1 cut, 12 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0012011 (class distances 195/196, 15/28, 15/28), C = 1
+G7.420  L = 121/16    maxcut = 7  [T] GAP witness OK: semimetric, C(d) = 0.999741414766 <= 1, sum_E d = 7.573493370 > L
+G7.421  L = 8         maxcut = 8  [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 1235, C = 1
+G7.422  L = 49/6      maxcut = 8  [T] identity OK (1 cut, 11 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001121 (class distances 35/36, 7/12, 7/12), C = 1
+G7.423  L = 8         maxcut = 8  [flat] identity OK (1 cut, 18 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 1235, C = 1
+G7.424  L = 225/28    maxcut = 8  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0122020 (class distances 15/28, 195/196, 15/28), C = 1
+G7.425  L = 9         maxcut = 9  [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 1235, C = 1
+G7.426  L = 8         maxcut = 8  [flat] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 014, C = 1
+G7.427  L = 121/16    maxcut = 7  [T] GAP witness OK: semimetric, C(d) = 0.999748830034 <= 1, sum_E d = 7.563329062 > L
+G7.428  L = 8         maxcut = 8  [flat] identity OK (1 cut, 20 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 345, C = 1
+G7.429  L = 8         maxcut = 8  [flat] identity OK (1 cut, 12 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 1235, C = 1
+G7.430  L = 49/6      maxcut = 8  [T] identity OK (1 cut, 11 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0011210 (class distances 35/36, 7/12, 7/12), C = 1
+G7.431  L = 169/20    maxcut = 8  [T] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001122 (class distances 13/20, 91/100, 13/20), C = 1
+G7.432  L = 9         maxcut = 9  [flat] identity OK (1 cut, 19 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 1235, C = 1
+G7.433  L = 49/6      maxcut = 8  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001121 (class distances 35/36, 7/12, 7/12), C = 1
+G7.434  L = 225/28    maxcut = 8  [T] GAP witness OK: semimetric, C(d) = 0.999755534385 <= 1, sum_E d = 8.039406656 > L
+G7.435  L = 25/3      maxcut = 8  [T] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0122021 (class distances 5/9, 5/6, 5/6), C = 1
+G7.436  L = 9         maxcut = 9  [flat] identity OK (1 cut, 19 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 1235, C = 1
+G7.437  L = 9         maxcut = 9  [flat] identity OK (1 cut, 18 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 1235, C = 1
+G7.438  L = 225/28    maxcut = 8  [T] GAP witness OK: semimetric, C(d) = 0.999202351384 <= 1, sum_E d = 8.049314395 > L
+G7.439  L = 49/6      maxcut = 8  [T] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001211 (class distances 35/36, 7/12, 7/12), C = 1
+G7.440  L = 121/16    maxcut = 7  [T] identity OK (2 cuts, 5 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001122 (class distances 11/16, 55/64, 11/16), C = 1
+G7.441  L = 8         maxcut = 8  [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 045, C = 1
+G7.442  L = 225/28    maxcut = 8  [T] identity OK (1 cut, 7 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0112001 (class distances 195/196, 15/28, 15/28), C = 1
+G7.443  L = 169/20    maxcut = 8  [T] identity OK (1 cut, 8 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001122 (class distances 13/20, 91/100, 13/20), C = 1
+G7.444  L = 49/6      maxcut = 8  [T] GAP witness OK: semimetric, C(d) = 0.998222120725 <= 1, sum_E d = 8.205049845 > L
+G7.445  L = 225/28    maxcut = 8  [T] GAP witness OK: semimetric, C(d) = 1899912257467840/1904736261695601 <= 1, sum_E d = 8.095982423 > L
+G7.446  L = 169/20    maxcut = 8  [T] GAP witness OK: semimetric, C(d) = 20987627972991/21027851224006 <= 1, sum_E d = 8.482060705 > L
+G7.447  L = 8         maxcut = 8  [flat] identity OK (2 cuts, 1 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.448  L = 8         maxcut = 8  [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0125, C = 1
+G7.449  L = 225/28    maxcut = 8  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0120022 (class distances 15/28, 195/196, 15/28), C = 1
+G7.450  L = 9         maxcut = 9  [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0125, C = 1
+G7.451  L = 8         maxcut = 8  [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0125, C = 1
+G7.452  L = 8         maxcut = 8  [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 034, C = 1
+G7.453  L = 25/3      maxcut = 8  [T] identity OK (1 cut, 9 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001122 (class distances 5/9, 5/6, 5/6), C = 1
+G7.454  L = 9         maxcut = 9  [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0125, C = 1
+G7.455  L = 9         maxcut = 9  [flat] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0125, C = 1
+G7.456  L = 225/28    maxcut = 8  [T] identity OK (3 cuts, 5 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0120022 (class distances 15/28, 195/196, 15/28), C = 1
+G7.457  L = 9         maxcut = 9  [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0125, C = 1
+G7.458  L = 10        maxcut = 10 [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.459  L = 10        maxcut = 10 [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.460  L = 10        maxcut = 10 [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.461  L = 10        maxcut = 10 [flat] identity OK (1 cut, 18 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.462  L = 289/32    maxcut = 9  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 17/32, 255/256, 17/32), C = 1
+G7.463  L = 75/8      maxcut = 9  [T] identity OK (1 cut, 5 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001122 (class distances 5/8, 15/16, 5/8), C = 1
+G7.464  L = 2209/240  maxcut = 9  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001212 (class distances 799/960, 1081/1200, 329/720), C = 1
+G7.465  L = 64/7      maxcut = 9  [T] identity OK (1 cut, 12 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001211 (class distances 48/49, 4/7, 4/7), C = 1
+G7.466  L = 9         maxcut = 9  [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 345, C = 1
+G7.467  L = 9         maxcut = 9  [flat] identity OK (1 cut, 11 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 1235, C = 1
+G7.468  L = 75/8      maxcut = 9  [T] identity OK (1 cut, 7 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 15/16, 5/8, 5/8), C = 1
+G7.469  L = 9         maxcut = 9  [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.470  L = 2209/240  maxcut = 9  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001122 (class distances 329/720, 1081/1200, 799/960), C = 1
+G7.471  L = 9         maxcut = 9  [flat] GAP witness OK: semimetric, C(d) = 0.999840832727 <= 1, sum_E d = 9.004284067 > L
+G7.472  L = 9         maxcut = 9  [flat] identity OK (1 cut, 10 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0134, C = 1
+G7.473  L = 25/3      maxcut = 8  [T] GAP witness OK: semimetric, C(d) = 0.994695451847 <= 1, sum_E d = 8.452093958 > L
+G7.474  L = 2209/240  maxcut = 9  [T] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001122 (class distances 329/720, 1081/1200, 799/960), C = 1
+G7.475  L = 81/8      maxcut = 10 [T] identity OK (1 cut, 4 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 9/16, 63/64, 9/16), C = 1
+G7.476  L = 81/8      maxcut = 10 [T] identity OK (1 cut, 4 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 9/16, 63/64, 9/16), C = 1
+G7.477  L = 7         maxcut = 7  [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.478  L = 25/4      maxcut = 6  [T] identity OK (2 cuts, 2 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0121202 (class distances 5/8, 15/16, 5/8), C = 1
+G7.479  L = 7         maxcut = 7  [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 035, C = 1
+G7.480  L = 8         maxcut = 8  [flat] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.481  L = 7         maxcut = 7  [flat] identity OK (2 cuts, 4 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.482  L = 169/24    maxcut = 7  [T] GAP witness OK: semimetric, C(d) = 0.997741533097 <= 1, sum_E d = 7.097496837 > L
+G7.483  L = 169/24    maxcut = 7  [T] GAP witness OK: semimetric, C(d) = 0.998823352220 <= 1, sum_E d = 7.062109348 > L
+G7.484  L = 7         maxcut = 7  [flat] identity OK (3 cuts, 0 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 035, C = 1
+G7.485  L = 8         maxcut = 8  [flat] identity OK (2 cuts, 0 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.486  L = 8         maxcut = 8  [flat] identity OK (1 cut, 19 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.487  L = 169/24    maxcut = 7  [T] GAP witness OK: semimetric, C(d) = 0.996941806608 <= 1, sum_E d = 7.101757654 > L
+G7.488  L = 8         maxcut = 8  [flat] identity OK (2 cuts, 0 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.489  L = 49/6      maxcut = 8  [T] identity OK (1 cut, 9 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 7/12, 35/36, 7/12), C = 1
+G7.490  L = 49/6      maxcut = 8  [T] GAP witness OK: semimetric, C(d) = 594684679184/596028091329 <= 1, sum_E d = 8.229575980 > L
+G7.491  L = 10        maxcut = 10 [flat] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.492  L = 10        maxcut = 10 [flat] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.493  L = 9         maxcut = 9  [flat] identity OK (1 cut, 8 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.494  L = 9         maxcut = 9  [flat] identity OK (1 cut, 4 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.495  L = 10        maxcut = 10 [flat] identity OK (1 cut, 11 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.496  L = 64/7      maxcut = 9  [T] identity OK (1 cut, 11 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 4/7, 48/49, 4/7), C = 1
+G7.497  L = 49/6      maxcut = 8  [T] GAP witness OK: semimetric, C(d) = 4558207797/4569357062 <= 1, sum_E d = 8.229589712 > L
+G7.498  L = 64/7      maxcut = 9  [T] identity OK (1 cut, 12 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 4/7, 48/49, 4/7), C = 1
+G7.499  L = 81/8      maxcut = 10 [T] identity OK (1 cut, 4 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 9/16, 63/64, 9/16), C = 1
+G7.500  L = 81/8      maxcut = 10 [T] identity OK (1 cut, 4 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000122 (class distances 9/16, 63/64, 9/16), C = 1
+G7.501  L = 361/36    maxcut = 10 [T] identity OK (1 cut, 5 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 19/36, 323/324, 19/36), C = 1
+G7.502  L = 10        maxcut = 10 [flat] identity OK (1 cut, 12 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.503  L = 64/7      maxcut = 9  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 48/49, 4/7, 4/7), C = 1
+G7.504  L = 64/7      maxcut = 9  [T] identity OK (1 cut, 11 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 48/49, 4/7, 4/7), C = 1
+G7.505  L = 64/7      maxcut = 9  [T] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 48/49, 4/7, 4/7), C = 1
+G7.506  L = 10        maxcut = 10 [flat] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 345, C = 1
+G7.507  L = 10        maxcut = 10 [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 345, C = 1
+G7.508  L = 361/36    maxcut = 10 [T] identity OK (1 cut, 4 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 19/36, 323/324, 19/36), C = 1
+G7.509  L = 10        maxcut = 10 [flat] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.510  L = 10        maxcut = 10 [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 345, C = 1
+G7.511  L = 10        maxcut = 10 [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 345, C = 1
+G7.512  L = 289/28    maxcut = 10 [T] identity OK (1 cut, 9 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 187/196, 17/28, 17/28), C = 1
+G7.513  L = 289/32    maxcut = 9  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 17/32, 255/256, 17/32), C = 1
+G7.514  L = 10        maxcut = 10 [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.515  L = 289/32    maxcut = 9  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 17/32, 255/256, 17/32), C = 1
+G7.516  L = 9         maxcut = 9  [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 045, C = 1
+G7.517  L = 169/20    maxcut = 8  [T] identity OK (1 cut, 8 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001221 (class distances 13/20, 91/100, 13/20), C = 1
+G7.518  L = 9         maxcut = 9  [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 045, C = 1
+G7.519  L = 10        maxcut = 10 [flat] identity OK (1 cut, 12 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.520  L = 2209/240  maxcut = 9  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001221 (class distances 799/960, 1081/1200, 329/720), C = 1
+G7.521  L = 9         maxcut = 9  [flat] GAP witness OK: semimetric, C(d) = 0.999840680439 <= 1, sum_E d = 9.004283228 > L
+G7.522  L = 10        maxcut = 10 [flat] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.523  L = 10        maxcut = 10 [flat] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.524  L = 11        maxcut = 11 [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.525  L = 11        maxcut = 11 [flat] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.526  L = 10        maxcut = 10 [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.527  L = 11        maxcut = 11 [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.528  L = 81/8      maxcut = 10 [T] identity OK (1 cut, 12 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001122 (class distances 27/32, 15/16, 3/8), C = 1
+G7.529  L = 10        maxcut = 10 [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.530  L = 10        maxcut = 10 [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 345, C = 1
+G7.531  L = 10        maxcut = 10 [flat] identity OK (1 cut, 18 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 345, C = 1
+G7.532  L = 289/28    maxcut = 10 [T] identity OK (1 cut, 12 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 187/196, 17/28, 17/28), C = 1
+G7.533  L = 10        maxcut = 10 [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.534  L = 10        maxcut = 10 [flat] identity OK (1 cut, 18 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.535  L = 2209/240  maxcut = 9  [T] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0012211 (class distances 799/960, 329/720, 1081/1200), C = 1
+G7.536  L = 2209/240  maxcut = 9  [T] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0012210 (class distances 799/960, 1081/1200, 329/720), C = 1
+G7.537  L = 10        maxcut = 10 [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.538  L = 2209/240  maxcut = 9  [T] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0012201 (class distances 799/960, 1081/1200, 329/720), C = 1
+G7.539  L = 10        maxcut = 10 [flat] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.540  L = 11        maxcut = 11 [flat] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.541  L = 64/7      maxcut = 9  [T] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001211 (class distances 48/49, 4/7, 4/7), C = 1
+G7.542  L = 9         maxcut = 9  [flat] identity OK (1 cut, 19 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.543  L = 9         maxcut = 9  [flat] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.544  L = 9         maxcut = 9  [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.545  L = 289/32    maxcut = 9  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 17/32, 255/256, 17/32), C = 1
+G7.546  L = 9         maxcut = 9  [flat] identity OK (1 cut, 19 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.547  L = 9         maxcut = 9  [flat] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.548  L = 9         maxcut = 9  [flat] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.549  L = 169/20    maxcut = 8  [T] identity OK (1 cut, 11 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001221 (class distances 13/20, 91/100, 13/20), C = 1
+G7.550  L = 169/20    maxcut = 8  [T] identity OK (1 cut, 11 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001221 (class distances 13/20, 91/100, 13/20), C = 1
+G7.551  L = 9         maxcut = 9  [flat] identity OK (1 cut, 7 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 345, C = 1
+G7.552  L = 9         maxcut = 9  [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 345, C = 1
+G7.553  L = 289/32    maxcut = 9  [T] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0012220 (class distances 17/32, 255/256, 17/32), C = 1
+G7.554  L = 10        maxcut = 10 [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.555  L = 10        maxcut = 10 [flat] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.556  L = 2209/240  maxcut = 9  [T] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001221 (class distances 799/960, 1081/1200, 329/720), C = 1
+G7.557  L = 9         maxcut = 9  [flat] identity OK (1 cut, 9 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.558  L = 289/32    maxcut = 9  [T] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0012220 (class distances 17/32, 255/256, 17/32), C = 1
+G7.559  L = 289/32    maxcut = 9  [T] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0012220 (class distances 17/32, 255/256, 17/32), C = 1
+G7.560  L = 10        maxcut = 10 [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.561  L = 9         maxcut = 9  [flat] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 245, C = 1
+G7.562  L = 10        maxcut = 10 [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.563  L = 2209/240  maxcut = 9  [T] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0012112 (class distances 799/960, 329/720, 1081/1200), C = 1
+G7.564  L = 64/7      maxcut = 9  [T] identity OK (1 cut, 12 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0012110 (class distances 48/49, 4/7, 4/7), C = 1
+G7.565  L = 10        maxcut = 10 [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.566  L = 9         maxcut = 9  [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.567  L = 169/20    maxcut = 8  [T] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0011221 (class distances 13/20, 13/20, 91/100), C = 1
+G7.568  L = 25/3      maxcut = 8  [T] identity OK (1 cut, 10 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001221 (class distances 5/9, 5/6, 5/6), C = 1
+G7.569  L = 49/6      maxcut = 8  [T] identity OK (1 cut, 9 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0000112 (class distances 35/36, 7/12, 7/12), C = 1
+G7.570  L = 10        maxcut = 10 [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.571  L = 9         maxcut = 9  [flat] identity OK (1 cut, 4 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.572  L = 9         maxcut = 9  [flat] identity OK (1 cut, 5 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.573  L = 10        maxcut = 10 [flat] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.574  L = 11        maxcut = 11 [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.575  L = 11        maxcut = 11 [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.576  L = 10        maxcut = 10 [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.577  L = 11        maxcut = 11 [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.578  L = 10        maxcut = 10 [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.579  L = 64/7      maxcut = 9  [T] identity OK (1 cut, 11 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0012110 (class distances 48/49, 4/7, 4/7), C = 1
+G7.580  L = 10        maxcut = 10 [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.581  L = 10        maxcut = 10 [flat] identity OK (1 cut, 12 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.582  L = 11        maxcut = 11 [flat] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.583  L = 12        maxcut = 12 [flat] identity OK (1 cut, 1 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.584  L = 11        maxcut = 11 [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.585  L = 11        maxcut = 11 [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.586  L = 12        maxcut = 12 [flat] identity OK (1 cut, 1 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.587  L = 12        maxcut = 12 [flat] identity OK (1 cut, 1 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.588  L = 81/8      maxcut = 10 [T] identity OK (1 cut, 8 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001122 (class distances 27/32, 15/16, 3/8), C = 1
+G7.589  L = 81/8      maxcut = 10 [T] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 9/16, 63/64, 9/16), C = 1
+G7.590  L = 121/12    maxcut = 10 [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001221 (class distances 11/12, 11/12, 11/36), C = 1
+G7.591  L = 10        maxcut = 10 [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 345, C = 1
+G7.592  L = 361/36    maxcut = 10 [T] identity OK (1 cut, 5 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0012220 (class distances 19/36, 323/324, 19/36), C = 1
+G7.593  L = 289/28    maxcut = 10 [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 187/196, 17/28, 17/28), C = 1
+G7.594  L = 49/5      maxcut = 9  [T] identity OK (1 cut, 6 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001122 (class distances 7/10, 21/25, 7/10), C = 1
+G7.595  L = 10        maxcut = 10 [flat] identity OK (2 cuts, 0 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0125, C = 1
+G7.596  L = 32/3      maxcut = 10 [T] identity OK (1 cut, 5 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001122 (class distances 2/3, 8/9, 2/3), C = 1
+G7.597  L = 32/3      maxcut = 10 [T] identity OK (1 cut, 5 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001122 (class distances 2/3, 8/9, 2/3), C = 1
+G7.598  L = 9         maxcut = 9  [flat] bipartite: identity OK (9 pair cuts)
+G7.599  L = 8         maxcut = 8  [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.600  L = 8         maxcut = 8  [flat] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.601  L = 9         maxcut = 9  [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.602  L = 49/6      maxcut = 8  [T] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 35/36, 7/12, 7/12), C = 1
+G7.603  L = 49/6      maxcut = 8  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 35/36, 7/12, 7/12), C = 1
+G7.604  L = 9         maxcut = 9  [flat] identity OK (1 cut, 10 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.605  L = 75/8      maxcut = 9  [T] identity OK (1 cut, 6 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 15/16, 5/8, 5/8), C = 1
+G7.606  L = 10        maxcut = 10 [flat] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.607  L = 64/7      maxcut = 9  [T] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 48/49, 4/7, 4/7), C = 1
+G7.608  L = 64/7      maxcut = 9  [T] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 48/49, 4/7, 4/7), C = 1
+G7.609  L = 10        maxcut = 10 [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.610  L = 64/7      maxcut = 9  [T] identity OK (1 cut, 12 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 48/49, 4/7, 4/7), C = 1
+G7.611  L = 64/7      maxcut = 9  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 48/49, 4/7, 4/7), C = 1
+G7.612  L = 10        maxcut = 10 [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.613  L = 10        maxcut = 10 [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.614  L = 289/28    maxcut = 10 [T] identity OK (1 cut, 10 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 187/196, 17/28, 17/28), C = 1
+G7.615  L = 25/3      maxcut = 8  [T] identity OK (1 cut, 9 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001122 (class distances 5/6, 5/6, 5/9), C = 1
+G7.616  L = 25/3      maxcut = 8  [T] identity OK (1 cut, 9 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001221 (class distances 5/6, 5/6, 5/9), C = 1
+G7.617  L = 2209/240  maxcut = 9  [T] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001122 (class distances 799/960, 1081/1200, 329/720), C = 1
+G7.618  L = 64/7      maxcut = 9  [T] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001121 (class distances 48/49, 4/7, 4/7), C = 1
+G7.619  L = 2209/240  maxcut = 9  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001221 (class distances 1081/1200, 799/960, 329/720), C = 1
+G7.620  L = 9         maxcut = 9  [flat] GAP witness OK: semimetric, C(d) = 1617314774626362288/1617663154102271665 <= 1, sum_E d = 9.005863501 > L
+G7.621  L = 75/8      maxcut = 9  [T] identity OK (1 cut, 9 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 15/16, 5/8, 5/8), C = 1
+G7.622  L = 9         maxcut = 9  [flat] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.623  L = 8         maxcut = 8  [flat] identity OK (2 cuts, 2 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.624  L = 9         maxcut = 9  [flat] identity OK (1 cut, 10 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.625  L = 25/3      maxcut = 8  [T] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001122 (class distances 5/6, 5/6, 5/9), C = 1
+G7.626  L = 25/3      maxcut = 8  [T] identity OK (1 cut, 9 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001122 (class distances 5/6, 5/6, 5/9), C = 1
+G7.627  L = 9         maxcut = 9  [flat] identity OK (1 cut, 18 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 1234, C = 1
+G7.628  L = 25/3      maxcut = 8  [T] identity OK (1 cut, 9 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0122101 (class distances 5/6, 5/9, 5/6), C = 1
+G7.629  L = 2209/240  maxcut = 9  [T] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001122 (class distances 799/960, 1081/1200, 329/720), C = 1
+G7.630  L = 64/7      maxcut = 9  [T] identity OK (1 cut, 12 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001121 (class distances 48/49, 4/7, 4/7), C = 1
+G7.631  L = 9         maxcut = 9  [flat] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0145, C = 1
+G7.632  L = 9         maxcut = 9  [flat] identity OK (1 cut, 12 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 345, C = 1
+G7.633  L = 75/8      maxcut = 9  [T] identity OK (1 cut, 7 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 15/16, 5/8, 5/8), C = 1
+G7.634  L = 81/8      maxcut = 10 [T] identity OK (1 cut, 8 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001122 (class distances 27/32, 15/16, 3/8), C = 1
+G7.635  L = 81/8      maxcut = 10 [T] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 9/16, 63/64, 9/16), C = 1
+G7.636  L = 121/12    maxcut = 10 [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001221 (class distances 11/12, 11/12, 11/36), C = 1
+G7.637  L = 10        maxcut = 10 [flat] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 345, C = 1
+G7.638  L = 10        maxcut = 10 [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 345, C = 1
+G7.639  L = 10        maxcut = 10 [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 345, C = 1
+G7.640  L = 289/28    maxcut = 10 [T] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 187/196, 17/28, 17/28), C = 1
+G7.641  L = 49/5      maxcut = 9  [T] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001122 (class distances 7/10, 21/25, 7/10), C = 1
+G7.642  L = 2209/240  maxcut = 9  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0012211 (class distances 799/960, 329/720, 1081/1200), C = 1
+G7.643  L = 2209/240  maxcut = 9  [T] GAP witness OK: semimetric, C(d) = 0.998836158455 <= 1, sum_E d = 9.220815353 > L
+G7.644  L = 10        maxcut = 10 [flat] identity OK (3 cuts, 5 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0125, C = 1
+G7.645  L = 289/32    maxcut = 9  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0121100 (class distances 255/256, 17/32, 17/32), C = 1
+G7.646  L = 10        maxcut = 10 [flat] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 1234, C = 1
+G7.647  L = 10        maxcut = 10 [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 1234, C = 1
+G7.648  L = 2209/240  maxcut = 9  [T] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0012201 (class distances 799/960, 1081/1200, 329/720), C = 1
+G7.649  L = 10        maxcut = 10 [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 1234, C = 1
+G7.650  L = 10        maxcut = 10 [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 1234, C = 1
+G7.651  L = 32/3      maxcut = 10 [T] identity OK (1 cut, 4 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001122 (class distances 2/3, 8/9, 2/3), C = 1
+G7.652  L = 32/3      maxcut = 10 [T] identity OK (1 cut, 4 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001122 (class distances 2/3, 8/9, 2/3), C = 1
+G7.653  L = 11        maxcut = 11 [flat] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.654  L = 11        maxcut = 11 [flat] identity OK (1 cut, 12 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.655  L = 81/8      maxcut = 10 [T] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 63/64, 9/16, 9/16), C = 1
+G7.656  L = 11        maxcut = 11 [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.657  L = 11        maxcut = 11 [flat] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.658  L = 361/32    maxcut = 11 [T] identity OK (1 cut, 8 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 247/256, 19/32, 19/32), C = 1
+G7.659  L = 81/8      maxcut = 10 [T] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 9/16, 63/64, 9/16), C = 1
+G7.660  L = 10        maxcut = 10 [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.661  L = 2209/240  maxcut = 9  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001122 (class distances 1081/1200, 799/960, 329/720), C = 1
+G7.662  L = 64/7      maxcut = 9  [T] GAP witness OK: semimetric, C(d) = 71880719/71903475 <= 1, sum_E d = 9.155824916 > L
+G7.663  L = 64/7      maxcut = 9  [T] GAP witness OK: semimetric, C(d) = 0.999693722501 <= 1, sum_E d = 9.153649971 > L
+G7.664  L = 10        maxcut = 10 [flat] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 345, C = 1
+G7.665  L = 361/36    maxcut = 10 [T] identity OK (1 cut, 7 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0012220 (class distances 19/36, 323/324, 19/36), C = 1
+G7.666  L = 81/8      maxcut = 10 [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 9/16, 63/64, 9/16), C = 1
+G7.667  L = 81/8      maxcut = 10 [T] identity OK (1 cut, 7 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001121 (class distances 63/64, 9/16, 9/16), C = 1
+G7.668  L = 10        maxcut = 10 [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 345, C = 1
+G7.669  L = 361/36    maxcut = 10 [T] identity OK (1 cut, 5 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0012220 (class distances 19/36, 323/324, 19/36), C = 1
+G7.670  L = 289/28    maxcut = 10 [T] identity OK (1 cut, 9 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 187/196, 17/28, 17/28), C = 1
+G7.671  L = 11        maxcut = 11 [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.672  L = 100/9     maxcut = 11 [T] identity OK (1 cut, 5 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 5/9, 80/81, 5/9), C = 1
+G7.673  L = 100/9     maxcut = 11 [T] identity OK (1 cut, 5 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 5/9, 80/81, 5/9), C = 1
+G7.674  L = 361/32    maxcut = 11 [T] identity OK (1 cut, 10 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 247/256, 19/32, 19/32), C = 1
+G7.675  L = 441/40    maxcut = 11 [T] identity OK (1 cut, 12 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001122 (class distances 189/200, 77/80, 7/40), C = 1
+G7.676  L = 11        maxcut = 11 [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.677  L = 361/32    maxcut = 11 [T] identity OK (1 cut, 9 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 247/256, 19/32, 19/32), C = 1
+G7.678  L = 1369/120  maxcut = 11 [T] identity OK (1 cut, 6 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001122 (class distances 481/600, 629/720, 259/480), C = 1
+G7.679  L = 11        maxcut = 11 [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.680  L = 11        maxcut = 11 [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.681  L = 169/16    maxcut = 10 [T] identity OK (1 cut, 11 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001221 (class distances 13/16, 13/16, 39/64), C = 1
+G7.682  L = 11        maxcut = 11 [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.683  L = 10        maxcut = 10 [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.684  L = 10        maxcut = 10 [flat] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 2345, C = 1
+G7.685  L = 10        maxcut = 10 [flat] identity OK (2 cuts, 0 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.686  L = 81/8      maxcut = 10 [T] identity OK (1 cut, 8 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0011122 (class distances 27/32, 3/8, 15/16), C = 1
+G7.687  L = 81/8      maxcut = 10 [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0011202 (class distances 27/32, 15/16, 3/8), C = 1
+G7.688  L = 81/8      maxcut = 10 [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0122211 (class distances 9/16, 9/16, 63/64), C = 1
+G7.689  L = 289/28    maxcut = 10 [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0011102 (class distances 187/196, 17/28, 17/28), C = 1
+G7.690  L = 11        maxcut = 11 [flat] identity OK (1 cut, 12 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.691  L = 81/8      maxcut = 10 [T] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 9/16, 63/64, 9/16), C = 1
+G7.692  L = 64/7      maxcut = 9  [T] identity OK (1 cut, 10 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 48/49, 4/7, 4/7), C = 1
+G7.693  L = 2209/240  maxcut = 9  [T] GAP witness OK: semimetric, C(d) = 0.999771717950 <= 1, sum_E d = 9.228087289 > L
+G7.694  L = 2209/240  maxcut = 9  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001212 (class distances 1081/1200, 799/960, 329/720), C = 1
+G7.695  L = 10        maxcut = 10 [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 345, C = 1
+G7.696  L = 10        maxcut = 10 [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 345, C = 1
+G7.697  L = 81/8      maxcut = 10 [T] identity OK (1 cut, 8 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001211 (class distances 63/64, 9/16, 9/16), C = 1
+G7.698  L = 81/8      maxcut = 10 [T] identity OK (1 cut, 11 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 9/16, 63/64, 9/16), C = 1
+G7.699  L = 10        maxcut = 10 [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 345, C = 1
+G7.700  L = 10        maxcut = 10 [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 345, C = 1
+G7.701  L = 289/28    maxcut = 10 [T] identity OK (1 cut, 12 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 187/196, 17/28, 17/28), C = 1
+G7.702  L = 11        maxcut = 11 [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.703  L = 11        maxcut = 11 [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.704  L = 169/16    maxcut = 10 [T] identity OK (1 cut, 11 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001221 (class distances 13/16, 13/16, 39/64), C = 1
+G7.705  L = 11        maxcut = 11 [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.706  L = 121/12    maxcut = 10 [T] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0122100 (class distances 11/12, 11/12, 11/36), C = 1
+G7.707  L = 121/12    maxcut = 10 [T] identity OK (1 cut, 10 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0122102 (class distances 11/36, 11/12, 11/12), C = 1
+G7.708  L = 121/12    maxcut = 10 [T] identity OK (1 cut, 12 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0122100 (class distances 11/12, 11/12, 11/36), C = 1
+G7.709  L = 11        maxcut = 11 [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.710  L = 12        maxcut = 12 [flat] identity OK (1 cut, 2 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.711  L = 1369/120  maxcut = 11 [T] identity OK (1 cut, 6 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001221 (class distances 481/600, 629/720, 259/480), C = 1
+G7.712  L = 11        maxcut = 11 [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.713  L = 11        maxcut = 11 [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.714  L = 12        maxcut = 12 [flat] identity OK (1 cut, 2 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.715  L = 12        maxcut = 12 [flat] identity OK (1 cut, 2 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.716  L = 12        maxcut = 12 [flat] identity OK (1 cut, 2 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.717  L = 100/9     maxcut = 11 [T] identity OK (1 cut, 5 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 80/81, 5/9, 5/9), C = 1
+G7.718  L = 12        maxcut = 12 [flat] identity OK (1 cut, 3 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.719  L = 49/4      maxcut = 12 [T] identity OK (1 cut, 1 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 35/36, 7/12, 7/12), C = 1
+G7.720  L = 12        maxcut = 12 [flat] identity OK (1 cut, 5 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.721  L = 12        maxcut = 12 [flat] identity OK (1 cut, 4 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.722  L = 12        maxcut = 12 [flat] identity OK (1 cut, 4 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.723  L = 49/4      maxcut = 12 [T] identity OK (1 cut, 1 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 35/36, 7/12, 7/12), C = 1
+G7.724  L = 49/4      maxcut = 12 [T] identity OK (1 cut, 1 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001122 (class distances 7/8, 7/8, 7/16), C = 1
+G7.725  L = 49/4      maxcut = 12 [T] identity OK (1 cut, 1 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 35/36, 7/12, 7/12), C = 1
+G7.726  L = 49/4      maxcut = 12 [T] identity OK (1 cut, 1 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 35/36, 7/12, 7/12), C = 1
+G7.727  L = 169/24    maxcut = 7  [T] GAP witness OK: semimetric, C(d) = 0.997297231402 <= 1, sum_E d = 7.095827793 > L
+G7.728  L = 8         maxcut = 8  [flat] identity OK (2 cuts, 0 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.729  L = 169/24    maxcut = 7  [T] GAP witness OK: semimetric, C(d) = 0.996962356329 <= 1, sum_E d = 7.103135777 > L
+G7.730  L = 8         maxcut = 8  [flat] identity OK (2 cuts, 0 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.731  L = 8         maxcut = 8  [flat] identity OK (2 cuts, 0 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.732  L = 49/6      maxcut = 8  [T] GAP witness OK: semimetric, C(d) = 0.998186694168 <= 1, sum_E d = 8.208228252 > L
+G7.733  L = 9         maxcut = 9  [flat] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.734  L = 49/6      maxcut = 8  [T] GAP witness OK: semimetric, C(d) = 0.997477146540 <= 1, sum_E d = 8.227292706 > L
+G7.735  L = 289/32    maxcut = 9  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 17/32, 255/256, 17/32), C = 1
+G7.736  L = 289/32    maxcut = 9  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 17/32, 255/256, 17/32), C = 1
+G7.737  L = 9         maxcut = 9  [flat] identity OK (1 cut, 7 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.738  L = 2209/240  maxcut = 9  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0012221 (class distances 329/720, 799/960, 1081/1200), C = 1
+G7.739  L = 64/7      maxcut = 9  [T] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0012220 (class distances 4/7, 48/49, 4/7), C = 1
+G7.740  L = 75/8      maxcut = 9  [T] identity OK (1 cut, 12 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 15/16, 5/8, 5/8), C = 1
+G7.741  L = 8         maxcut = 8  [flat] identity OK (2 cuts, 1 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.742  L = 9         maxcut = 9  [flat] identity OK (1 cut, 18 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.743  L = 225/28    maxcut = 8  [T] GAP witness OK: semimetric, C(d) = 0.998789530538 <= 1, sum_E d = 8.066526623 > L
+G7.744  L = 8         maxcut = 8  [flat] identity OK (2 cuts, 1 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.745  L = 25/3      maxcut = 8  [T] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0012212 (class distances 5/9, 5/6, 5/6), C = 1
+G7.746  L = 225/28    maxcut = 8  [T] GAP witness OK: semimetric, C(d) = 0.999384128845 <= 1, sum_E d = 8.050047644 > L
+G7.747  L = 9         maxcut = 9  [flat] identity OK (4 cuts, 0 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.748  L = 9         maxcut = 9  [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.749  L = 9         maxcut = 9  [flat] identity OK (3 cuts, 0 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.750  L = 49/6      maxcut = 8  [T] GAP witness OK: semimetric, C(d) = 493423679617858/494112768453945 <= 1, sum_E d = 8.187815445 > L
+G7.751  L = 169/20    maxcut = 8  [T] GAP witness OK: semimetric, C(d) = 0.999079095160 <= 1, sum_E d = 8.472675898 > L
+G7.752  L = 49/6      maxcut = 8  [T] GAP witness OK: semimetric, C(d) = 117944469308/118185988219 <= 1, sum_E d = 8.232062897 > L
+G7.753  L = 169/20    maxcut = 8  [T] GAP witness OK: semimetric, C(d) = 341248581147/341618675524 <= 1, sum_E d = 8.487217536 > L
+G7.754  L = 10        maxcut = 10 [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.755  L = 10        maxcut = 10 [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.756  L = 2209/240  maxcut = 9  [T] GAP witness OK: semimetric, C(d) = 0.998743157210 <= 1, sum_E d = 9.232229669 > L
+G7.757  L = 2209/240  maxcut = 9  [T] GAP witness OK: semimetric, C(d) = 0.998752581145 <= 1, sum_E d = 9.238221193 > L
+G7.758  L = 10        maxcut = 10 [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.759  L = 75/8      maxcut = 9  [T] identity OK (2 cuts, 1 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001122 (class distances 5/8, 15/16, 5/8), C = 1
+G7.760  L = 64/7      maxcut = 9  [T] GAP witness OK: semimetric, C(d) = 1528665364584/1529164745225 <= 1, sum_E d = 9.155383999 > L
+G7.761  L = 64/7      maxcut = 9  [T] GAP witness OK: semimetric, C(d) = 1642726272/1646737261 <= 1, sum_E d = 9.225531174 > L
+G7.762  L = 75/8      maxcut = 9  [T] identity OK (2 cuts, 1 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 15/16, 5/8, 5/8), C = 1
+G7.763  L = 81/8      maxcut = 10 [T] GAP witness OK: semimetric, C(d) = 0.997387390545 <= 1, sum_E d = 10.206787726 > L
+G7.764  L = 81/8      maxcut = 10 [T] GAP witness OK: semimetric, C(d) = 0.997404843410 <= 1, sum_E d = 10.207351351 > L
+G7.765  L = 10        maxcut = 10 [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.766  L = 289/32    maxcut = 9  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 17/32, 255/256, 17/32), C = 1
+G7.767  L = 2209/240  maxcut = 9  [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0012211 (class distances 1081/1200, 329/720, 799/960), C = 1
+G7.768  L = 9         maxcut = 9  [flat] GAP witness OK: semimetric, C(d) = 0.999906134688 <= 1, sum_E d = 9.002709467 > L
+G7.769  L = 9         maxcut = 8  [T] identity OK (1 cut, 6 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0011221 (class distances 3/4, 3/4, 3/4), C = 1
+G7.770  L = 10        maxcut = 10 [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.771  L = 2209/240  maxcut = 9  [T] GAP witness OK: semimetric, C(d) = 0.999086253897 <= 1, sum_E d = 9.223643310 > L
+G7.772  L = 10        maxcut = 10 [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.773  L = 10        maxcut = 10 [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.774  L = 289/32    maxcut = 9  [T] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 17/32, 255/256, 17/32), C = 1
+G7.775  L = 9         maxcut = 9  [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.776  L = 2209/240  maxcut = 9  [T] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0011221 (class distances 799/960, 329/720, 1081/1200), C = 1
+G7.777  L = 169/20    maxcut = 8  [T] GAP witness OK: semimetric, C(d) = 0.999119009312 <= 1, sum_E d = 8.473021264 > L
+G7.778  L = 9         maxcut = 9  [flat] identity OK (3 cuts, 1 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 145, C = 1
+G7.779  L = 10        maxcut = 10 [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.780  L = 2209/240  maxcut = 9  [T] GAP witness OK: semimetric, C(d) = 1 <= 1, sum_E d = 9.250000000 > L
+G7.781  L = 2209/240  maxcut = 9  [T] GAP witness OK: semimetric, C(d) = 0.998640040686 <= 1, sum_E d = 9.235250612 > L
+G7.782  L = 10        maxcut = 10 [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.783  L = 361/36    maxcut = 10 [T] identity OK (1 cut, 5 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 19/36, 323/324, 19/36), C = 1
+G7.784  L = 10        maxcut = 10 [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.785  L = 11        maxcut = 11 [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.786  L = 11        maxcut = 11 [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.787  L = 11        maxcut = 11 [flat] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.788  L = 81/8      maxcut = 10 [T] identity OK (1 cut, 11 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001122 (class distances 27/32, 15/16, 3/8), C = 1
+G7.789  L = 10        maxcut = 10 [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.790  L = 81/8      maxcut = 10 [T] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0112221 (class distances 9/16, 9/16, 63/64), C = 1
+G7.791  L = 81/8      maxcut = 10 [T] identity OK (1 cut, 8 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0012220 (class distances 9/16, 63/64, 9/16), C = 1
+G7.792  L = 289/28    maxcut = 10 [T] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 187/196, 17/28, 17/28), C = 1
+G7.793  L = 81/8      maxcut = 10 [T] GAP witness OK: semimetric, C(d) = 0.999428819771 <= 1, sum_E d = 10.142794562 > L
+G7.794  L = 289/28    maxcut = 10 [T] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0110012 (class distances 187/196, 17/28, 17/28), C = 1
+G7.795  L = 81/8      maxcut = 10 [T] GAP witness OK: semimetric, C(d) = 622207015984371152/623165955840661143 <= 1, sum_E d = 10.168938862 > L
+G7.796  L = 121/12    maxcut = 10 [T] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0012201 (class distances 11/12, 11/12, 11/36), C = 1
+G7.797  L = 289/28    maxcut = 10 [T] identity OK (5 cuts, 10 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0011102 (class distances 187/196, 17/28, 17/28), C = 1
+G7.798  L = 11        maxcut = 11 [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.799  L = 12        maxcut = 12 [flat] identity OK (1 cut, 3 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.800  L = 11        maxcut = 11 [flat] identity OK (1 cut, 18 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.801  L = 12        maxcut = 12 [flat] identity OK (1 cut, 3 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.802  L = 12        maxcut = 12 [flat] identity OK (1 cut, 3 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.803  L = 81/8      maxcut = 10 [T] identity OK (1 cut, 8 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 9/16, 63/64, 9/16), C = 1
+G7.804  L = 81/8      maxcut = 10 [T] GAP witness OK: semimetric, C(d) = 0.998410855154 <= 1, sum_E d = 10.168435627 > L
+G7.805  L = 81/8      maxcut = 10 [T] identity OK (1 cut, 8 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 9/16, 63/64, 9/16), C = 1
+G7.806  L = 81/8      maxcut = 10 [T] identity OK (1 cut, 16 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0122002 (class distances 9/16, 63/64, 9/16), C = 1
+G7.807  L = 81/8      maxcut = 10 [T] GAP witness OK: semimetric, C(d) = 0.998487790447 <= 1, sum_E d = 10.167938799 > L
+G7.808  L = 289/28    maxcut = 10 [T] identity OK (3 cuts, 13 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 187/196, 17/28, 17/28), C = 1
+G7.809  L = 32/3      maxcut = 10 [T] identity OK (1 cut, 5 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001122 (class distances 2/3, 8/9, 2/3), C = 1
+G7.810  L = 32/3      maxcut = 10 [T] identity OK (1 cut, 5 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001122 (class distances 2/3, 8/9, 2/3), C = 1
+G7.811  L = 81/8      maxcut = 10 [T] identity OK (1 cut, 7 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 9/16, 63/64, 9/16), C = 1
+G7.812  L = 10        maxcut = 10 [flat] identity OK (1 cut, 18 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.813  L = 2209/240  maxcut = 9  [T] GAP witness OK: semimetric, C(d) = 13483899/13498477 <= 1, sum_E d = 9.234848485 > L
+G7.814  L = 81/8      maxcut = 10 [T] GAP witness OK: semimetric, C(d) = 0.998539880114 <= 1, sum_E d = 10.168494102 > L
+G7.815  L = 289/28    maxcut = 10 [T] identity OK (1 cut, 12 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 187/196, 17/28, 17/28), C = 1
+G7.816  L = 81/8      maxcut = 10 [T] GAP witness OK: semimetric, C(d) = 0.998678603974 <= 1, sum_E d = 10.155789126 > L
+G7.817  L = 100/9     maxcut = 11 [T] identity OK (1 cut, 5 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 5/9, 80/81, 5/9), C = 1
+G7.818  L = 441/40    maxcut = 11 [T] identity OK (1 cut, 13 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001221 (class distances 189/200, 77/80, 7/40), C = 1
+G7.819  L = 361/32    maxcut = 11 [T] identity OK (1 cut, 11 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 247/256, 19/32, 19/32), C = 1
+G7.820  L = 169/16    maxcut = 10 [T] identity OK (1 cut, 3 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001122 (class distances 13/16, 13/16, 39/64), C = 1
+G7.821  L = 169/16    maxcut = 10 [T] identity OK (1 cut, 2 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0012211 (class distances 13/16, 39/64, 13/16), C = 1
+G7.822  L = 441/40    maxcut = 11 [T] identity OK (1 cut, 11 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0012210 (class distances 189/200, 77/80, 7/40), C = 1
+G7.823  L = 1369/120  maxcut = 11 [T] identity OK (1 cut, 6 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001122 (class distances 481/600, 629/720, 259/480), C = 1
+G7.824  L = 12        maxcut = 12 [flat] identity OK (1 cut, 3 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.825  L = 1369/120  maxcut = 11 [T] identity OK (1 cut, 6 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001221 (class distances 481/600, 629/720, 259/480), C = 1
+G7.826  L = 12        maxcut = 12 [flat] identity OK (1 cut, 3 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.827  L = 12        maxcut = 12 [flat] identity OK (1 cut, 3 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.828  L = 100/9     maxcut = 11 [T] identity OK (1 cut, 4 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 5/9, 80/81, 5/9), C = 1
+G7.829  L = 100/9     maxcut = 11 [T] identity OK (1 cut, 4 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001222 (class distances 5/9, 80/81, 5/9), C = 1
+G7.830  L = 441/40    maxcut = 11 [T] identity OK (1 cut, 12 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001221 (class distances 189/200, 77/80, 7/40), C = 1
+G7.831  L = 361/32    maxcut = 11 [T] identity OK (1 cut, 10 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 247/256, 19/32, 19/32), C = 1
+G7.832  L = 361/32    maxcut = 11 [T] identity OK (1 cut, 10 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 247/256, 19/32, 19/32), C = 1
+G7.833  L = 1369/120  maxcut = 11 [T] identity OK (1 cut, 6 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001122 (class distances 481/600, 629/720, 259/480), C = 1
+G7.834  L = 11        maxcut = 11 [flat] identity OK (1 cut, 14 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.835  L = 11        maxcut = 11 [flat] identity OK (1 cut, 17 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.836  L = 11        maxcut = 11 [flat] identity OK (1 cut, 15 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.837  L = 10        maxcut = 10 [flat] identity OK (2 cuts, 1 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.838  L = 10        maxcut = 10 [flat] identity OK (2 cuts, 5 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.839  L = 11        maxcut = 11 [flat] identity OK (2 cuts, 1 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.840  L = 12        maxcut = 12 [flat] identity OK (1 cut, 3 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 0123, C = 1
+G7.841  L = 49/4      maxcut = 12 [T] identity OK (1 cut, 1 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 35/36, 7/12, 7/12), C = 1
+G7.842  L = 1369/120  maxcut = 11 [T] identity OK (1 cut, 6 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0011122 (class distances 629/720, 259/480, 481/600), C = 1
+G7.843  L = 11        maxcut = 11 [flat] identity OK (2 cuts, 1 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 012, C = 1
+G7.844  L = 12        maxcut = 12 [flat] identity OK (1 cut, 3 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 2345, C = 1
+G7.845  L = 12        maxcut = 12 [flat] identity OK (1 cut, 4 triangle ineq.); sympy lpmax = L; U_met >= L via cut metric of a maximum cut 2345, C = 1
+G7.846  L = 49/4      maxcut = 12 [T] identity OK (1 cut, 0 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0011102 (class distances 35/36, 7/12, 7/12), C = 1
+G7.847  L = 49/4      maxcut = 12 [T] identity OK (1 cut, 1 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0011102 (class distances 35/36, 7/12, 7/12), C = 1
+G7.848  L = 49/4      maxcut = 12 [T] identity OK (1 cut, 0 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0011222 (class distances 7/16, 7/8, 7/8), C = 1
+G7.849  L = 49/4      maxcut = 12 [T] identity OK (1 cut, 0 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0011220 (class distances 7/8, 7/8, 7/16), C = 1
+G7.850  L = 49/4      maxcut = 12 [T] identity OK (1 cut, 0 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0011012 (class distances 35/36, 7/12, 7/12), C = 1
+G7.851  L = 49/4      maxcut = 12 [T] identity OK (1 cut, 0 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 35/36, 7/12, 7/12), C = 1
+G7.852  L = 49/4      maxcut = 12 [T] identity OK (1 cut, 0 triangle ineq.); sympy lpmax = L; U_met >= L via collapsed contact tripod of the colouring 0001112 (class distances 35/36, 7/12, 7/12), C = 1
+
+SUMMARY
+  status counts: {'bipartite': 44, 'certified': 708, 'gap': 101} (total 853)
+  (h) every graph is bipartite, certified or gap: True
+  certified non-bipartite: 708; by number of cuts: {1: 670, 2: 28, 3: 8, 4: 1, 5: 1}
+  lower bound among bipartite + certified: flattening 412, (T) 340
+  gap graphs with verified witness U_met > L: 101
+  time 118.6 s

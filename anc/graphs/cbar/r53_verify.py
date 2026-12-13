@@ -23,7 +23,16 @@ BIG = Fr(1000); SMAX = Fr(10 ** 4)
 
 
 # ------------------------------------------------------------------------------ graph and L, independently
+DISC3 = {'K3uK2': (5, [(0, 1), (0, 2), (1, 2), (3, 4)]),
+         'K3uP3': (6, [(0, 1), (0, 2), (1, 2), (3, 4), (4, 5)]),
+         'pawuK2': (6, [(0, 1), (0, 2), (1, 2), (0, 3), (4, 5)])}
+
+
 def build_graph(name):
+    if name in DISC3:                   # disconnected graphs of Corollary 8.7 (added for version 5)
+        n, E = DISC3[name]; W = {}
+        for u, v in E: W[(u, v)] = W.get((u, v), 0) + 1
+        return n, W
     if name == 'K1K3K2':
         E = [(0, 1), (0, 2), (0, 3), (0, 4), (0, 5), (1, 5), (2, 3), (2, 4), (3, 4)]
         n = 6; W = {}
@@ -104,6 +113,14 @@ class V:
         self.idx = {p: k for k, p in enumerate(self.P)}
         self.F = tuple(cfg['frame']); self.e = tuple(sorted(cfg['enorm'])); self.ke = self.idx[self.e]
         self.cap = cfg['cap']
+        # rows permitted by the declared constraint classes: auxiliary-variable rows (MC products, SQs/SQt squares, EPI
+        # for C(d)) are always valid; T, P, PD need 'T', 'P', 'PD'; the CAT(0)-only rows BN and CN/CNG need 'B' and 'CN'
+        self.use = list(cfg.get('use', []))
+        al = {'MC', 'EPI', 'SQs', 'SQt'}
+        for u_, labs in (('T', {'T'}), ('P', {'P'}), ('PD', {'PD'}), ('B', {'BN'}), ('CN', {'CN', 'CNG'})):
+            if u_ in self.use: al |= labs
+        if cfg.get('sym'): al.add('SYM')
+        self.allowed = al
         self.coords = [k for k, (u, v) in enumerate(self.P) if (u in self.F or v in self.F) and k != self.ke]
         self.w = [Fr(self.W.get(p, 0)) for p in self.P]
         self.sym = [(a, tuple(xs)) for a, xs in cfg.get('sym', [])]
@@ -191,6 +208,8 @@ class V:
         for k in self.edges: add(('d', k), self.w[k])
         add(('z',), -self.L); add(('s',), -BIG)
         for lab, ystr in leaf['cert']:
+            if lab[0] not in self.allowed:
+                return False, 'row ' + str(lab[0]) + ' not permitted by use=' + ','.join(self.use)
             y = Fr(ystr)
             if y < 0: return False, 'negative multiplier'
             if y == 0: continue
@@ -206,6 +225,8 @@ class V:
                 row = {('d', a): Fr(1), ('d', b): Fr(-1), ('d', c): Fr(-1)}
             elif t == 'MC':
                 k1, k2, j = lab[1:]
+                if k1 == k2:
+                    return False, 'bad MC (repeated coordinate)'
                 v = prodvar(k1, k2)
                 if v[0] != 'p':
                     return False, 'product variable'

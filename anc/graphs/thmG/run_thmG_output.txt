@@ -1,0 +1,15 @@
+  m=3 region y4a  leaf 0: min vertex value 0
+  m=3 region y4b  leaf 0: min vertex value 6/35
+  m=3 region y5   leaf 0: min vertex value 0
+  m=3 region y6   leaf 0: min vertex value 0
+PART 4 PASSED: m = 2, 3 full-window certificates (23 leaves), leaves tile the regions, regions cover all sign vectors
+ALL CHECKS PASSED
+PART A: local certificates
+PART A: 90 leaf certificates checked in 5.2s
+PART B: coverage
+PART C: end to end on explicit graphs (full functional, exact)
+PART C: 1250 placements checked in 68.3s; minimum vertex value 0 (I m=4 pend@a A W=[3, 4, 5, 6, 7, 8])
+PART M: mutation tests
+PART M: 35/35 leaf mutations rejected
+ALL CHECKS PASSED
+thmG: ALL CHECKS PASSED

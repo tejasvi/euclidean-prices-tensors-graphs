@@ -1,0 +1,13 @@
+omega monotonicity checks done
+Petersen     n=10  r_v = beta = 2  9n/4 - omega(w) = 7/6 <= 9/2
+Blanusa-aut4 n=18  r_v = beta = 2  9n/4 - omega(w) = 13/10 <= 9/2
+Blanusa-aut8 n=18  r_v = beta = 2  9n/4 - omega(w) = 13/10 <= 9/2
+J5           n=20  r_v = beta = 2  9n/4 - omega(w) = 29/22 <= 9/2
+J7           n=28  r_v = beta = 2  9n/4 - omega(w) = 41/30 <= 9/2
+J9           n=36  r_v = beta = 2  9n/4 - omega(w) = 53/38 <= 9/2
+bridged10    n=10  r_v = beta = 2  9n/4 - omega(w) = 7/6 <= 9/2
+extension step checked on 397 random instances
+reduction beta(G) = mono_3(H) checked exhaustively on 60 random graphs H
+octahedron gadget: minimum 1 for equal end colours, 0 otherwise; proper octahedra fix opposite vertices
+assembled gadget graph G checked on 100 random multigraphs: simple, triangles partition E(G), t = 9|E(H')|
+ALL RESISTANCE CHECKS PASSED

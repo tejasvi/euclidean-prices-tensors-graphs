@@ -1,12 +1,40 @@
 # Lean formalization of *Euclidean prices for tensors and graphs*
 
-Version 2.2, 2026-12-10.  This document describes the Lean 4 development that accompanies the paper.
+Version 2.3, 2026-12-13.  This document describes the Lean 4 development that accompanies the paper.
+
+**Version 2.3** follows version 5 of the paper.  It changes only this file and `FORMALIZATION.md`, and adds the
+folder `certificates/` with the certificates of version 5 as data with their Python checkers (not checked by Lean;
+see `certificates/README.md`).  All Lean files, including `tools/STATEMENT_HASHES.txt`, are as in version 2.2.
+Version 5 of the paper keeps every number of version 4.  It proves Theorem 8.3 (the named hypothesis H14) on paper
+and replaces H15 by certificates; in Lean both remain named hypotheses.  Its new results (Lemma 8.26 to Remark 8.35,
+and Appendix C) are not formalized (`FORMALIZATION.md` §7).
+
+**Docstrings and version 5.**  The statement docstrings quote version 4 of the paper ("Paper (verbatim)"), in its
+wording and numbering.  The numbering is that of version 5 as well.  The wording changed as follows (version 4 →
+version 5); the Lean statements are unchanged.
+* **(H4)**: "[E, Theorem 3.1, part 2, and its proof] … a spectral point on `J` … `h ≥ 1`" → "[E, Theorem 3.1, part 2]
+  … a spectral point on a set `J` with `|J| ≥ 2` … `h ∈ ℤ`, `h ≥ 1`".  (`H_star` already takes `h : ℕ`, `1 ≤ h`, and is
+  vacuous for `|J| ≤ 1`.)
+* **(H9)**: source "[C, proof of Lemma 2.2], derived there from [E, Proposition 5.2 and Theorem 5.3]" → "[A, Theorem 4.2];
+  see also [C, proof of Lemma 2.2]", where [A] is *Arithmetic tensor geometry* (OpenAI).  The statement is unchanged.
+* **Theorem 8.3 = (H14)**: "for every spectral point `F` on a finite set `V` over any field, `C(d_F) ≤ 1 = δ_F(V)`",
+  assumed as (H14) → "over an infinite field; assuming (H3), over every field", proved in Appendix C.  In Lean it
+  remains the named hypothesis `H_zhou`.
+* **Hypothesis lists**: wherever a version 4 statement lists (H14), the version 5 statement lists (H3) instead, in
+  increasing order; for example Proposition 8.4, "(H1), (H5), (H6) and (H14)" → "(H1), (H3), (H5) and (H6)".  The Lean
+  statements keep `H_zhou`.
+* **(H15)**: no longer a hypothesis of the paper.  Theorem C, "(H1), (H5), (H6) and (H13)–(H15)" → "(H1), (H3), (H5),
+  (H6) and (H13)"; Corollary 8.7 drops "and for the three graphs K3⊔K2, K3⊔P3 and paw⊔K2 also (H15)" and uses the
+  certificates in `certificates/disc3/`.  The Lean statements of Theorem C (`PartII.TheoremC`) and, for the three graphs,
+  Corollary 8.7 keep `H_wclg`.
 
 **Version 2.2** follows version 4 of the paper.  It adds the statements and proofs of Theorem 8.23 and
 Corollary 8.24 in `PartII/Colour/`: six frozen statements (`PartII.Theorem_8_23_chain`, `_equiv`, `_gap`,
 `PartII.Corollary_8_24_kappaP`, `_tau_lt`, `_tau_iff`) in `Colour/Statements.lean` and their proofs in eight
-modules, registered in the root module, the proof finder and the generators of `tools/axioms/`.  All other
-files are as in version 2 (version 2.1 changed only `FORMALIZATION.md`).  The new modules were compiled on top
+modules, registered in the root module, the proof finder and the generators of `tools/axioms/`.  The registration
+also changed `tools/STATEMENT_HASHES.txt` (the hash of the new statement file) and regenerated
+`CapsetPaper/AllChecks.lean` and `tools/axioms/TypeCheck.lean`.  All other files are as in version 2 (version 2.1
+changed only `FORMALIZATION.md`).  The new modules were compiled on top
 of the from-scratch build of version 2 described below (under 3 CPU-minutes in all), and the axiom and
 exact-type checks of §7 were rerun.  The other additions of versions 3 and 4 of the paper are not formalized
 (`FORMALIZATION.md` §5 and §6).
@@ -152,8 +180,9 @@ premises of its statement, and nothing else.
 ### 5.1 Named hypotheses (H1)–(H15)
 
 The fifteen external results are `Prop`s in `Hyp/PartI.lean` (H1–H12, stated in §2.3 of the
-paper) and `Hyp/PartII.lean` (H13–H15, §8.1).  `FORMALIZATION.md` §2 lists each with its source
-and exact Lean form, and §3 lists every difference in form.  Where the paper uses (H1), (H3) or
+paper) and `Hyp/PartII.lean` (H13–H15, §8.1 of versions 2–4).  Version 5 of the paper proves (H14), as Theorem 8.3,
+and no longer uses (H15); in Lean both remain named hypotheses (see above and `FORMALIZATION.md` §7).
+`FORMALIZATION.md` §2 lists each with its source and exact Lean form, and §3 lists every difference in form.  Where the paper uses (H1), (H3) or
 (H10) over the algebraic closure (Lemma 5.2, Theorems A and B), the statements take
 `H_calc (AlgebraicClosure k)`, `H_field k (AlgebraicClosure k)` and
 `H_tripod (AlgebraicClosure k)`.  (H12) is stated, but no formalized statement uses it.
@@ -226,7 +255,8 @@ reproduced in Lean.
 
 See `FORMALIZATION.md` §4: remarks other than Remark 9.8, Observation 10.1, the conjectures
 (for Conjecture 10.3 only the evidence is formalized), the questions, run statistics, and the
-internals of the three computations.  Theorem 8.3 is (H14) and is assumed.
+internals of the three computations.  Theorem 8.3 is (H14) and is assumed (version 5 proves it on paper, in
+Appendix C).  The additions of versions 3–5 are listed in `FORMALIZATION.md` §5–§7.
 
 ### 5.4 Classical results proved (not assumed)
 

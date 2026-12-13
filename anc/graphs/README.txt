@@ -10,7 +10,9 @@ Requirements
   conjK/r51_verify_integer.py need sympy. cbar/independent/check_independent.py
   needs numpy and runs up to 8 worker processes (multiprocessing.Pool(8)).
   petersen/a2_L_bruteforce.py and petersen/a5_bridged_cubic_L.py need numpy; the
-  other petersen/ scripts use only the standard library.
+  other petersen/ scripts use only the standard library. census7/r42_verify.py and the
+  thmG/ verifiers need sympy; census7/box/independent/check_census7_box.py needs numpy.
+  The colour/ and disc3/ scripts use only the standard library.
   Every verifier exits with status 1 if any check fails, and run_all.sh stops at
   the first failure. The exceptions are petersen/a1, a2 and a4, which print their
   checks; run_all.sh tests their printed results and stops if one is missing.
@@ -19,8 +21,8 @@ Terminology
   The scripts print "Conjecture K for G PROVED". Here "Conjecture K for G" means
   the inequality  sum_{e in E(G)} d(e) <= L(G) C(d)  for every configuration of
   V(G) in a CAT(0) space, where C(d) = 2 max_lambda sum_{u,v} lambda_u lambda_v d(u,v).
-  For the graphs of box6/ and for C7bar, C9bar, C11bar, C13bar, C15bar the certificates
-  prove it for all Ptolemaic pseudometrics.
+  For the graphs of box6/ and disc3/ and for C7bar, C9bar, C11bar, C13bar, C15bar the
+  certificates prove it for all Ptolemaic pseudometrics.
   The certificate files are xz-compressed. run_all.sh decompresses them into a
   scratch directory, checks their SHA-256 sums against SHA256SUMS_uncompressed.txt,
   and runs every verifier.
@@ -110,6 +112,12 @@ colour/    Checks for the subsection on triangle decompositions and 3-colourabil
   verify_uniform_gap_constants.py   the numerical constants in the proof of the uniform-gap
                           proposition (gap 10^-6), in exact rational arithmetic.  Exits nonzero
                           if a check fails.
+  verify_resistance.py    checks for the resistance proposition and its corollaries (after the
+                          uniform-gap proposition): monotonicity of omega, the resistance and
+                          9n/4 - omega(w) for the seven graphs of colour_maps.json, the extension
+                          step, the reduction beta(G) = mono_3(H) and the octahedron gadget of the
+                          hardness corollary (exhaustive or seeded random instances, exact
+                          arithmetic).  Exits nonzero if a check fails.
 
 cbar/      Box certificates for the odd-cycle complements C7bar, C9bar, C11bar,
            C13bar, C15bar and for K1v(K3+K2), with two verifiers.
@@ -148,6 +156,49 @@ cbar/      Box certificates for the odd-cycle complements C7bar, C9bar, C11bar,
       C13bar : 5 files, 2906 leaves  (L = 1125/28)
       C15bar : 6 files, 11764 leaves (L = 867/16)
       K1K3K2 : 4 files, 39417 leaves (L = 49/8)
+
+census7/   Connected graphs on seven vertices (Theorem on graphs with seven vertices, twin lemma and remark on the
+           open graphs, Section "Graphs on seven vertices").
+  r42_certificates.json   the 853 connected graphs on 7 vertices (edge lists, graph6 codes, L, maxcut, status), with
+      an exact identity of the census6/ form for each of the 708 "certified" graphs and a witness for each of the 101
+      "gap" graphs; r42_verify.py (needs sympy) checks the census, L, maxcut, every identity and every witness.
+  census7_partition.json, check_partition.py   the partition of the 853 graphs used in the theorem (752 metric, 59 box,
+      C7bar, 3 by subadditivity, 11 by the corollary on graphs with a vertex of degree two, 27 open) and its
+      standard-library check.
+  box/   certificate trees for 59 graphs: 386 files, 17168 leaves; 16 graphs are certified through their weighted
+      false-twin quotient; Ptolemaic rows only for 55 graphs, CAT(0) rows in some leaves for G7.30, G7.40, G7.145 and
+      G7.382 (LIST_box.txt). run_census7_box.sh checks them with r53_verify.py and r53_assemble.py (copies of the
+      cbar/ versions), and box/independent/check_census7_box.py (needs numpy) is a second checker written separately.
+  Details in census7/README_census7.txt.
+
+thmG/      Graphs with an odd cycle (theorem and corollary at the start of the section "Graphs on seven vertices").
+  Window certificates (JSON, exact rationals) for the localized functional along an odd cycle, valid for every number
+  of edges, checked by two exact verifiers (need sympy): r39_verify.py (the 14 windows for cycles of length >= 9 and
+  the 23 certificates of C5 and C7) and r43_verify.py (all 90 leaf certificates, the coverage of the sign patterns,
+  the full functional on explicit graphs, and deliberate mutations). run_thmG.sh runs both. notes/ contains the
+  complete proof as working notes, and audit/ two independent audits (both: no error found).
+  Details in thmG/README_thmG.txt.
+
+disc3/     Box certificates for the three disconnected graphs of the corollary on graphs with at most six vertices:
+           K3+K2, K3+P3 and paw+K2.
+  For each, sum_E d <= L(G) C(d) for every Ptolemaic pseudometric, with triangle and Ptolemy rows only. Since the
+  graph distance is infinite between components, a diameter pair is normalized to 1 instead of a longest edge: every
+  distance lies in [0,1], the root box is [0,1] in every coordinate, and each orbit of the automorphism group on pairs
+  of vertices (edges and non-edges) is one case. 16 files, 318 leaves. r53_verify.py (from cbar/) checks every file,
+  and disc3_cover.py checks that every pair orbit has a file. independent/check_disc3_independent.py (standard
+  library) is a second checker written separately, sharing no code with r53_verify.py: own tiling check (volume and
+  pairwise disjoint interiors), own triangle propagation, own row derivations, own automorphism orbits; recorded
+  output in independent/check_disc3_independent_output.txt. Details in disc3/README_disc3.txt.
+
+Change to cbar/r53_verify.py (version 5). Compared with version 4, the verifier
+  - rejects McCormick rows whose two factors are the same distance (version 4 evaluated such a row incorrectly;
+    no shipped certificate contains one);
+  - accepts in each file only the rows its configuration declares (use = T, P, PD, B, CN), besides the McCormick,
+    mass and square-bound rows, which are valid in every case;
+  - knows the three graphs of disc3/.
+  The normalization by a diameter pair (cap = diam), with root box [0,1] in every coordinate, which disc3/ uses, was
+  already supported by version 4. All certificate files of cbar/, box6/, census7/ and disc3/ pass version 5.
+  disc3/r53_verify_v5.diff is the change against version 4.
 
 conjK/     The CAT(0) counterexample to Conjecture K for G = K1v(K4+K2) (L = 169/20).
   r51_counterexample.py (with r51_exact.py)

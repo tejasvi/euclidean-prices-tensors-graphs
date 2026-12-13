@@ -1,16 +1,20 @@
-# Formalization inventory: *Euclidean prices for tensors and graphs* (v2, v3, v4)
+# Formalization inventory: *Euclidean prices for tensors and graphs* (v2–v5)
 
 This document lists what the Lean 4 development proves, in the numbering of version 2 of the
 paper.  Version 3 keeps every number of version 2 and adds material that is not formalized (§5).
 Version 4 keeps every number of version 3 and adds Theorem 8.23, Corollary 8.24 and Proposition 8.25;
 the first two are formalized (§1, §6), the third is not.
+Version 5 keeps every number of version 4.  It adds results that are not formalized, proves Theorem 8.3
+(the hypothesis H14) on paper, and replaces H15 by certificates; the Lean code is that of package
+version 2.2 (§7).
 The document lists:
 1. the paper-to-Lean key;
 2. the named hypotheses;
 3. every difference in form between a Lean statement and the paper's;
 4. what is not formalized;
 5. the additions of version 3, which are not formalized;
-6. the additions of version 4: Theorem 8.23 and Corollary 8.24 are formalized, the rest is not.
+6. the additions of version 4: Theorem 8.23 and Corollary 8.24 are formalized, the rest is not;
+7. the changes of version 5.
 
 Building and checking are described in `README.md`.  Lean names are given relative to the
 namespace `CapsetPaper`, and file paths relative to `CapsetPaper/`.
@@ -20,7 +24,7 @@ namespace `CapsetPaper`, and file paths relative to `CapsetPaper/`.
 Each statement is a `def … : Prop` in a statement file, frozen before the proofs; its SHA-256 is in
 `tools/STATEMENT_HASHES.txt`.  A theorem proves it with exactly that type.  This is checked by
 `tools/axioms/TypeCheck.lean`: all 100 statements with a theorem, including the two added in
-version 2 and the six added in version 4, report `AUDIT EXACT`; the 101st statement, Theorem 8.3, is H14.  The hypotheses column lists the premises of the statement: the
+version 2 and the six added in version 4, report `AUDIT EXACT`; the 101st statement, Theorem 8.3, is H14 (version 5 proves it on paper, in Appendix C; in Lean it remains a named hypothesis, §7).  The hypotheses column lists the premises of the statement: the
 named hypotheses of §2 below, written `H1`–`H15`, and the computational hypotheses `ConeCert`,
 `Search4D` and `B45Unsat`.
 
@@ -168,7 +172,8 @@ External results enter only as premises of the statements, never as axioms.  Eac
 parametrized by the field `K` (H3 by a pair of fields).  Sources:
 * [E] *Euclidean geometry in the asymptotic spectrum of tensors*;
 * [N] *The matrix multiplication exponent is nine fourths*;
-* [C] *Circuit lower bounds for Hamiltonian cycle and the permanent*.
+* [C] *Circuit lower bounds for Hamiltonian cycle and the permanent*;
+* [A] *Arithmetic tensor geometry* (cited for H9 from version 5 on).
 
 H1–H12 are stated in §2.3 of the paper (file `Hyp/PartI.lean`), and H13–H15 in §8.1
 (`Hyp/PartII.lean`).
@@ -183,13 +188,13 @@ H1–H12 are stated in §2.3 of the paper (file `Hyp/PartI.lean`), and H13–H15
 | H6 | Curvature | [E, Thm 4.3] | `H_cat K`: a complete geodesic metric space carrying spectral-space prices is CAT(0) |
 | H7 | Euclidean prices | [E, Thm 1.1] | `H_euclid K`: the plane `EuclideanSpace ℝ (Fin 2)` carries spectral-space prices with `δ(S) = meanWidth S` for every finite `S` of positive diameter |
 | H8 | Closure | [E, Lemma 2.1] | `H_zariski K`: a price bound on nonzero tensors of a set `A` of coefficient arrays, at a fixed placement, holds on `zariskiClosure A` |
-| H9 | Patch law | [C, proof of Lemma 2.2] | `H_patch K`: for a flat chart `e : Q → ℝ^m` (`Geom.IsFlatChart`), `δ(V) = meanWidth (e V)` for finite nonempty `V ⊆ Q` |
+| H9 | Patch law | [A, Thm 4.2] (version 5); [C, proof of Lemma 2.2] (versions 2–4) | `H_patch K`: for a flat chart `e : Q → ℝ^m` (`Geom.IsFlatChart`), `δ(V) = meanWidth (e V)` for finite nonempty `V ⊆ Q` |
 | H10 | Tripod principle | [N, Prop 8.1] | `H_tripod K` (`[IsAlgClosed K]`): sites with `d(xᵢ,xⱼ) = αᵢ + αⱼ`, `αᵢ ≥ 0`, have `D*(α) ≤ δ(x)` |
 | H11 | Hull determination | [N, Lemma 5.2] | `H_hull K`: if `f : Y → Y'` (both Hadamard) preserves the prices of nonzero tensors placed in `A`, then some `g` agrees with `f` on `A` and is isometric and price-preserving on `geodClosedConvexHull A` |
 | H12 | Square matrix multiplication | [N, Cor 1.2] | `H_square K`: `R̃(T_n) = n^{9/4}` for `n ≥ 2` (used by no formalized statement) |
 | H13 | Rectangular exponent | Lean library of [N], `…Rectangle.Consequences.minimum` | `H_rect K`: `exp ω(ln i, ln j, ln k) ≤ R̃(mmTensor i j k)` for positive `i, j, k` (the full equality is `H_rect_full`, not assumed) |
-| H14 | Zhou's quadratic mass inequality | [Zhou26, Lemma 5.1] | `H_zhou K`: `C(d_F) ≤ 1 ∧ 1 = δ_F(V)` for every spectral point `F` on a finite `V` (`τ(K_N) ≤ N²/4` is `H_zhou_KN`, used by no formalized statement) |
-| H15 | Odd cycles with attached bipartite graphs | [WCLG26, Cor 21] | `H_wclg K`: for `G` an odd cycle with attached bipartite subgraphs as in the paper and a cycle vertex meeting no attached edge, `τ(G) = L(G) = ω(|E| − 2, 1, 1)` |
+| H14 | Zhou's quadratic mass inequality | [Zhou26, Lemma 5.1]; paper Theorem 8.3, proved in Appendix C of version 5 (not formalized) | `H_zhou K`: `C(d_F) ≤ 1 ∧ 1 = δ_F(V)` for every spectral point `F` on a finite `V` (`τ(K_N) ≤ N²/4` is `H_zhou_KN`, used by no formalized statement) |
+| H15 | Odd cycles with attached bipartite graphs | [WCLG26, Cor 21]; version 5 replaces it by certificates (§7) | `H_wclg K`: for `G` an odd cycle with attached bipartite subgraphs as in the paper and a cycle vertex meeting no attached edge, `τ(G) = L(G) = ω(|E| − 2, 1, 1)` |
 
 ### Computational hypotheses
 
@@ -445,3 +450,31 @@ Not formalized: Proposition 8.25 (the uniform gap `10⁻⁶`), the remark after 
 paragraphs after Corollary 8.24 and Proposition 8.25 (including the NP-completeness remark, which
 cites Holyer), and the rewritten prose of §8.6 and §10.2.  The finite checks quoted at the end of
 Section 8.6 are in the ancillary directory `graphs/colour/`.
+
+## 7. Version 5
+
+Version 5 of the paper keeps every number of version 4, so the key of §1 is unchanged.  The Lean
+statements, proofs and checks are those of package version 2.2; package version 2.3 changes only this
+document and `README.md`.  Version 5 changes the paper in four ways that bear on this inventory.
+* **Theorem 8.3 (H14) is proved on paper.**  Appendix C of version 5 proves Zhou's quadratic mass
+  inequality and the bound `τ(K_N) ≤ N²/4`: over infinite fields without hypothesis, and over every
+  field assuming H3.  The proof is not formalized.  In Lean, Theorem 8.3 remains the named hypothesis
+  `H_zhou` (H14), and every Lean statement that uses it takes `H_zhou` where the version 5 statement
+  lists H3.  Otherwise the hypothesis lists of the statements are those of the paper.
+* **H15 is replaced by certificates.**  Version 5 proves Corollary 8.7 for `K₃ ⊔ K₂`, `K₃ ⊔ P₃` and
+  `paw ⊔ K₂` with exact box certificates (ancillary directory `graphs/disc3/`, also in `certificates/disc3/` of this package) instead of
+  [WCLG26, Cor 21].  The certificates are not checked in Lean; the Lean statements of Theorem C
+  (`PartII.TheoremC`, for every graph) and of Corollary 8.7 (for the three graphs) still take `H_wclg`
+  (H15).
+* **Sources of H4 and H9.**  Version 5 cites [E, Thm 3.1(2)] for H4, states `|J| ≥ 2` and integer
+  `h` (as `H_star` does: `h : ℕ`, `1 ≤ h`; the statement is vacuous for `|J| ≤ 1`), and cites [A, Thm 4.2]
+  for H9.  `H_star` and `H_patch` are unchanged.
+* **Docstrings.**  The statement docstrings quote version 4 of the paper ("Paper (verbatim)"); where
+  version 5 changed a statement only by replacing H14 with H3 or by the source of H4/H9, the docstring
+  shows the version 4 wording.
+
+Not formalized (new in version 5): Lemma 8.26, Proposition 8.27, Corollaries 8.28–8.30 (resistance and
+hardness), Section 8.7 (Theorem 8.31, Corollary 8.32, Lemma 8.33, Theorem 8.34, Remark 8.35) and
+Appendix C.  Their computations are in the ancillary directories `graphs/colour/`, `graphs/thmG/`,
+`graphs/census7/` and `graphs/disc3/`, with their own checkers; the last three are also in the folder
+`certificates/` of this package, as data that Lean does not check.

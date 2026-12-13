@@ -1,0 +1,645 @@
+OK   G7.30: 5 certificate files for G7.30q
+OK   G7.30q_F03_e03_edge.jsonl.xz: graph G7.30q, cap edge, frame = e*, no symmetry chains
+OK   G7.30q_F04_e04_edge.jsonl.xz: graph G7.30q, cap edge, frame = e*, no symmetry chains
+OK   G7.30q_F05_e05_edge.jsonl.xz: graph G7.30q, cap edge, frame = e*, no symmetry chains
+OK   G7.30q_F15_e15_edge.jsonl.xz: graph G7.30q, cap edge, frame = e*, no symmetry chains
+OK   G7.30q_F25_e25_edge.jsonl.xz: graph G7.30q, cap edge, frame = e*, no symmetry chains
+OK   G7.30: class CAT(0) and declared rows ['B', 'CN', 'CNG', 'P', 'PD', 'T'] include B or CN
+OK   G7.30: 577 leaves in LIST_box.txt, 577 in the files
+OK   G7.30: L = 169/24 as in r42_certificates.json
+OK   G7.40: 6 certificate files for G7.40q
+OK   G7.40q_F03_e03_edge.jsonl.xz: graph G7.40q, cap edge, frame = e*, no symmetry chains
+OK   G7.40q_F05_e05_edge.jsonl.xz: graph G7.40q, cap edge, frame = e*, no symmetry chains
+OK   G7.40q_F14_e14_edge.jsonl.xz: graph G7.40q, cap edge, frame = e*, no symmetry chains
+OK   G7.40q_F15_e15_edge.jsonl.xz: graph G7.40q, cap edge, frame = e*, no symmetry chains
+OK   G7.40q_F25_e25_edge.jsonl.xz: graph G7.40q, cap edge, frame = e*, no symmetry chains
+OK   G7.40q_F45_e45_edge.jsonl.xz: graph G7.40q, cap edge, frame = e*, no symmetry chains
+OK   G7.40: class CAT(0) and declared rows ['B', 'CN', 'CNG', 'P', 'PD', 'T'] include B or CN
+OK   G7.40: 1159 leaves in LIST_box.txt, 1159 in the files
+OK   G7.40: L = 169/24 as in r42_certificates.json
+OK   G7.53: 9 certificate files for G7.53
+OK   G7.53_F04_e04_edge.jsonl.xz: graph G7.53, cap edge, frame = e*, no symmetry chains
+OK   G7.53_F05_e05_edge.jsonl.xz: graph G7.53, cap edge, frame = e*, no symmetry chains
+OK   G7.53_F06_e06_edge.jsonl.xz: graph G7.53, cap edge, frame = e*, no symmetry chains
+OK   G7.53_F15_e15_edge.jsonl.xz: graph G7.53, cap edge, frame = e*, no symmetry chains
+OK   G7.53_F16_e16_edge.jsonl.xz: graph G7.53, cap edge, frame = e*, no symmetry chains
+OK   G7.53_F25_e25_edge.jsonl.xz: graph G7.53, cap edge, frame = e*, no symmetry chains
+OK   G7.53_F36_e36_edge.jsonl.xz: graph G7.53, cap edge, frame = e*, no symmetry chains
+OK   G7.53_F46_e46_edge.jsonl.xz: graph G7.53, cap edge, frame = e*, no symmetry chains
+OK   G7.53_F56_e56_edge.jsonl.xz: graph G7.53, cap edge, frame = e*, no symmetry chains
+OK   G7.53: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.53: 165 leaves in LIST_box.txt, 165 in the files
+OK   G7.53: L = 169/24 as in r42_certificates.json
+OK   G7.61: 6 certificate files for G7.61q
+OK   G7.61q_F03_e03_edge.jsonl.xz: graph G7.61q, cap edge, frame = e*, no symmetry chains
+OK   G7.61q_F05_e05_edge.jsonl.xz: graph G7.61q, cap edge, frame = e*, no symmetry chains
+OK   G7.61q_F14_e14_edge.jsonl.xz: graph G7.61q, cap edge, frame = e*, no symmetry chains
+OK   G7.61q_F15_e15_edge.jsonl.xz: graph G7.61q, cap edge, frame = e*, no symmetry chains
+OK   G7.61q_F24_e24_edge.jsonl.xz: graph G7.61q, cap edge, frame = e*, no symmetry chains
+OK   G7.61q_F45_e45_edge.jsonl.xz: graph G7.61q, cap edge, frame = e*, no symmetry chains
+OK   G7.61: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.61: 102 leaves in LIST_box.txt, 102 in the files
+OK   G7.61: L = 25/4 as in r42_certificates.json
+OK   G7.64: 6 certificate files for G7.64q
+OK   G7.64q_F03_e03_edge.jsonl.xz: graph G7.64q, cap edge, frame = e*, no symmetry chains
+OK   G7.64q_F05_e05_edge.jsonl.xz: graph G7.64q, cap edge, frame = e*, no symmetry chains
+OK   G7.64q_F14_e14_edge.jsonl.xz: graph G7.64q, cap edge, frame = e*, no symmetry chains
+OK   G7.64q_F15_e15_edge.jsonl.xz: graph G7.64q, cap edge, frame = e*, no symmetry chains
+OK   G7.64q_F24_e24_edge.jsonl.xz: graph G7.64q, cap edge, frame = e*, no symmetry chains
+OK   G7.64q_F45_e45_edge.jsonl.xz: graph G7.64q, cap edge, frame = e*, no symmetry chains
+OK   G7.64: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.64: 169 leaves in LIST_box.txt, 169 in the files
+OK   G7.64: L = 169/24 as in r42_certificates.json
+OK   G7.65: 5 certificate files for G7.65q
+OK   G7.65q_F02_e02_edge.jsonl.xz: graph G7.65q, cap edge, frame = e*, no symmetry chains
+OK   G7.65q_F04_e04_edge.jsonl.xz: graph G7.65q, cap edge, frame = e*, no symmetry chains
+OK   G7.65q_F13_e13_edge.jsonl.xz: graph G7.65q, cap edge, frame = e*, no symmetry chains
+OK   G7.65q_F14_e14_edge.jsonl.xz: graph G7.65q, cap edge, frame = e*, no symmetry chains
+OK   G7.65q_F34_e34_edge.jsonl.xz: graph G7.65q, cap edge, frame = e*, no symmetry chains
+OK   G7.65: class Ptolemaic and declared rows ['P', 'T'] within T, P, PD
+OK   G7.65: 111 leaves in LIST_box.txt, 111 in the files
+OK   G7.65: L = 225/28 as in r42_certificates.json
+OK   G7.78: 4 certificate files for G7.78q
+OK   G7.78q_F02_e02_edge.jsonl.xz: graph G7.78q, cap edge, frame = e*, no symmetry chains
+OK   G7.78q_F03_e03_edge.jsonl.xz: graph G7.78q, cap edge, frame = e*, no symmetry chains
+OK   G7.78q_F13_e13_edge.jsonl.xz: graph G7.78q, cap edge, frame = e*, no symmetry chains
+OK   G7.78q_F34_e34_edge.jsonl.xz: graph G7.78q, cap edge, frame = e*, no symmetry chains
+OK   G7.78: class Ptolemaic and declared rows ['P', 'T'] within T, P, PD
+OK   G7.78: 54 leaves in LIST_box.txt, 54 in the files
+OK   G7.78: L = 225/28 as in r42_certificates.json
+OK   G7.113: 7 certificate files for G7.113q
+OK   G7.113q_F03_e03_edge.jsonl.xz: graph G7.113q, cap edge, frame = e*, no symmetry chains
+OK   G7.113q_F05_e05_edge.jsonl.xz: graph G7.113q, cap edge, frame = e*, no symmetry chains
+OK   G7.113q_F14_e14_edge.jsonl.xz: graph G7.113q, cap edge, frame = e*, no symmetry chains
+OK   G7.113q_F15_e15_edge.jsonl.xz: graph G7.113q, cap edge, frame = e*, no symmetry chains
+OK   G7.113q_F24_e24_edge.jsonl.xz: graph G7.113q, cap edge, frame = e*, no symmetry chains
+OK   G7.113q_F35_e35_edge.jsonl.xz: graph G7.113q, cap edge, frame = e*, no symmetry chains
+OK   G7.113q_F45_e45_edge.jsonl.xz: graph G7.113q, cap edge, frame = e*, no symmetry chains
+OK   G7.113: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.113: 158 leaves in LIST_box.txt, 158 in the files
+OK   G7.113: L = 169/24 as in r42_certificates.json
+OK   G7.145: 5 certificate files for G7.145q
+OK   G7.145q_F02_e02_edge.jsonl.xz: graph G7.145q, cap edge, frame = e*, no symmetry chains
+OK   G7.145q_F04_e04_edge.jsonl.xz: graph G7.145q, cap edge, frame = e*, no symmetry chains
+OK   G7.145q_F14_e14_edge.jsonl.xz: graph G7.145q, cap edge, frame = e*, no symmetry chains
+OK   G7.145q_F23_e23_edge.jsonl.xz: graph G7.145q, cap edge, frame = e*, no symmetry chains
+OK   G7.145q_F24_e24_edge.jsonl.xz: graph G7.145q, cap edge, frame = e*, no symmetry chains
+OK   G7.145: class CAT(0) and declared rows ['B', 'CN', 'CNG', 'P', 'PD', 'T'] include B or CN
+OK   G7.145: 62 leaves in LIST_box.txt, 62 in the files
+OK   G7.145: L = 49/6 as in r42_certificates.json
+OK   G7.156: 7 certificate files for G7.156q
+OK   G7.156q_F03_e03_edge.jsonl.xz: graph G7.156q, cap edge, frame = e*, no symmetry chains
+OK   G7.156q_F05_e05_edge.jsonl.xz: graph G7.156q, cap edge, frame = e*, no symmetry chains
+OK   G7.156q_F14_e14_edge.jsonl.xz: graph G7.156q, cap edge, frame = e*, no symmetry chains
+OK   G7.156q_F15_e15_edge.jsonl.xz: graph G7.156q, cap edge, frame = e*, no symmetry chains
+OK   G7.156q_F24_e24_edge.jsonl.xz: graph G7.156q, cap edge, frame = e*, no symmetry chains
+OK   G7.156q_F34_e34_edge.jsonl.xz: graph G7.156q, cap edge, frame = e*, no symmetry chains
+OK   G7.156q_F35_e35_edge.jsonl.xz: graph G7.156q, cap edge, frame = e*, no symmetry chains
+OK   G7.156: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.156: 136 leaves in LIST_box.txt, 136 in the files
+OK   G7.156: L = 36/5 as in r42_certificates.json
+OK   G7.217: 4 certificate files for G7.217
+OK   G7.217_F03_e03_edge.jsonl.xz: graph G7.217, cap edge, frame = e*, no symmetry chains
+OK   G7.217_F06_e06_edge.jsonl.xz: graph G7.217, cap edge, frame = e*, no symmetry chains
+OK   G7.217_F25_e25_edge.jsonl.xz: graph G7.217, cap edge, frame = e*, no symmetry chains
+OK   G7.217_F26_e26_edge.jsonl.xz: graph G7.217, cap edge, frame = e*, no symmetry chains
+OK   G7.217: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.217: 124 leaves in LIST_box.txt, 124 in the files
+OK   G7.217: L = 25/4 as in r42_certificates.json
+OK   G7.228: 7 certificate files for G7.228
+OK   G7.228_F03_e03_edge.jsonl.xz: graph G7.228, cap edge, frame = e*, no symmetry chains
+OK   G7.228_F05_e05_edge.jsonl.xz: graph G7.228, cap edge, frame = e*, no symmetry chains
+OK   G7.228_F06_e06_edge.jsonl.xz: graph G7.228, cap edge, frame = e*, no symmetry chains
+OK   G7.228_F14_e14_edge.jsonl.xz: graph G7.228, cap edge, frame = e*, no symmetry chains
+OK   G7.228_F16_e16_edge.jsonl.xz: graph G7.228, cap edge, frame = e*, no symmetry chains
+OK   G7.228_F25_e25_edge.jsonl.xz: graph G7.228, cap edge, frame = e*, no symmetry chains
+OK   G7.228_F36_e36_edge.jsonl.xz: graph G7.228, cap edge, frame = e*, no symmetry chains
+OK   G7.228: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.228: 333 leaves in LIST_box.txt, 333 in the files
+OK   G7.228: L = 25/4 as in r42_certificates.json
+OK   G7.229: 5 certificate files for G7.229
+OK   G7.229_F03_e03_edge.jsonl.xz: graph G7.229, cap edge, frame = e*, no symmetry chains
+OK   G7.229_F05_e05_edge.jsonl.xz: graph G7.229, cap edge, frame = e*, no symmetry chains
+OK   G7.229_F14_e14_edge.jsonl.xz: graph G7.229, cap edge, frame = e*, no symmetry chains
+OK   G7.229_F16_e16_edge.jsonl.xz: graph G7.229, cap edge, frame = e*, no symmetry chains
+OK   G7.229_F26_e26_edge.jsonl.xz: graph G7.229, cap edge, frame = e*, no symmetry chains
+OK   G7.229: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.229: 1629 leaves in LIST_box.txt, 1629 in the files
+OK   G7.229: L = 25/4 as in r42_certificates.json
+OK   G7.231: 5 certificate files for G7.231
+OK   G7.231_F03_e03_edge.jsonl.xz: graph G7.231, cap edge, frame = e*, no symmetry chains
+OK   G7.231_F05_e05_edge.jsonl.xz: graph G7.231, cap edge, frame = e*, no symmetry chains
+OK   G7.231_F06_e06_edge.jsonl.xz: graph G7.231, cap edge, frame = e*, no symmetry chains
+OK   G7.231_F14_e14_edge.jsonl.xz: graph G7.231, cap edge, frame = e*, no symmetry chains
+OK   G7.231_F16_e16_edge.jsonl.xz: graph G7.231, cap edge, frame = e*, no symmetry chains
+OK   G7.231: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.231: 160 leaves in LIST_box.txt, 160 in the files
+OK   G7.231: L = 25/4 as in r42_certificates.json
+OK   G7.232: 8 certificate files for G7.232
+OK   G7.232_F03_e03_edge.jsonl.xz: graph G7.232, cap edge, frame = e*, no symmetry chains
+OK   G7.232_F05_e05_edge.jsonl.xz: graph G7.232, cap edge, frame = e*, no symmetry chains
+OK   G7.232_F06_e06_edge.jsonl.xz: graph G7.232, cap edge, frame = e*, no symmetry chains
+OK   G7.232_F14_e14_edge.jsonl.xz: graph G7.232, cap edge, frame = e*, no symmetry chains
+OK   G7.232_F16_e16_edge.jsonl.xz: graph G7.232, cap edge, frame = e*, no symmetry chains
+OK   G7.232_F25_e25_edge.jsonl.xz: graph G7.232, cap edge, frame = e*, no symmetry chains
+OK   G7.232_F26_e26_edge.jsonl.xz: graph G7.232, cap edge, frame = e*, no symmetry chains
+OK   G7.232_F36_e36_edge.jsonl.xz: graph G7.232, cap edge, frame = e*, no symmetry chains
+OK   G7.232: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.232: 134 leaves in LIST_box.txt, 134 in the files
+OK   G7.232: L = 36/5 as in r42_certificates.json
+OK   G7.233: 6 certificate files for G7.233
+OK   G7.233_F03_e03_edge.jsonl.xz: graph G7.233, cap edge, frame = e*, no symmetry chains
+OK   G7.233_F05_e05_edge.jsonl.xz: graph G7.233, cap edge, frame = e*, no symmetry chains
+OK   G7.233_F06_e06_edge.jsonl.xz: graph G7.233, cap edge, frame = e*, no symmetry chains
+OK   G7.233_F14_e14_edge.jsonl.xz: graph G7.233, cap edge, frame = e*, no symmetry chains
+OK   G7.233_F16_e16_edge.jsonl.xz: graph G7.233, cap edge, frame = e*, no symmetry chains
+OK   G7.233_F26_e26_edge.jsonl.xz: graph G7.233, cap edge, frame = e*, no symmetry chains
+OK   G7.233: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.233: 167 leaves in LIST_box.txt, 167 in the files
+OK   G7.233: L = 169/24 as in r42_certificates.json
+OK   G7.234: 8 certificate files for G7.234
+OK   G7.234_F03_e03_edge.jsonl.xz: graph G7.234, cap edge, frame = e*, no symmetry chains
+OK   G7.234_F05_e05_edge.jsonl.xz: graph G7.234, cap edge, frame = e*, no symmetry chains
+OK   G7.234_F06_e06_edge.jsonl.xz: graph G7.234, cap edge, frame = e*, no symmetry chains
+OK   G7.234_F14_e14_edge.jsonl.xz: graph G7.234, cap edge, frame = e*, no symmetry chains
+OK   G7.234_F16_e16_edge.jsonl.xz: graph G7.234, cap edge, frame = e*, no symmetry chains
+OK   G7.234_F25_e25_edge.jsonl.xz: graph G7.234, cap edge, frame = e*, no symmetry chains
+OK   G7.234_F26_e26_edge.jsonl.xz: graph G7.234, cap edge, frame = e*, no symmetry chains
+OK   G7.234_F56_e56_edge.jsonl.xz: graph G7.234, cap edge, frame = e*, no symmetry chains
+OK   G7.234: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.234: 606 leaves in LIST_box.txt, 606 in the files
+OK   G7.234: L = 169/24 as in r42_certificates.json
+OK   G7.243: 5 certificate files for G7.243
+OK   G7.243_F03_e03_edge.jsonl.xz: graph G7.243, cap edge, frame = e*, no symmetry chains
+OK   G7.243_F05_e05_edge.jsonl.xz: graph G7.243, cap edge, frame = e*, no symmetry chains
+OK   G7.243_F06_e06_edge.jsonl.xz: graph G7.243, cap edge, frame = e*, no symmetry chains
+OK   G7.243_F25_e25_edge.jsonl.xz: graph G7.243, cap edge, frame = e*, no symmetry chains
+OK   G7.243_F36_e36_edge.jsonl.xz: graph G7.243, cap edge, frame = e*, no symmetry chains
+OK   G7.243: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.243: 109 leaves in LIST_box.txt, 109 in the files
+OK   G7.243: L = 36/5 as in r42_certificates.json
+OK   G7.244: 9 certificate files for G7.244
+OK   G7.244_F03_e03_edge.jsonl.xz: graph G7.244, cap edge, frame = e*, no symmetry chains
+OK   G7.244_F05_e05_edge.jsonl.xz: graph G7.244, cap edge, frame = e*, no symmetry chains
+OK   G7.244_F06_e06_edge.jsonl.xz: graph G7.244, cap edge, frame = e*, no symmetry chains
+OK   G7.244_F14_e14_edge.jsonl.xz: graph G7.244, cap edge, frame = e*, no symmetry chains
+OK   G7.244_F15_e15_edge.jsonl.xz: graph G7.244, cap edge, frame = e*, no symmetry chains
+OK   G7.244_F25_e25_edge.jsonl.xz: graph G7.244, cap edge, frame = e*, no symmetry chains
+OK   G7.244_F26_e26_edge.jsonl.xz: graph G7.244, cap edge, frame = e*, no symmetry chains
+OK   G7.244_F36_e36_edge.jsonl.xz: graph G7.244, cap edge, frame = e*, no symmetry chains
+OK   G7.244_F46_e46_edge.jsonl.xz: graph G7.244, cap edge, frame = e*, no symmetry chains
+OK   G7.244: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.244: 318 leaves in LIST_box.txt, 318 in the files
+OK   G7.244: L = 36/5 as in r42_certificates.json
+OK   G7.247: 9 certificate files for G7.247
+OK   G7.247_F03_e03_edge.jsonl.xz: graph G7.247, cap edge, frame = e*, no symmetry chains
+OK   G7.247_F05_e05_edge.jsonl.xz: graph G7.247, cap edge, frame = e*, no symmetry chains
+OK   G7.247_F06_e06_edge.jsonl.xz: graph G7.247, cap edge, frame = e*, no symmetry chains
+OK   G7.247_F14_e14_edge.jsonl.xz: graph G7.247, cap edge, frame = e*, no symmetry chains
+OK   G7.247_F15_e15_edge.jsonl.xz: graph G7.247, cap edge, frame = e*, no symmetry chains
+OK   G7.247_F25_e25_edge.jsonl.xz: graph G7.247, cap edge, frame = e*, no symmetry chains
+OK   G7.247_F26_e26_edge.jsonl.xz: graph G7.247, cap edge, frame = e*, no symmetry chains
+OK   G7.247_F36_e36_edge.jsonl.xz: graph G7.247, cap edge, frame = e*, no symmetry chains
+OK   G7.247_F56_e56_edge.jsonl.xz: graph G7.247, cap edge, frame = e*, no symmetry chains
+OK   G7.247: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.247: 152 leaves in LIST_box.txt, 152 in the files
+OK   G7.247: L = 36/5 as in r42_certificates.json
+OK   G7.270: 8 certificate files for G7.270
+OK   G7.270_F03_e03_edge.jsonl.xz: graph G7.270, cap edge, frame = e*, no symmetry chains
+OK   G7.270_F05_e05_edge.jsonl.xz: graph G7.270, cap edge, frame = e*, no symmetry chains
+OK   G7.270_F06_e06_edge.jsonl.xz: graph G7.270, cap edge, frame = e*, no symmetry chains
+OK   G7.270_F14_e14_edge.jsonl.xz: graph G7.270, cap edge, frame = e*, no symmetry chains
+OK   G7.270_F16_e16_edge.jsonl.xz: graph G7.270, cap edge, frame = e*, no symmetry chains
+OK   G7.270_F25_e25_edge.jsonl.xz: graph G7.270, cap edge, frame = e*, no symmetry chains
+OK   G7.270_F35_e35_edge.jsonl.xz: graph G7.270, cap edge, frame = e*, no symmetry chains
+OK   G7.270_F56_e56_edge.jsonl.xz: graph G7.270, cap edge, frame = e*, no symmetry chains
+OK   G7.270: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.270: 537 leaves in LIST_box.txt, 537 in the files
+OK   G7.270: L = 169/24 as in r42_certificates.json
+OK   G7.276: 8 certificate files for G7.276
+OK   G7.276_F03_e03_edge.jsonl.xz: graph G7.276, cap edge, frame = e*, no symmetry chains
+OK   G7.276_F05_e05_edge.jsonl.xz: graph G7.276, cap edge, frame = e*, no symmetry chains
+OK   G7.276_F06_e06_edge.jsonl.xz: graph G7.276, cap edge, frame = e*, no symmetry chains
+OK   G7.276_F14_e14_edge.jsonl.xz: graph G7.276, cap edge, frame = e*, no symmetry chains
+OK   G7.276_F16_e16_edge.jsonl.xz: graph G7.276, cap edge, frame = e*, no symmetry chains
+OK   G7.276_F25_e25_edge.jsonl.xz: graph G7.276, cap edge, frame = e*, no symmetry chains
+OK   G7.276_F26_e26_edge.jsonl.xz: graph G7.276, cap edge, frame = e*, no symmetry chains
+OK   G7.276_F56_e56_edge.jsonl.xz: graph G7.276, cap edge, frame = e*, no symmetry chains
+OK   G7.276: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.276: 308 leaves in LIST_box.txt, 308 in the files
+OK   G7.276: L = 225/28 as in r42_certificates.json
+OK   G7.284: 9 certificate files for G7.284
+OK   G7.284_F03_e03_edge.jsonl.xz: graph G7.284, cap edge, frame = e*, no symmetry chains
+OK   G7.284_F05_e05_edge.jsonl.xz: graph G7.284, cap edge, frame = e*, no symmetry chains
+OK   G7.284_F06_e06_edge.jsonl.xz: graph G7.284, cap edge, frame = e*, no symmetry chains
+OK   G7.284_F14_e14_edge.jsonl.xz: graph G7.284, cap edge, frame = e*, no symmetry chains
+OK   G7.284_F15_e15_edge.jsonl.xz: graph G7.284, cap edge, frame = e*, no symmetry chains
+OK   G7.284_F16_e16_edge.jsonl.xz: graph G7.284, cap edge, frame = e*, no symmetry chains
+OK   G7.284_F25_e25_edge.jsonl.xz: graph G7.284, cap edge, frame = e*, no symmetry chains
+OK   G7.284_F46_e46_edge.jsonl.xz: graph G7.284, cap edge, frame = e*, no symmetry chains
+OK   G7.284_F56_e56_edge.jsonl.xz: graph G7.284, cap edge, frame = e*, no symmetry chains
+OK   G7.284: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.284: 167 leaves in LIST_box.txt, 167 in the files
+OK   G7.284: L = 225/28 as in r42_certificates.json
+OK   G7.285: 6 certificate files for G7.285
+OK   G7.285_F03_e03_edge.jsonl.xz: graph G7.285, cap edge, frame = e*, no symmetry chains
+OK   G7.285_F05_e05_edge.jsonl.xz: graph G7.285, cap edge, frame = e*, no symmetry chains
+OK   G7.285_F14_e14_edge.jsonl.xz: graph G7.285, cap edge, frame = e*, no symmetry chains
+OK   G7.285_F15_e15_edge.jsonl.xz: graph G7.285, cap edge, frame = e*, no symmetry chains
+OK   G7.285_F25_e25_edge.jsonl.xz: graph G7.285, cap edge, frame = e*, no symmetry chains
+OK   G7.285_F56_e56_edge.jsonl.xz: graph G7.285, cap edge, frame = e*, no symmetry chains
+OK   G7.285: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.285: 450 leaves in LIST_box.txt, 450 in the files
+OK   G7.285: L = 225/28 as in r42_certificates.json
+OK   G7.303: 9 certificate files for G7.303
+OK   G7.303_F03_e03_edge.jsonl.xz: graph G7.303, cap edge, frame = e*, no symmetry chains
+OK   G7.303_F04_e04_edge.jsonl.xz: graph G7.303, cap edge, frame = e*, no symmetry chains
+OK   G7.303_F06_e06_edge.jsonl.xz: graph G7.303, cap edge, frame = e*, no symmetry chains
+OK   G7.303_F14_e14_edge.jsonl.xz: graph G7.303, cap edge, frame = e*, no symmetry chains
+OK   G7.303_F15_e15_edge.jsonl.xz: graph G7.303, cap edge, frame = e*, no symmetry chains
+OK   G7.303_F16_e16_edge.jsonl.xz: graph G7.303, cap edge, frame = e*, no symmetry chains
+OK   G7.303_F25_e25_edge.jsonl.xz: graph G7.303, cap edge, frame = e*, no symmetry chains
+OK   G7.303_F36_e36_edge.jsonl.xz: graph G7.303, cap edge, frame = e*, no symmetry chains
+OK   G7.303_F46_e46_edge.jsonl.xz: graph G7.303, cap edge, frame = e*, no symmetry chains
+OK   G7.303: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.303: 154 leaves in LIST_box.txt, 154 in the files
+OK   G7.303: L = 36/5 as in r42_certificates.json
+OK   G7.304: 9 certificate files for G7.304
+OK   G7.304_F03_e03_edge.jsonl.xz: graph G7.304, cap edge, frame = e*, no symmetry chains
+OK   G7.304_F04_e04_edge.jsonl.xz: graph G7.304, cap edge, frame = e*, no symmetry chains
+OK   G7.304_F06_e06_edge.jsonl.xz: graph G7.304, cap edge, frame = e*, no symmetry chains
+OK   G7.304_F14_e14_edge.jsonl.xz: graph G7.304, cap edge, frame = e*, no symmetry chains
+OK   G7.304_F15_e15_edge.jsonl.xz: graph G7.304, cap edge, frame = e*, no symmetry chains
+OK   G7.304_F25_e25_edge.jsonl.xz: graph G7.304, cap edge, frame = e*, no symmetry chains
+OK   G7.304_F26_e26_edge.jsonl.xz: graph G7.304, cap edge, frame = e*, no symmetry chains
+OK   G7.304_F36_e36_edge.jsonl.xz: graph G7.304, cap edge, frame = e*, no symmetry chains
+OK   G7.304_F46_e46_edge.jsonl.xz: graph G7.304, cap edge, frame = e*, no symmetry chains
+OK   G7.304: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.304: 242 leaves in LIST_box.txt, 242 in the files
+OK   G7.304: L = 36/5 as in r42_certificates.json
+OK   G7.308: 5 certificate files for G7.308
+OK   G7.308_F03_e03_edge.jsonl.xz: graph G7.308, cap edge, frame = e*, no symmetry chains
+OK   G7.308_F04_e04_edge.jsonl.xz: graph G7.308, cap edge, frame = e*, no symmetry chains
+OK   G7.308_F06_e06_edge.jsonl.xz: graph G7.308, cap edge, frame = e*, no symmetry chains
+OK   G7.308_F14_e14_edge.jsonl.xz: graph G7.308, cap edge, frame = e*, no symmetry chains
+OK   G7.308_F26_e26_edge.jsonl.xz: graph G7.308, cap edge, frame = e*, no symmetry chains
+OK   G7.308: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.308: 87 leaves in LIST_box.txt, 87 in the files
+OK   G7.308: L = 36/5 as in r42_certificates.json
+OK   G7.336: 3 certificate files for G7.336
+OK   G7.336_F03_e03_edge.jsonl.xz: graph G7.336, cap edge, frame = e*, no symmetry chains
+OK   G7.336_F04_e04_edge.jsonl.xz: graph G7.336, cap edge, frame = e*, no symmetry chains
+OK   G7.336_F15_e15_edge.jsonl.xz: graph G7.336, cap edge, frame = e*, no symmetry chains
+OK   G7.336: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.336: 294 leaves in LIST_box.txt, 294 in the files
+OK   G7.336: L = 169/24 as in r42_certificates.json
+OK   G7.345: 7 certificate files for G7.345
+OK   G7.345_F03_e03_edge.jsonl.xz: graph G7.345, cap edge, frame = e*, no symmetry chains
+OK   G7.345_F04_e04_edge.jsonl.xz: graph G7.345, cap edge, frame = e*, no symmetry chains
+OK   G7.345_F06_e06_edge.jsonl.xz: graph G7.345, cap edge, frame = e*, no symmetry chains
+OK   G7.345_F15_e15_edge.jsonl.xz: graph G7.345, cap edge, frame = e*, no symmetry chains
+OK   G7.345_F16_e16_edge.jsonl.xz: graph G7.345, cap edge, frame = e*, no symmetry chains
+OK   G7.345_F25_e25_edge.jsonl.xz: graph G7.345, cap edge, frame = e*, no symmetry chains
+OK   G7.345_F56_e56_edge.jsonl.xz: graph G7.345, cap edge, frame = e*, no symmetry chains
+OK   G7.345: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.345: 239 leaves in LIST_box.txt, 239 in the files
+OK   G7.345: L = 961/120 as in r42_certificates.json
+OK   G7.380: 6 certificate files for G7.380
+OK   G7.380_F03_e03_edge.jsonl.xz: graph G7.380, cap edge, frame = e*, no symmetry chains
+OK   G7.380_F06_e06_edge.jsonl.xz: graph G7.380, cap edge, frame = e*, no symmetry chains
+OK   G7.380_F14_e14_edge.jsonl.xz: graph G7.380, cap edge, frame = e*, no symmetry chains
+OK   G7.380_F15_e15_edge.jsonl.xz: graph G7.380, cap edge, frame = e*, no symmetry chains
+OK   G7.380_F16_e16_edge.jsonl.xz: graph G7.380, cap edge, frame = e*, no symmetry chains
+OK   G7.380_F25_e25_edge.jsonl.xz: graph G7.380, cap edge, frame = e*, no symmetry chains
+OK   G7.380: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.380: 231 leaves in LIST_box.txt, 231 in the files
+OK   G7.380: L = 36/5 as in r42_certificates.json
+OK   G7.381: 6 certificate files for G7.381q
+OK   G7.381q_F02_e02_edge.jsonl.xz: graph G7.381q, cap edge, frame = e*, no symmetry chains
+OK   G7.381q_F05_e05_edge.jsonl.xz: graph G7.381q, cap edge, frame = e*, no symmetry chains
+OK   G7.381q_F13_e13_edge.jsonl.xz: graph G7.381q, cap edge, frame = e*, no symmetry chains
+OK   G7.381q_F14_e14_edge.jsonl.xz: graph G7.381q, cap edge, frame = e*, no symmetry chains
+OK   G7.381q_F15_e15_edge.jsonl.xz: graph G7.381q, cap edge, frame = e*, no symmetry chains
+OK   G7.381q_F35_e35_edge.jsonl.xz: graph G7.381q, cap edge, frame = e*, no symmetry chains
+OK   G7.381: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.381: 113 leaves in LIST_box.txt, 113 in the files
+OK   G7.381: L = 225/28 as in r42_certificates.json
+OK   G7.382: 4 certificate files for G7.382q
+OK   G7.382q_F02_e02_edge.jsonl.xz: graph G7.382q, cap edge, frame = e*, no symmetry chains
+OK   G7.382q_F04_e04_edge.jsonl.xz: graph G7.382q, cap edge, frame = e*, no symmetry chains
+OK   G7.382q_F13_e13_edge.jsonl.xz: graph G7.382q, cap edge, frame = e*, no symmetry chains
+OK   G7.382q_F14_e14_edge.jsonl.xz: graph G7.382q, cap edge, frame = e*, no symmetry chains
+OK   G7.382: class CAT(0) and declared rows ['B', 'CN', 'CNG', 'P', 'PD', 'T'] include B or CN
+OK   G7.382: 125 leaves in LIST_box.txt, 125 in the files
+OK   G7.382: L = 961/120 as in r42_certificates.json
+OK   G7.403: 6 certificate files for G7.403
+OK   G7.403_F03_e03_edge.jsonl.xz: graph G7.403, cap edge, frame = e*, no symmetry chains
+OK   G7.403_F05_e05_edge.jsonl.xz: graph G7.403, cap edge, frame = e*, no symmetry chains
+OK   G7.403_F06_e06_edge.jsonl.xz: graph G7.403, cap edge, frame = e*, no symmetry chains
+OK   G7.403_F14_e14_edge.jsonl.xz: graph G7.403, cap edge, frame = e*, no symmetry chains
+OK   G7.403_F16_e16_edge.jsonl.xz: graph G7.403, cap edge, frame = e*, no symmetry chains
+OK   G7.403_F24_e24_edge.jsonl.xz: graph G7.403, cap edge, frame = e*, no symmetry chains
+OK   G7.403: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.403: 706 leaves in LIST_box.txt, 706 in the files
+OK   G7.403: L = 169/24 as in r42_certificates.json
+OK   G7.404: 5 certificate files for G7.404
+OK   G7.404_F03_e03_edge.jsonl.xz: graph G7.404, cap edge, frame = e*, no symmetry chains
+OK   G7.404_F05_e05_edge.jsonl.xz: graph G7.404, cap edge, frame = e*, no symmetry chains
+OK   G7.404_F06_e06_edge.jsonl.xz: graph G7.404, cap edge, frame = e*, no symmetry chains
+OK   G7.404_F14_e14_edge.jsonl.xz: graph G7.404, cap edge, frame = e*, no symmetry chains
+OK   G7.404_F24_e24_edge.jsonl.xz: graph G7.404, cap edge, frame = e*, no symmetry chains
+OK   G7.404: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.404: 425 leaves in LIST_box.txt, 425 in the files
+OK   G7.404: L = 169/24 as in r42_certificates.json
+OK   G7.405: 7 certificate files for G7.405
+OK   G7.405_F03_e03_edge.jsonl.xz: graph G7.405, cap edge, frame = e*, no symmetry chains
+OK   G7.405_F05_e05_edge.jsonl.xz: graph G7.405, cap edge, frame = e*, no symmetry chains
+OK   G7.405_F06_e06_edge.jsonl.xz: graph G7.405, cap edge, frame = e*, no symmetry chains
+OK   G7.405_F14_e14_edge.jsonl.xz: graph G7.405, cap edge, frame = e*, no symmetry chains
+OK   G7.405_F15_e15_edge.jsonl.xz: graph G7.405, cap edge, frame = e*, no symmetry chains
+OK   G7.405_F24_e24_edge.jsonl.xz: graph G7.405, cap edge, frame = e*, no symmetry chains
+OK   G7.405_F46_e46_edge.jsonl.xz: graph G7.405, cap edge, frame = e*, no symmetry chains
+OK   G7.405: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.405: 262 leaves in LIST_box.txt, 262 in the files
+OK   G7.405: L = 169/24 as in r42_certificates.json
+OK   G7.415: 9 certificate files for G7.415
+OK   G7.415_F03_e03_edge.jsonl.xz: graph G7.415, cap edge, frame = e*, no symmetry chains
+OK   G7.415_F05_e05_edge.jsonl.xz: graph G7.415, cap edge, frame = e*, no symmetry chains
+OK   G7.415_F06_e06_edge.jsonl.xz: graph G7.415, cap edge, frame = e*, no symmetry chains
+OK   G7.415_F14_e14_edge.jsonl.xz: graph G7.415, cap edge, frame = e*, no symmetry chains
+OK   G7.415_F15_e15_edge.jsonl.xz: graph G7.415, cap edge, frame = e*, no symmetry chains
+OK   G7.415_F16_e16_edge.jsonl.xz: graph G7.415, cap edge, frame = e*, no symmetry chains
+OK   G7.415_F24_e24_edge.jsonl.xz: graph G7.415, cap edge, frame = e*, no symmetry chains
+OK   G7.415_F46_e46_edge.jsonl.xz: graph G7.415, cap edge, frame = e*, no symmetry chains
+OK   G7.415_F56_e56_edge.jsonl.xz: graph G7.415, cap edge, frame = e*, no symmetry chains
+OK   G7.415: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.415: 263 leaves in LIST_box.txt, 263 in the files
+OK   G7.415: L = 961/120 as in r42_certificates.json
+OK   G7.416: 9 certificate files for G7.416
+OK   G7.416_F03_e03_edge.jsonl.xz: graph G7.416, cap edge, frame = e*, no symmetry chains
+OK   G7.416_F05_e05_edge.jsonl.xz: graph G7.416, cap edge, frame = e*, no symmetry chains
+OK   G7.416_F06_e06_edge.jsonl.xz: graph G7.416, cap edge, frame = e*, no symmetry chains
+OK   G7.416_F14_e14_edge.jsonl.xz: graph G7.416, cap edge, frame = e*, no symmetry chains
+OK   G7.416_F15_e15_edge.jsonl.xz: graph G7.416, cap edge, frame = e*, no symmetry chains
+OK   G7.416_F24_e24_edge.jsonl.xz: graph G7.416, cap edge, frame = e*, no symmetry chains
+OK   G7.416_F26_e26_edge.jsonl.xz: graph G7.416, cap edge, frame = e*, no symmetry chains
+OK   G7.416_F46_e46_edge.jsonl.xz: graph G7.416, cap edge, frame = e*, no symmetry chains
+OK   G7.416_F56_e56_edge.jsonl.xz: graph G7.416, cap edge, frame = e*, no symmetry chains
+OK   G7.416: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.416: 523 leaves in LIST_box.txt, 523 in the files
+OK   G7.416: L = 225/28 as in r42_certificates.json
+OK   G7.420: 6 certificate files for G7.420
+OK   G7.420_F03_e03_edge.jsonl.xz: graph G7.420, cap edge, frame = e*, no symmetry chains
+OK   G7.420_F05_e05_edge.jsonl.xz: graph G7.420, cap edge, frame = e*, no symmetry chains
+OK   G7.420_F06_e06_edge.jsonl.xz: graph G7.420, cap edge, frame = e*, no symmetry chains
+OK   G7.420_F14_e14_edge.jsonl.xz: graph G7.420, cap edge, frame = e*, no symmetry chains
+OK   G7.420_F24_e24_edge.jsonl.xz: graph G7.420, cap edge, frame = e*, no symmetry chains
+OK   G7.420_F46_e46_edge.jsonl.xz: graph G7.420, cap edge, frame = e*, no symmetry chains
+OK   G7.420: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.420: 101 leaves in LIST_box.txt, 101 in the files
+OK   G7.420: L = 121/16 as in r42_certificates.json
+OK   G7.427: 6 certificate files for G7.427
+OK   G7.427_F03_e03_edge.jsonl.xz: graph G7.427, cap edge, frame = e*, no symmetry chains
+OK   G7.427_F05_e05_edge.jsonl.xz: graph G7.427, cap edge, frame = e*, no symmetry chains
+OK   G7.427_F14_e14_edge.jsonl.xz: graph G7.427, cap edge, frame = e*, no symmetry chains
+OK   G7.427_F15_e15_edge.jsonl.xz: graph G7.427, cap edge, frame = e*, no symmetry chains
+OK   G7.427_F45_e45_edge.jsonl.xz: graph G7.427, cap edge, frame = e*, no symmetry chains
+OK   G7.427_F56_e56_edge.jsonl.xz: graph G7.427, cap edge, frame = e*, no symmetry chains
+OK   G7.427: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.427: 99 leaves in LIST_box.txt, 99 in the files
+OK   G7.427: L = 121/16 as in r42_certificates.json
+OK   G7.434: 11 certificate files for G7.434
+OK   G7.434_F03_e03_edge.jsonl.xz: graph G7.434, cap edge, frame = e*, no symmetry chains
+OK   G7.434_F05_e05_edge.jsonl.xz: graph G7.434, cap edge, frame = e*, no symmetry chains
+OK   G7.434_F06_e06_edge.jsonl.xz: graph G7.434, cap edge, frame = e*, no symmetry chains
+OK   G7.434_F14_e14_edge.jsonl.xz: graph G7.434, cap edge, frame = e*, no symmetry chains
+OK   G7.434_F15_e15_edge.jsonl.xz: graph G7.434, cap edge, frame = e*, no symmetry chains
+OK   G7.434_F16_e16_edge.jsonl.xz: graph G7.434, cap edge, frame = e*, no symmetry chains
+OK   G7.434_F24_e24_edge.jsonl.xz: graph G7.434, cap edge, frame = e*, no symmetry chains
+OK   G7.434_F36_e36_edge.jsonl.xz: graph G7.434, cap edge, frame = e*, no symmetry chains
+OK   G7.434_F45_e45_edge.jsonl.xz: graph G7.434, cap edge, frame = e*, no symmetry chains
+OK   G7.434_F46_e46_edge.jsonl.xz: graph G7.434, cap edge, frame = e*, no symmetry chains
+OK   G7.434_F56_e56_edge.jsonl.xz: graph G7.434, cap edge, frame = e*, no symmetry chains
+OK   G7.434: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.434: 191 leaves in LIST_box.txt, 191 in the files
+OK   G7.434: L = 225/28 as in r42_certificates.json
+OK   G7.438: 5 certificate files for G7.438q
+OK   G7.438q_F02_e02_edge.jsonl.xz: graph G7.438q, cap edge, frame = e*, no symmetry chains
+OK   G7.438q_F05_e05_edge.jsonl.xz: graph G7.438q, cap edge, frame = e*, no symmetry chains
+OK   G7.438q_F13_e13_edge.jsonl.xz: graph G7.438q, cap edge, frame = e*, no symmetry chains
+OK   G7.438q_F15_e15_edge.jsonl.xz: graph G7.438q, cap edge, frame = e*, no symmetry chains
+OK   G7.438q_F34_e34_edge.jsonl.xz: graph G7.438q, cap edge, frame = e*, no symmetry chains
+OK   G7.438: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.438: 98 leaves in LIST_box.txt, 98 in the files
+OK   G7.438: L = 225/28 as in r42_certificates.json
+OK   G7.444: 6 certificate files for G7.444q
+OK   G7.444q_F02_e02_edge.jsonl.xz: graph G7.444q, cap edge, frame = e*, no symmetry chains
+OK   G7.444q_F05_e05_edge.jsonl.xz: graph G7.444q, cap edge, frame = e*, no symmetry chains
+OK   G7.444q_F13_e13_edge.jsonl.xz: graph G7.444q, cap edge, frame = e*, no symmetry chains
+OK   G7.444q_F15_e15_edge.jsonl.xz: graph G7.444q, cap edge, frame = e*, no symmetry chains
+OK   G7.444q_F34_e34_edge.jsonl.xz: graph G7.444q, cap edge, frame = e*, no symmetry chains
+OK   G7.444q_F35_e35_edge.jsonl.xz: graph G7.444q, cap edge, frame = e*, no symmetry chains
+OK   G7.444: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.444: 74 leaves in LIST_box.txt, 74 in the files
+OK   G7.444: L = 49/6 as in r42_certificates.json
+OK   G7.445: 7 certificate files for G7.445
+OK   G7.445_F03_e03_edge.jsonl.xz: graph G7.445, cap edge, frame = e*, no symmetry chains
+OK   G7.445_F06_e06_edge.jsonl.xz: graph G7.445, cap edge, frame = e*, no symmetry chains
+OK   G7.445_F14_e14_edge.jsonl.xz: graph G7.445, cap edge, frame = e*, no symmetry chains
+OK   G7.445_F16_e16_edge.jsonl.xz: graph G7.445, cap edge, frame = e*, no symmetry chains
+OK   G7.445_F24_e24_edge.jsonl.xz: graph G7.445, cap edge, frame = e*, no symmetry chains
+OK   G7.445_F45_e45_edge.jsonl.xz: graph G7.445, cap edge, frame = e*, no symmetry chains
+OK   G7.445_F46_e46_edge.jsonl.xz: graph G7.445, cap edge, frame = e*, no symmetry chains
+OK   G7.445: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.445: 249 leaves in LIST_box.txt, 249 in the files
+OK   G7.445: L = 225/28 as in r42_certificates.json
+OK   G7.482: 6 certificate files for G7.482q
+OK   G7.482q_F02_e02_edge.jsonl.xz: graph G7.482q, cap edge, frame = e*, no symmetry chains
+OK   G7.482q_F05_e05_edge.jsonl.xz: graph G7.482q, cap edge, frame = e*, no symmetry chains
+OK   G7.482q_F14_e14_edge.jsonl.xz: graph G7.482q, cap edge, frame = e*, no symmetry chains
+OK   G7.482q_F15_e15_edge.jsonl.xz: graph G7.482q, cap edge, frame = e*, no symmetry chains
+OK   G7.482q_F23_e23_edge.jsonl.xz: graph G7.482q, cap edge, frame = e*, no symmetry chains
+OK   G7.482q_F45_e45_edge.jsonl.xz: graph G7.482q, cap edge, frame = e*, no symmetry chains
+OK   G7.482: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.482: 430 leaves in LIST_box.txt, 430 in the files
+OK   G7.482: L = 169/24 as in r42_certificates.json
+OK   G7.483: 7 certificate files for G7.483
+OK   G7.483_F03_e03_edge.jsonl.xz: graph G7.483, cap edge, frame = e*, no symmetry chains
+OK   G7.483_F04_e04_edge.jsonl.xz: graph G7.483, cap edge, frame = e*, no symmetry chains
+OK   G7.483_F06_e06_edge.jsonl.xz: graph G7.483, cap edge, frame = e*, no symmetry chains
+OK   G7.483_F15_e15_edge.jsonl.xz: graph G7.483, cap edge, frame = e*, no symmetry chains
+OK   G7.483_F16_e16_edge.jsonl.xz: graph G7.483, cap edge, frame = e*, no symmetry chains
+OK   G7.483_F25_e25_edge.jsonl.xz: graph G7.483, cap edge, frame = e*, no symmetry chains
+OK   G7.483_F56_e56_edge.jsonl.xz: graph G7.483, cap edge, frame = e*, no symmetry chains
+OK   G7.483: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.483: 234 leaves in LIST_box.txt, 234 in the files
+OK   G7.483: L = 169/24 as in r42_certificates.json
+OK   G7.490: 3 certificate files for G7.490q
+OK   G7.490q_F02_e02_edge.jsonl.xz: graph G7.490q, cap edge, frame = e*, no symmetry chains
+OK   G7.490q_F05_e05_edge.jsonl.xz: graph G7.490q, cap edge, frame = e*, no symmetry chains
+OK   G7.490q_F15_e15_edge.jsonl.xz: graph G7.490q, cap edge, frame = e*, no symmetry chains
+OK   G7.490: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.490: 211 leaves in LIST_box.txt, 211 in the files
+OK   G7.490: L = 49/6 as in r42_certificates.json
+OK   G7.497: 4 certificate files for G7.497
+OK   G7.497_F03_e03_edge.jsonl.xz: graph G7.497, cap edge, frame = e*, no symmetry chains
+OK   G7.497_F05_e05_edge.jsonl.xz: graph G7.497, cap edge, frame = e*, no symmetry chains
+OK   G7.497_F15_e15_edge.jsonl.xz: graph G7.497, cap edge, frame = e*, no symmetry chains
+OK   G7.497_F56_e56_edge.jsonl.xz: graph G7.497, cap edge, frame = e*, no symmetry chains
+OK   G7.497: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.497: 354 leaves in LIST_box.txt, 354 in the files
+OK   G7.497: L = 49/6 as in r42_certificates.json
+OK   G7.643: 7 certificate files for G7.643
+OK   G7.643_F03_e03_edge.jsonl.xz: graph G7.643, cap edge, frame = e*, no symmetry chains
+OK   G7.643_F05_e05_edge.jsonl.xz: graph G7.643, cap edge, frame = e*, no symmetry chains
+OK   G7.643_F13_e13_edge.jsonl.xz: graph G7.643, cap edge, frame = e*, no symmetry chains
+OK   G7.643_F15_e15_edge.jsonl.xz: graph G7.643, cap edge, frame = e*, no symmetry chains
+OK   G7.643_F35_e35_edge.jsonl.xz: graph G7.643, cap edge, frame = e*, no symmetry chains
+OK   G7.643_F36_e36_edge.jsonl.xz: graph G7.643, cap edge, frame = e*, no symmetry chains
+OK   G7.643_F56_e56_edge.jsonl.xz: graph G7.643, cap edge, frame = e*, no symmetry chains
+OK   G7.643: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.643: 135 leaves in LIST_box.txt, 135 in the files
+OK   G7.643: L = 2209/240 as in r42_certificates.json
+OK   G7.662: 4 certificate files for G7.662q
+OK   G7.662q_F02_e02_edge.jsonl.xz: graph G7.662q, cap edge, frame = e*, no symmetry chains
+OK   G7.662q_F03_e03_edge.jsonl.xz: graph G7.662q, cap edge, frame = e*, no symmetry chains
+OK   G7.662q_F13_e13_edge.jsonl.xz: graph G7.662q, cap edge, frame = e*, no symmetry chains
+OK   G7.662q_F24_e24_edge.jsonl.xz: graph G7.662q, cap edge, frame = e*, no symmetry chains
+OK   G7.662: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.662: 100 leaves in LIST_box.txt, 100 in the files
+OK   G7.662: L = 64/7 as in r42_certificates.json
+OK   G7.663: 9 certificate files for G7.663
+OK   G7.663_F03_e03_edge.jsonl.xz: graph G7.663, cap edge, frame = e*, no symmetry chains
+OK   G7.663_F04_e04_edge.jsonl.xz: graph G7.663, cap edge, frame = e*, no symmetry chains
+OK   G7.663_F06_e06_edge.jsonl.xz: graph G7.663, cap edge, frame = e*, no symmetry chains
+OK   G7.663_F13_e13_edge.jsonl.xz: graph G7.663, cap edge, frame = e*, no symmetry chains
+OK   G7.663_F14_e14_edge.jsonl.xz: graph G7.663, cap edge, frame = e*, no symmetry chains
+OK   G7.663_F24_e24_edge.jsonl.xz: graph G7.663, cap edge, frame = e*, no symmetry chains
+OK   G7.663_F26_e26_edge.jsonl.xz: graph G7.663, cap edge, frame = e*, no symmetry chains
+OK   G7.663_F35_e35_edge.jsonl.xz: graph G7.663, cap edge, frame = e*, no symmetry chains
+OK   G7.663_F36_e36_edge.jsonl.xz: graph G7.663, cap edge, frame = e*, no symmetry chains
+OK   G7.663: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.663: 292 leaves in LIST_box.txt, 292 in the files
+OK   G7.663: L = 64/7 as in r42_certificates.json
+OK   G7.693: 7 certificate files for G7.693
+OK   G7.693_F03_e03_edge.jsonl.xz: graph G7.693, cap edge, frame = e*, no symmetry chains
+OK   G7.693_F04_e04_edge.jsonl.xz: graph G7.693, cap edge, frame = e*, no symmetry chains
+OK   G7.693_F05_e05_edge.jsonl.xz: graph G7.693, cap edge, frame = e*, no symmetry chains
+OK   G7.693_F06_e06_edge.jsonl.xz: graph G7.693, cap edge, frame = e*, no symmetry chains
+OK   G7.693_F13_e13_edge.jsonl.xz: graph G7.693, cap edge, frame = e*, no symmetry chains
+OK   G7.693_F24_e24_edge.jsonl.xz: graph G7.693, cap edge, frame = e*, no symmetry chains
+OK   G7.693_F25_e25_edge.jsonl.xz: graph G7.693, cap edge, frame = e*, no symmetry chains
+OK   G7.693: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.693: 162 leaves in LIST_box.txt, 162 in the files
+OK   G7.693: L = 2209/240 as in r42_certificates.json
+OK   G7.727: 6 certificate files for G7.727
+OK   G7.727_F02_e02_edge.jsonl.xz: graph G7.727, cap edge, frame = e*, no symmetry chains
+OK   G7.727_F04_e04_edge.jsonl.xz: graph G7.727, cap edge, frame = e*, no symmetry chains
+OK   G7.727_F06_e06_edge.jsonl.xz: graph G7.727, cap edge, frame = e*, no symmetry chains
+OK   G7.727_F13_e13_edge.jsonl.xz: graph G7.727, cap edge, frame = e*, no symmetry chains
+OK   G7.727_F16_e16_edge.jsonl.xz: graph G7.727, cap edge, frame = e*, no symmetry chains
+OK   G7.727_F35_e35_edge.jsonl.xz: graph G7.727, cap edge, frame = e*, no symmetry chains
+OK   G7.727: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.727: 755 leaves in LIST_box.txt, 755 in the files
+OK   G7.727: L = 169/24 as in r42_certificates.json
+OK   G7.743: 6 certificate files for G7.743
+OK   G7.743_F02_e02_edge.jsonl.xz: graph G7.743, cap edge, frame = e*, no symmetry chains
+OK   G7.743_F05_e05_edge.jsonl.xz: graph G7.743, cap edge, frame = e*, no symmetry chains
+OK   G7.743_F06_e06_edge.jsonl.xz: graph G7.743, cap edge, frame = e*, no symmetry chains
+OK   G7.743_F13_e13_edge.jsonl.xz: graph G7.743, cap edge, frame = e*, no symmetry chains
+OK   G7.743_F15_e15_edge.jsonl.xz: graph G7.743, cap edge, frame = e*, no symmetry chains
+OK   G7.743_F24_e24_edge.jsonl.xz: graph G7.743, cap edge, frame = e*, no symmetry chains
+OK   G7.743: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.743: 414 leaves in LIST_box.txt, 414 in the files
+OK   G7.743: L = 225/28 as in r42_certificates.json
+OK   G7.746: 6 certificate files for G7.746
+OK   G7.746_F02_e02_edge.jsonl.xz: graph G7.746, cap edge, frame = e*, no symmetry chains
+OK   G7.746_F05_e05_edge.jsonl.xz: graph G7.746, cap edge, frame = e*, no symmetry chains
+OK   G7.746_F13_e13_edge.jsonl.xz: graph G7.746, cap edge, frame = e*, no symmetry chains
+OK   G7.746_F15_e15_edge.jsonl.xz: graph G7.746, cap edge, frame = e*, no symmetry chains
+OK   G7.746_F24_e24_edge.jsonl.xz: graph G7.746, cap edge, frame = e*, no symmetry chains
+OK   G7.746_F56_e56_edge.jsonl.xz: graph G7.746, cap edge, frame = e*, no symmetry chains
+OK   G7.746: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.746: 196 leaves in LIST_box.txt, 196 in the files
+OK   G7.746: L = 225/28 as in r42_certificates.json
+OK   G7.750: 5 certificate files for G7.750
+OK   G7.750_F02_e02_edge.jsonl.xz: graph G7.750, cap edge, frame = e*, no symmetry chains
+OK   G7.750_F05_e05_edge.jsonl.xz: graph G7.750, cap edge, frame = e*, no symmetry chains
+OK   G7.750_F06_e06_edge.jsonl.xz: graph G7.750, cap edge, frame = e*, no symmetry chains
+OK   G7.750_F13_e13_edge.jsonl.xz: graph G7.750, cap edge, frame = e*, no symmetry chains
+OK   G7.750_F16_e16_edge.jsonl.xz: graph G7.750, cap edge, frame = e*, no symmetry chains
+OK   G7.750: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.750: 122 leaves in LIST_box.txt, 122 in the files
+OK   G7.750: L = 49/6 as in r42_certificates.json
+OK   G7.760: 5 certificate files for G7.760
+OK   G7.760_F02_e02_edge.jsonl.xz: graph G7.760, cap edge, frame = e*, no symmetry chains
+OK   G7.760_F05_e05_edge.jsonl.xz: graph G7.760, cap edge, frame = e*, no symmetry chains
+OK   G7.760_F13_e13_edge.jsonl.xz: graph G7.760, cap edge, frame = e*, no symmetry chains
+OK   G7.760_F15_e15_edge.jsonl.xz: graph G7.760, cap edge, frame = e*, no symmetry chains
+OK   G7.760_F56_e56_edge.jsonl.xz: graph G7.760, cap edge, frame = e*, no symmetry chains
+OK   G7.760: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.760: 176 leaves in LIST_box.txt, 176 in the files
+OK   G7.760: L = 64/7 as in r42_certificates.json
+OK   G7.795: 11 certificate files for G7.795
+OK   G7.795_F02_e02_edge.jsonl.xz: graph G7.795, cap edge, frame = e*, no symmetry chains
+OK   G7.795_F04_e04_edge.jsonl.xz: graph G7.795, cap edge, frame = e*, no symmetry chains
+OK   G7.795_F05_e05_edge.jsonl.xz: graph G7.795, cap edge, frame = e*, no symmetry chains
+OK   G7.795_F06_e06_edge.jsonl.xz: graph G7.795, cap edge, frame = e*, no symmetry chains
+OK   G7.795_F13_e13_edge.jsonl.xz: graph G7.795, cap edge, frame = e*, no symmetry chains
+OK   G7.795_F14_e14_edge.jsonl.xz: graph G7.795, cap edge, frame = e*, no symmetry chains
+OK   G7.795_F16_e16_edge.jsonl.xz: graph G7.795, cap edge, frame = e*, no symmetry chains
+OK   G7.795_F35_e35_edge.jsonl.xz: graph G7.795, cap edge, frame = e*, no symmetry chains
+OK   G7.795_F36_e36_edge.jsonl.xz: graph G7.795, cap edge, frame = e*, no symmetry chains
+OK   G7.795_F45_e45_edge.jsonl.xz: graph G7.795, cap edge, frame = e*, no symmetry chains
+OK   G7.795_F46_e46_edge.jsonl.xz: graph G7.795, cap edge, frame = e*, no symmetry chains
+OK   G7.795: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.795: 789 leaves in LIST_box.txt, 789 in the files
+OK   G7.795: L = 81/8 as in r42_certificates.json
+OK   G7.807: 8 certificate files for G7.807
+OK   G7.807_F02_e02_edge.jsonl.xz: graph G7.807, cap edge, frame = e*, no symmetry chains
+OK   G7.807_F03_e03_edge.jsonl.xz: graph G7.807, cap edge, frame = e*, no symmetry chains
+OK   G7.807_F05_e05_edge.jsonl.xz: graph G7.807, cap edge, frame = e*, no symmetry chains
+OK   G7.807_F06_e06_edge.jsonl.xz: graph G7.807, cap edge, frame = e*, no symmetry chains
+OK   G7.807_F24_e24_edge.jsonl.xz: graph G7.807, cap edge, frame = e*, no symmetry chains
+OK   G7.807_F25_e25_edge.jsonl.xz: graph G7.807, cap edge, frame = e*, no symmetry chains
+OK   G7.807_F35_e35_edge.jsonl.xz: graph G7.807, cap edge, frame = e*, no symmetry chains
+OK   G7.807_F56_e56_edge.jsonl.xz: graph G7.807, cap edge, frame = e*, no symmetry chains
+OK   G7.807: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.807: 149 leaves in LIST_box.txt, 149 in the files
+OK   G7.807: L = 81/8 as in r42_certificates.json
+OK   G7.814: 9 certificate files for G7.814
+OK   G7.814_F02_e02_edge.jsonl.xz: graph G7.814, cap edge, frame = e*, no symmetry chains
+OK   G7.814_F03_e03_edge.jsonl.xz: graph G7.814, cap edge, frame = e*, no symmetry chains
+OK   G7.814_F04_e04_edge.jsonl.xz: graph G7.814, cap edge, frame = e*, no symmetry chains
+OK   G7.814_F06_e06_edge.jsonl.xz: graph G7.814, cap edge, frame = e*, no symmetry chains
+OK   G7.814_F13_e13_edge.jsonl.xz: graph G7.814, cap edge, frame = e*, no symmetry chains
+OK   G7.814_F15_e15_edge.jsonl.xz: graph G7.814, cap edge, frame = e*, no symmetry chains
+OK   G7.814_F16_e16_edge.jsonl.xz: graph G7.814, cap edge, frame = e*, no symmetry chains
+OK   G7.814_F25_e25_edge.jsonl.xz: graph G7.814, cap edge, frame = e*, no symmetry chains
+OK   G7.814_F26_e26_edge.jsonl.xz: graph G7.814, cap edge, frame = e*, no symmetry chains
+OK   G7.814: class Ptolemaic and declared rows ['P', 'PD', 'T'] within T, P, PD
+OK   G7.814: 286 leaves in LIST_box.txt, 286 in the files
+OK   G7.814: L = 81/8 as in r42_certificates.json
+OK   box/LIST_box.txt = box part of census7_partition.json
+OK   853 graphs in r42_certificates.json
+OK   the six parts are disjoint and cover all 853 graphs
+OK   metric part = statuses bipartite/certified (752)
+OK   all other graphs have status gap
+OK   G7.816 is the complement of the 7-cycle
+OK   eleven degree-2 graphs and 27 open graphs
+OK   G7.26: a degree-2 vertex c with G-c bipartite, L = |E|-1+1/(4(|E|-2))
+OK   G7.41: a degree-2 vertex c with G-c bipartite, L = |E|-1+1/(4(|E|-2))
+OK   G7.44: a degree-2 vertex c with G-c bipartite, L = |E|-1+1/(4(|E|-2))
+OK   G7.57: a degree-2 vertex c with G-c bipartite, L = |E|-1+1/(4(|E|-2))
+OK   G7.91: a degree-2 vertex c with G-c bipartite, L = |E|-1+1/(4(|E|-2))
+OK   G7.222: a degree-2 vertex c with G-c bipartite, L = |E|-1+1/(4(|E|-2))
+OK   G7.223: a degree-2 vertex c with G-c bipartite, L = |E|-1+1/(4(|E|-2))
+OK   G7.224: a degree-2 vertex c with G-c bipartite, L = |E|-1+1/(4(|E|-2))
+OK   G7.291: a degree-2 vertex c with G-c bipartite, L = |E|-1+1/(4(|E|-2))
+OK   G7.295: a degree-2 vertex c with G-c bipartite, L = |E|-1+1/(4(|E|-2))
+OK   G7.377: a degree-2 vertex c with G-c bipartite, L = |E|-1+1/(4(|E|-2))
+OK   G7.27: E = net + edge, maxcut = L = 6
+OK   G7.225: E = net + edge, maxcut = L = 6
+OK   G7.768: E = net + K4, maxcut = L = 9
+{'metric': 752, 'box': 59, 'cbar7': 1, 'subadd': 3, 'degree_two': 11, 'open': 27} box leaves 17168
+ALL CHECKS PASSED

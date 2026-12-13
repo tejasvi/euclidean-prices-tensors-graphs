@@ -7,7 +7,7 @@ HERE="$(cd "$(dirname "$0")" && pwd)"
 PY="${PYTHON:-python3}"
 WORK="${WORK:-$HERE/_work}"
 mkdir -p "$WORK"
-export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
 
 echo "== decompressing certificates into the scratch directory (WORK)"
 for f in "$HERE"/cbar/certs/*.jsonl.xz "$HERE"/box6/certs/*.jsonl.xz; do
@@ -60,6 +60,12 @@ ccheck verify_colour.py \
   "bridged10    n=10  definition=yes  |Aut|= 32  pentagons=  4  bad vertices=2  weights=[8, 8, 12]  omega=64/3  PASS" \
   "ALL CHECKS PASSED"
 ccheck verify_uniform_gap_constants.py "2*0.212 < 3/4 - eta                                     True" "ALL CONSTANT CHECKS PASS (eps < 1e-6)"
+ccheck verify_resistance.py \
+  "omega monotonicity checks done" \
+  "Petersen     n=10  r_v = beta = 2  9n/4 - omega(w) = 7/6 <= 9/2" \
+  "J9           n=36  r_v = beta = 2  9n/4 - omega(w) = 53/38 <= 9/2" \
+  "octahedron gadget: minimum 1 for equal end colours, 0 otherwise; proper octahedra fix opposite vertices" \
+  "ALL RESISTANCE CHECKS PASSED"
 
 echo "== cbar: odd-cycle complements and K1v(K3+K2), verifier r53_verify.py"
 cd "$WORK"
@@ -82,4 +88,27 @@ if ls "$HERE"/box6/run_box6.sh >/dev/null 2>&1; then
   echo "== box6: remaining connected graphs on <= 6 vertices"
   bash "$HERE/box6/run_box6.sh" "$WORK"
 fi
+rcheck() {  # run a command in a subdirectory, print its output, and require each expected line
+  local dir="$1" cmd="$2"; shift 2
+  local out; out="$(cd "$HERE/$dir" && eval "$cmd")" || { printf '%s\n' "$out"; echo "$dir: $cmd failed"; exit 1; }
+  printf '%s\n' "$out" | tail -3
+  for pat in "$@"; do
+    printf '%s\n' "$out" | grep -qF -- "$pat" || { echo "$dir: missing expected line in $cmd: $pat"; exit 1; }
+  done
+}
+
+echo "== disc3: the three disconnected graphs of the corollary on six vertices (Ptolemaic box certificates)"
+rcheck disc3 '"$PY" r53_verify.py *_diam.jsonl' "SUMMARY: 16 of 16 files verified"
+rcheck disc3 '"$PY" disc3_cover.py' "ALL PAIR ORBITS COVERED"
+rcheck disc3/independent '"$PY" check_disc3_independent.py ..' "INDEPENDENT: 16 files OK; coverage COMPLETE"
+
+echo "== thmG: graphs with an odd cycle (exact; needs sympy)"
+(cd "$HERE/thmG" && PYTHON="$PY" bash run_thmG.sh 4 | tail -1)
+
+echo "== census7: connected graphs on seven vertices"
+(cd "$HERE/census7" && "$PY" r42_verify.py | tail -7)
+(cd "$HERE/census7" && "$PY" check_partition.py | tail -1)
+PYTHON="$PY" bash "$HERE/census7/box/run_census7_box.sh" "$WORK/census7" | tail -1
+(cd "$HERE/census7/box/independent" && "$PY" check_census7_box.py ../../r42_certificates.json ../LIST_box.txt "$WORK/census7" "$WORK/census7_independent.json" 4 | tail -1)
+
 echo "== all checks finished"
