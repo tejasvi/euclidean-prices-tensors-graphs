@@ -1,6 +1,19 @@
 # Lean formalization of *Euclidean prices for tensors and graphs*
 
-Version 2.3, 2026-12-13.  This document describes the Lean 4 development that accompanies the paper.
+Version 2.4, 2026-12-18.  This document describes the Lean 4 development that accompanies the paper.
+
+**Version 2.4** follows version 6 of the paper.  It keeps every file of version 2.3 byte for byte, except this file
+and `FORMALIZATION.md`, and adds two folders:
+* `CapsetPaper/OAIBridge/` derives the named hypotheses H5, H6, H7 and H9 from eight premises that restate nine
+  theorems of OpenAI's Lean library (github.com/openai/math, `OAI.LinearAlgebra.SpectralBooks`, read as text at commit
+  `92b516ef8e2abf66c3db7aa31438d3010bc7956f`), and proves that OpenAI's spectral points are the spectral points of
+  this package;
+* `P2Check/` holds the axiom check for these modules.
+
+Build the bridges with `lake build CapsetPaper.OAIBridge.H579`, then run `lake env lean P2Check/AxAll.lean`. Every
+declaration listed there depends only on `propext`, `Classical.choice` and `Quot.sound`. The root `CapsetPaper.lean`
+does not import the bridges, so the root build and the checks of section 7 are those of version 2.3. The new results
+of version 6 of the paper (its Sections 7.5–7.7) are not formalized. Details are in `FORMALIZATION.md` §8.
 
 **Version 2.3** follows version 5 of the paper.  It changes only this file and `FORMALIZATION.md`, and adds the
 folder `certificates/` with the certificates of version 5 as data with their Python checkers (not checked by Lean;
@@ -182,6 +195,8 @@ premises of its statement, and nothing else.
 The fifteen external results are `Prop`s in `Hyp/PartI.lean` (H1–H12, stated in §2.3 of the
 paper) and `Hyp/PartII.lean` (H13–H15, §8.1 of versions 2–4).  Version 5 of the paper proves (H14), as Theorem 8.3,
 and no longer uses (H15); in Lean both remain named hypotheses (see above and `FORMALIZATION.md` §7).
+For (H5), (H6), (H7) and (H9), version 2.4 also derives these `Prop`s from restated theorems of OpenAI's Lean library
+(`CapsetPaper/OAIBridge/`, `FORMALIZATION.md` §8).
 `FORMALIZATION.md` §2 lists each with its source and exact Lean form, and §3 lists every difference in form.  Where the paper uses (H1), (H3) or
 (H10) over the algebraic closure (Lemma 5.2, Theorems A and B), the statements take
 `H_calc (AlgebraicClosure k)`, `H_field k (AlgebraicClosure k)` and

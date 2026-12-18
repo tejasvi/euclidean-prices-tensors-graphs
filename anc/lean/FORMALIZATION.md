@@ -1,4 +1,4 @@
-# Formalization inventory: *Euclidean prices for tensors and graphs* (v2–v5)
+# Formalization inventory: *Euclidean prices for tensors and graphs* (v2–v6)
 
 This document lists what the Lean 4 development proves, in the numbering of version 2 of the
 paper.  Version 3 keeps every number of version 2 and adds material that is not formalized (§5).
@@ -7,6 +7,8 @@ the first two are formalized (§1, §6), the third is not.
 Version 5 keeps every number of version 4.  It adds results that are not formalized, proves Theorem 8.3
 (the hypothesis H14) on paper, and replaces H15 by certificates; the Lean code is that of package
 version 2.2 (§7).
+Version 6 keeps every theorem-like number of version 5 and adds results that are not formalized; package
+version 2.4 adds Lean bridges that derive H5, H6, H7 and H9 from restated theorems of OpenAI's Lean library (§8).
 The document lists:
 1. the paper-to-Lean key;
 2. the named hypotheses;
@@ -14,7 +16,8 @@ The document lists:
 4. what is not formalized;
 5. the additions of version 3, which are not formalized;
 6. the additions of version 4: Theorem 8.23 and Corollary 8.24 are formalized, the rest is not;
-7. the changes of version 5.
+7. the changes of version 5;
+8. the changes of version 6: the bridges for H5, H6, H7 and H9.
 
 Building and checking are described in `README.md`.  Lean names are given relative to the
 namespace `CapsetPaper`, and file paths relative to `CapsetPaper/`.
@@ -478,3 +481,68 @@ hardness), Section 8.7 (Theorem 8.31, Corollary 8.32, Lemma 8.33, Theorem 8.34, 
 Appendix C.  Their computations are in the ancillary directories `graphs/colour/`, `graphs/thmG/`,
 `graphs/census7/` and `graphs/disc3/`, with their own checkers; the last three are also in the folder
 `certificates/` of this package, as data that Lean does not check.
+
+## 8. Version 6
+
+Version 6 of the paper keeps every theorem-like number of version 5, so the key of §1 is unchanged.  Equation
+numbers from (18) on shift by 4, and bibliography numbers from [17] on by 1; this document cites neither.  Package
+version 2.4 keeps every file of version 2.3 byte for byte, except `README.md` and this document, and adds two
+folders:
+* `OAIBridge/` (nine modules: `OAIPoint`, `Defs`, `Defs2`, `B0`, `Geodesic`, `B2`, `B1`, `H6`, `H579`);
+* `../P2Check/` (`AxH6.lean`, `AxAll.lean`): `#print axioms` for the bridge declarations, and the main statement
+  spelled out.
+
+**Bridges for H5, H6, H7 and H9.**  The theorem
+
+```lean
+theorem CapsetPaper.OAIBridge.H5_H6_H7_H9_of_OAI {K : Type u} [Field K]
+    (hTr : OAI_rawLogPrice_transport K) (hDi : OAI_rawWireDistance_le_group_diagonal K)
+    (hcat : OAI_catZero K) (hext : OAI_exists_complete_catZero_extension K)
+    (hjc : OAI_joint_convexity K) (hplane : OAI_matrix_spectral_plane K)
+    (hflat : OAI_flatDiagonalLaw_chart K) (hfr : OAI_binaryDiagonal_fraction K) :
+    H_geod K ∧ H_cat K ∧ H_euclid K ∧ H_patch K
+```
+
+derives the named hypotheses `H_geod`, `H_cat`, `H_euclid` and `H_patch` of §2, unchanged, from eight premises that
+restate, in this package's vocabulary, nine theorems of OpenAI's Lean library (github.com/openai/math, module
+`OAI.LinearAlgebra.SpectralBooks`, read as text at commit `92b516ef8e2abf66c3db7aa31438d3010bc7956f`;
+`OAI_binaryDiagonal_fraction` composes two of them).  Nothing of OpenAI's is imported, copied or built.
+
+| hypothesis | Lean theorem | premises used |
+|---|---|---|
+| H5 `H_geod` | `H_geod_of_OAI` (`H_geod_embed_of_OAI`, `H_geod_convex_of_OAI`) | `exists_complete_catZero_extension`, `joint_convexity`, transport, wire distance |
+| H6 `H_cat` | `H_cat_of_OAI` | `catZero`, transport, wire distance |
+| H7 `H_euclid` | `H_euclid_of_OAI` | `matrix_spectral_plane`, `flatDiagonalLaw_chart`, `binaryDiagonal_fraction` |
+| H9 `H_patch` | `H_patch_of_OAI` | `exists_complete_catZero_extension`, `flatDiagonalLaw_chart`, `binaryDiagonal_fraction`, transport, wire distance |
+
+"Transport" and "wire distance" are `OAI_rawLogPrice_transport` and `OAI_rawWireDistance_le_group_diagonal`.
+
+**What the bridge modules prove.**
+* **Spectral points (B0).**  OpenAI's restriction is this package's `≤`, and OpenAI's block sum, zero and one are
+  restriction-equivalent to `dsum`, `unit 0` and `unit 1`.  Hence OpenAI's spectral points, presented by their
+  values on tensors, are the spectral points of this package on every nonempty party set, with the same values
+  (`spectralPointEquiv`).
+* **Spaces (B1, B2).**  A `SpectralSpace` gives OpenAI's `SpectralPlacementPrices` with the same prices on nonzero
+  tensors (`toOAISpp`), and conversely on nonempty spaces (`toSpectralSpace`).
+* **Geometry (G).**  OpenAI's geodesic spaces are this package's (`Geom.IsGeodesicSpace`), and OpenAI's CAT(0)
+  spaces are CAT(0) and uniquely geodesic in this package's sense.
+* **Lemmas proved rather than assumed** (they are theorems in OpenAI's library too): the price of the binary
+  diagonal, joint convexity of diagonal prices from the fraction bound, CAT(0) for inner-product spaces, and the
+  agreement of the two mean widths on finite nonempty sets.
+
+**What remains textual.**
+1. The faithfulness of the eight restatements, each matched to OpenAI's code by hand and checked in an independent
+   statement audit and a delta audit, with no blocking finding.
+2. The presentation step: OpenAI's spectral points are defined on the quotient `TensorClass` of tensors by mutual
+   restriction, and are presented here by their values on tensors.  This is a bijection, because OpenAI's
+   operations and order on `TensorClass` are induced from tensors and monotone maps are constant on classes;
+   OpenAI's `TensorClass` semiring is not restated.
+
+**Build and checks.**  Lean 4.35.0 and Mathlib v4.35.0 (`56a005855ea1`), as in `README.md` §2:
+`lake build CapsetPaper.OAIBridge.H579`, then `lake env lean P2Check/AxAll.lean`.  Every listed declaration depends
+only on `propext`, `Classical.choice` and `Quot.sound`; there is no `sorry`, `admit`, `axiom` or `native_decide`.
+The root `CapsetPaper.lean` does not import the bridges, so the root build and the checks of version 2.3
+(AllChecks 120/120 standard axioms, TypeCheck 100/100 AUDIT EXACT) apply unchanged.
+
+**Not formalized (new in version 6).**  Sections 7.5–7.7 of the paper (Lemma 7.3 to Remark 7.12), including
+Theorem 7.4 and Corollary 7.5.
