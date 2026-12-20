@@ -1,0 +1,559 @@
+HYP CapsetPaper.CompHyp.ConeCert.DstarBound CapsetPaper.CompHyp.ConeCert
+HYP CapsetPaper.H_geod_embed CapsetPaper.Hyp.PartI
+HYP CapsetPaper.CompHyp.ConeCert.AdvA2 CapsetPaper.CompHyp.ConeCert
+HYP CapsetPaper.CompHyp.ConeCert.N1Fails CapsetPaper.CompHyp.ConeCert
+HYP CapsetPaper.CompHyp.ConeCert.SideF CapsetPaper.CompHyp.ConeCert
+HYP CapsetPaper.H_limits_ultralimit CapsetPaper.Hyp.PartI
+HYP CapsetPaper.H_cat CapsetPaper.Hyp.PartI
+HYP CapsetPaper.H_hull CapsetPaper.Hyp.PartI
+HYP CapsetPaper.H_calc_site CapsetPaper.Hyp.PartI
+HYP CapsetPaper.H_rect CapsetPaper.Hyp.PartII
+HYP CapsetPaper.H_calc CapsetPaper.Hyp.PartI
+HYP CapsetPaper.CompHyp.ConeCert.SideB1 CapsetPaper.CompHyp.ConeCert
+HYP CapsetPaper.CompHyp.ConeCert.AdvA4 CapsetPaper.CompHyp.ConeCert
+HYP CapsetPaper.Shannon.Search4D_q9 CapsetPaper.CompHyp.Search4D
+HYP CapsetPaper.H_wclg CapsetPaper.Hyp.PartII
+HYP CapsetPaper.CompHyp.ConeCert.AdvA3 CapsetPaper.CompHyp.ConeCert
+HYP CapsetPaper.H_square CapsetPaper.Hyp.PartI
+HYP CapsetPaper.CompHyp.ConeCert CapsetPaper.CompHyp.ConeCert
+HYP CapsetPaper.H_euclid CapsetPaper.Hyp.PartI
+HYP CapsetPaper.H_limits_completion CapsetPaper.Hyp.PartI
+HYP CapsetPaper.H_zhou CapsetPaper.Hyp.PartII
+HYP CapsetPaper.H_geod_convex CapsetPaper.Hyp.PartI
+HYP CapsetPaper.H_patch CapsetPaper.Hyp.PartI
+HYP CapsetPaper.H_geod CapsetPaper.Hyp.PartI
+HYP CapsetPaper.CompHyp.ConeCert.SideCert CapsetPaper.CompHyp.ConeCert
+HYP CapsetPaper.H_star CapsetPaper.Hyp.PartI
+HYP CapsetPaper.H_rect_full CapsetPaper.Hyp.PartII
+HYP CapsetPaper.H_zariski CapsetPaper.Hyp.PartI
+HYP CapsetPaper.H_calc_quotient CapsetPaper.Hyp.PartI
+HYP CapsetPaper.H_field CapsetPaper.Hyp.PartI
+HYP CapsetPaper.H_calc_tree CapsetPaper.Hyp.PartI
+HYP CapsetPaper.CompHyp.ConeCert.Adversary CapsetPaper.CompHyp.ConeCert
+HYP CapsetPaper.H_tripod CapsetPaper.Hyp.PartI
+HYP CapsetPaper.Shannon.Search4D_q7 CapsetPaper.CompHyp.Search4D
+HYP CapsetPaper.CompHyp.ConeCert.Infeasible CapsetPaper.CompHyp.ConeCert
+HYP CapsetPaper.Shannon.Search4D CapsetPaper.CompHyp.Search4D
+HYP CapsetPaper.CompHyp.ConeCert.N2Fails CapsetPaper.CompHyp.ConeCert
+HYP CapsetPaper.Shannon.B45Unsat CapsetPaper.CompHyp.B45
+HYP CapsetPaper.CompHyp.ConeCert.AdvA1 CapsetPaper.CompHyp.ConeCert
+HYP CapsetPaper.CompHyp.ConeCert.Certified CapsetPaper.CompHyp.ConeCert
+HYP CapsetPaper.H_calc_move CapsetPaper.Hyp.PartI
+HYP CapsetPaper.H_limits CapsetPaper.Hyp.PartI
+HYP CapsetPaper.CompHyp.ConeCert.SideB23 CapsetPaper.CompHyp.ConeCert
+HYP CapsetPaper.H_zhou_KN CapsetPaper.Hyp.PartII
+STMT CapsetPaper.Shannon.Thm_9_3 CapsetPaper.PartIII.Statements | [CapsetPaper.Shannon.B45Unsat] | []
+STMT CapsetPaper.Shannon.Fact_alpha_small CapsetPaper.PartIII.Statements | [] | []
+STMT CapsetPaper.PartII.Theorem_Ks_ConverseFailure CapsetPaper.PartII.KsDecomp.Defs | [] | []
+STMT CapsetPaper.Tensor.IsSimple CapsetPaper.Tensor.Basic | [] | []
+STMT CapsetPaper.PartI.TheoremA CapsetPaper.PartI.Statements | [CapsetPaper.CompHyp.ConeCert,
+ CapsetPaper.H_calc,
+ CapsetPaper.H_limits,
+ CapsetPaper.H_field,
+ CapsetPaper.H_star,
+ CapsetPaper.H_geod,
+ CapsetPaper.H_cat,
+ CapsetPaper.H_patch,
+ CapsetPaper.H_tripod] | []
+STMT CapsetPaper.PartI.Lemma5_2 CapsetPaper.PartI.Statements | [CapsetPaper.H_calc,
+ CapsetPaper.H_field,
+ CapsetPaper.H_tripod] | []
+STMT CapsetPaper.PartII.Example_Line_EvenEuler CapsetPaper.PartII.LineHard.Defs | [] | []
+STMT CapsetPaper.PartII.Corollary_8_7 CapsetPaper.PartII.Statements | [CapsetPaper.H_calc,
+ CapsetPaper.H_geod,
+ CapsetPaper.H_cat,
+ CapsetPaper.H_rect,
+ CapsetPaper.H_zhou,
+ CapsetPaper.H_wclg] | []
+STMT CapsetPaper.MeanWidthThreePoints CapsetPaper.Spectral.MeanWidth | [] | []
+STMT CapsetPaper.Shannon.Thm_9_2_q9 CapsetPaper.PartIII.Statements | [CapsetPaper.Shannon.Search4D_q9] | []
+STMT CapsetPaper.PartI.Lemma4_1 CapsetPaper.PartI.Statements | [] | []
+STMT CapsetPaper.Shannon.Thm_9_2_lower CapsetPaper.PartIII.Statements | [] | []
+STMT CapsetPaper.Shannon.Prop_9_7 CapsetPaper.PartIII.Statements | [] | []
+STMT CapsetPaper.PartII.Proposition_8_22_tau CapsetPaper.PartII.Clique.Defs | [CapsetPaper.H_calc,
+ CapsetPaper.H_geod,
+ CapsetPaper.H_cat,
+ CapsetPaper.H_zhou,
+ CapsetPaper.H_rect] | []
+STMT CapsetPaper.Shannon.Lemma_9_6 CapsetPaper.PartIII.Statements | [] | []
+STMT CapsetPaper.PartII.Theorem_8_11_iii CapsetPaper.PartII.Statements | [CapsetPaper.H_calc,
+ CapsetPaper.H_geod,
+ CapsetPaper.H_cat,
+ CapsetPaper.H_rect,
+ CapsetPaper.H_zhou] | []
+STMT CapsetPaper.PartII.Theorem_Ks_J73Full CapsetPaper.PartII.KsDecomp.PtolemyJ73Defs | [] | []
+STMT CapsetPaper.PartII.Example_Line_ClassTwo_tau CapsetPaper.PartII.LineHard.Defs | [CapsetPaper.H_zhou,
+ CapsetPaper.H_rect] | []
+STMT CapsetPaper.Shannon.Cor_9_4_if CapsetPaper.PartIII.Statements | [] | []
+STMT CapsetPaper.PartI.Lemma7_1 CapsetPaper.PartI.Statements | [] | []
+STMT CapsetPaper.PartI.Cor3_3 CapsetPaper.PartI.Statements | [CapsetPaper.H_calc,
+ CapsetPaper.H_star,
+ CapsetPaper.H_geod,
+ CapsetPaper.H_cat] | []
+STMT CapsetPaper.Shannon.Lemma_9_12 CapsetPaper.PartIII.Stars.Defs | [] | []
+STMT CapsetPaper.Geom.alexAngle_triangle CapsetPaper.Metric.Library | [] | []
+STMT CapsetPaper.PartI.GenericallyHolds CapsetPaper.PartI.Statements | [] | []
+STMT CapsetPaper.PartII.Theorem_8_11_ii CapsetPaper.PartII.Statements | [] | []
+STMT CapsetPaper.Shannon.Thm_9_16 CapsetPaper.PartIII.Stars.ZhuDefs | [] | []
+STMT CapsetPaper.PartII.Proposition_Ks_CubicalCAT0 CapsetPaper.PartII.KsDecomp.Defs | [] | []
+STMT CapsetPaper.PartII.Proposition_8_25_tau CapsetPaper.PartII.Colour.ResistanceDefs | [CapsetPaper.H_calc,
+ CapsetPaper.H_geod,
+ CapsetPaper.H_cat,
+ CapsetPaper.H_zhou] | []
+STMT CapsetPaper.PartII.Theorem_Cubic_L_Bound CapsetPaper.PartII.Random.Defs | [] | []
+STMT CapsetPaper.Geom.CAT0_BergNikolaev CapsetPaper.Metric.Library | [] | []
+STMT CapsetPaper.Geom.IsRTree CapsetPaper.Metric.Library | [] | []
+STMT CapsetPaper.PartII.Corollary_Ks_LineOdd CapsetPaper.PartII.KsDecomp.Defs | [] | []
+STMT CapsetPaper.Geom.ultralimit_complete_geodesic CapsetPaper.Metric.Library | [] | []
+STMT CapsetPaper.Geom.CAT0_first_variation CapsetPaper.Metric.Library | [] | []
+STMT CapsetPaper.Shannon.Fact_step1_q9 CapsetPaper.PartIII.Statements | [] | [CapsetPaper.Shannon.IsAdmissibleProfile]
+STMT CapsetPaper.PartII.Corollary_8_29_tau CapsetPaper.PartII.LineHard.Defs | [CapsetPaper.H_calc,
+ CapsetPaper.H_geod,
+ CapsetPaper.H_cat,
+ CapsetPaper.H_zhou,
+ CapsetPaper.H_rect] | []
+STMT CapsetPaper.Shannon.Thm_9_2 CapsetPaper.PartIII.Statements | [CapsetPaper.Shannon.Search4D] | []
+STMT CapsetPaper.PartII.Example_Line_Mod4_1_tau CapsetPaper.PartII.LineHard.Defs | [CapsetPaper.H_zhou,
+ CapsetPaper.H_rect] | []
+STMT CapsetPaper.Shannon.Fact_indep_iff_separated CapsetPaper.PartIII.Statements | [] | []
+STMT CapsetPaper.PartII.Theorem_8_11_i CapsetPaper.PartII.Statements | [] | []
+STMT CapsetPaper.PartII.Corollary_8_24_tau_lt CapsetPaper.PartII.Colour.Statements | [CapsetPaper.H_calc,
+ CapsetPaper.H_geod,
+ CapsetPaper.H_cat,
+ CapsetPaper.H_zhou] | []
+STMT CapsetPaper.PartII.Corollary_8_24_tau_iff CapsetPaper.PartII.Colour.Statements | [CapsetPaper.H_calc,
+ CapsetPaper.H_geod,
+ CapsetPaper.H_cat,
+ CapsetPaper.H_rect,
+ CapsetPaper.H_zhou] | []
+STMT CapsetPaper.Shannon.Cor_9_18 CapsetPaper.PartIII.Stars.ZhuDefs | [] | []
+STMT CapsetPaper.PartII.Corollary_8_28_tau CapsetPaper.PartII.Colour.ResistanceDefs | [CapsetPaper.H_calc,
+ CapsetPaper.H_geod,
+ CapsetPaper.H_cat,
+ CapsetPaper.H_rect,
+ CapsetPaper.H_zhou] | []
+STMT CapsetPaper.Geom.cone_exists CapsetPaper.Metric.Library | [] | []
+STMT CapsetPaper.PartII.Proposition_8_27 CapsetPaper.PartII.Colour.ResistanceDefs | [] | []
+STMT CapsetPaper.PartII.Conj_10_3_evidence CapsetPaper.PartII.Conj103 | [CapsetPaper.H_rect, CapsetPaper.H_zhou] | []
+STMT CapsetPaper.PartII.Proposition_8_17_tau CapsetPaper.PartII.Random.Defs | [CapsetPaper.H_zhou] | []
+STMT CapsetPaper.PartII.Proposition_8_20 CapsetPaper.PartII.NegType.Defs | [] | []
+STMT CapsetPaper.PartII.Remark_8_19 CapsetPaper.PartII.NegType.Defs | [] | []
+STMT CapsetPaper.PartII.Corollary_8_21 CapsetPaper.PartII.Clique.Defs | [] | []
+STMT CapsetPaper.PartII.Lemma_8_9 CapsetPaper.PartII.Statements | [] | []
+STMT CapsetPaper.PartI.Prop1_1 CapsetPaper.PartI.Statements | [CapsetPaper.H_calc,
+ CapsetPaper.H_star,
+ CapsetPaper.H_geod,
+ CapsetPaper.H_cat,
+ CapsetPaper.H_euclid,
+ CapsetPaper.H_zariski,
+ CapsetPaper.H_hull] | [CapsetPaper.PartI.GenericallyHolds]
+STMT CapsetPaper.Shannon.Thm_9_17 CapsetPaper.PartIII.Stars.ZhuDefs | [] | []
+STMT CapsetPaper.PartI.Lemma3_1 CapsetPaper.PartI.Statements | [] | []
+STMT CapsetPaper.PartII.Lemma_8_16 CapsetPaper.PartII.Clique.Defs | [] | []
+STMT CapsetPaper.PartI.Lemma3_5 CapsetPaper.PartI.Statements | [CapsetPaper.H_calc,
+ CapsetPaper.H_zariski] | [CapsetPaper.PartI.GenericallyHolds]
+STMT CapsetPaper.PartI.Prop3_2 CapsetPaper.PartI.Statements | [CapsetPaper.H_calc,
+ CapsetPaper.H_star,
+ CapsetPaper.H_geod] | []
+STMT CapsetPaper.PartI.TheoremB CapsetPaper.PartI.Statements | [CapsetPaper.CompHyp.ConeCert,
+ CapsetPaper.H_calc,
+ CapsetPaper.H_limits,
+ CapsetPaper.H_field,
+ CapsetPaper.H_star,
+ CapsetPaper.H_geod,
+ CapsetPaper.H_cat,
+ CapsetPaper.H_patch,
+ CapsetPaper.H_tripod] | []
+STMT CapsetPaper.Tensor.Nonzero CapsetPaper.Tensor.Basic | [] | []
+STMT CapsetPaper.Geom.RTree_CAT0 CapsetPaper.Metric.Library | [] | [CapsetPaper.Geom.IsRTree]
+STMT CapsetPaper.PartII.Corollary_8_24_kappaP CapsetPaper.PartII.Colour.Statements | [] | []
+STMT CapsetPaper.Shannon.Lemma_9_15 CapsetPaper.PartIII.Stars.ChainDefs | [] | []
+STMT CapsetPaper.PartII.Example_Line_Mod4_3_tau CapsetPaper.PartII.LineHard.Defs | [CapsetPaper.H_zhou,
+ CapsetPaper.H_rect] | []
+STMT CapsetPaper.PartII.Theorem_8_3 CapsetPaper.PartII.Statements | [CapsetPaper.H_zhou] | []
+STMT CapsetPaper.PartI.Lemma5_4 CapsetPaper.PartI.Statements | [CapsetPaper.H_calc,
+ CapsetPaper.H_limits,
+ CapsetPaper.H_geod,
+ CapsetPaper.H_cat,
+ CapsetPaper.H_patch] | []
+STMT CapsetPaper.PartII.Theorem_8_6_i CapsetPaper.PartII.Statements | [] | []
+STMT CapsetPaper.Shannon.Fact_PRec CapsetPaper.PartIII.Statements | [] | []
+STMT CapsetPaper.PartII.Theorem_8_18 CapsetPaper.PartII.NegType.Defs | [] | []
+STMT CapsetPaper.PartII.Proposition_Ks_LK6Rigidity CapsetPaper.PartII.KsDecomp.PtolemyJ73Defs | [] | []
+STMT CapsetPaper.PartI.Lemma5_1 CapsetPaper.PartI.Statements | [CapsetPaper.H_calc] | []
+STMT CapsetPaper.Geom.CAT1_unique_geodesic CapsetPaper.Metric.Library | [] | []
+STMT CapsetPaper.Geom.ultralimit_exists CapsetPaper.Metric.Library | [] | []
+STMT CapsetPaper.PartII.Theorem_Ks_J73Full_tau CapsetPaper.PartII.KsDecomp.PtolemyJ73Defs | [CapsetPaper.H_calc,
+ CapsetPaper.H_geod,
+ CapsetPaper.H_cat,
+ CapsetPaper.H_zhou] | []
+STMT CapsetPaper.PartI.Prop4_3 CapsetPaper.PartI.Statements | [CapsetPaper.H_calc,
+ CapsetPaper.H_limits,
+ CapsetPaper.H_geod,
+ CapsetPaper.H_cat,
+ CapsetPaper.H_patch] | []
+STMT CapsetPaper.PartII.Example_Line_Mod4_1 CapsetPaper.PartII.LineHard.Defs | [] | []
+STMT CapsetPaper.Shannon.Remark_9_8 CapsetPaper.PartIII.Statements | [] | []
+STMT CapsetPaper.Shannon.Thm_9_3_equiv CapsetPaper.PartIII.Statements | [] | []
+STMT CapsetPaper.PartII.Theorem_Ks_StrictNegType_Equiv CapsetPaper.PartII.KsDecomp.Defs | [] | []
+STMT CapsetPaper.Shannon.Fact_orthant_iff_mu CapsetPaper.PartIII.Statements | [] | []
+STMT CapsetPaper.PartII.Proposition_L CapsetPaper.PartII.PropLStatement | [] | []
+STMT CapsetPaper.TauSpec CapsetPaper.Tensor.Graph | [] | []
+STMT CapsetPaper.PartII.Theorem_8_23_equiv CapsetPaper.PartII.Colour.Statements | [] | []
+STMT CapsetPaper.Shannon.Thm_9_2_q7 CapsetPaper.PartIII.Statements | [CapsetPaper.Shannon.Search4D_q7] | []
+STMT CapsetPaper.Shannon.Thm_9_13 CapsetPaper.PartIII.Stars.Defs | [] | []
+STMT CapsetPaper.Shannon.Fact_alpha_C7_cube CapsetPaper.PartIII.Statements | [] | []
+STMT CapsetPaper.PartII.Example_Latin CapsetPaper.PartII.Clique.Defs | [] | []
+STMT CapsetPaper.Shannon.Fact_zhuF_one CapsetPaper.PartIII.Stars.ZhuDefs | [] | []
+STMT CapsetPaper.Tensor.Restricts CapsetPaper.Tensor.Basic | [] | []
+STMT CapsetPaper.PartII.Proposition_10_4 CapsetPaper.PartII.Statements | [] | []
+STMT CapsetPaper.Geom.CAT0_iff_comparison CapsetPaper.Metric.CAT0 | [] | []
+STMT CapsetPaper.PartII.Example_Line_ClassOne CapsetPaper.PartII.Clique.Defs | [] | []
+STMT CapsetPaper.PartII.Lemma_Ks_SixPtPtolemy CapsetPaper.PartII.KsDecomp.PtolemyJ73Defs | [] | []
+STMT CapsetPaper.PartII.Lemma_Ks_Mat33 CapsetPaper.PartII.KsDecomp.PtolemyJ73Defs | [] | []
+STMT CapsetPaper.PartI.Prop5_5 CapsetPaper.PartI.Statements | [CapsetPaper.H_calc,
+ CapsetPaper.H_limits,
+ CapsetPaper.H_geod,
+ CapsetPaper.H_cat,
+ CapsetPaper.H_patch,
+ CapsetPaper.CompHyp.ConeCert.AdvA1,
+ CapsetPaper.CompHyp.ConeCert.AdvA2,
+ CapsetPaper.CompHyp.ConeCert.AdvA3,
+ CapsetPaper.CompHyp.ConeCert.AdvA4,
+ CapsetPaper.CompHyp.ConeCert.Adversary] | []
+STMT CapsetPaper.PartI.Lemma6_1 CapsetPaper.PartI.Statements | [] | []
+STMT CapsetPaper.PartII.Corollary_8_21_tau CapsetPaper.PartII.Clique.Defs | [CapsetPaper.H_zhou,
+ CapsetPaper.H_rect] | []
+STMT CapsetPaper.PartII.Theorem_8_23_chain CapsetPaper.PartII.Colour.Statements | [] | []
+STMT CapsetPaper.PartII.TheoremC CapsetPaper.PartII.Statements | [CapsetPaper.H_calc,
+ CapsetPaper.H_geod,
+ CapsetPaper.H_cat,
+ CapsetPaper.H_rect,
+ CapsetPaper.H_zhou,
+ CapsetPaper.H_wclg] | []
+STMT CapsetPaper.PartI.Prop4_5 CapsetPaper.PartI.Statements | [CapsetPaper.H_calc,
+ CapsetPaper.H_limits,
+ CapsetPaper.H_geod,
+ CapsetPaper.H_cat] | []
+STMT CapsetPaper.Geom.Berestovskii CapsetPaper.Metric.Library | [] | []
+STMT CapsetPaper.Shannon.Fact_Cq_labeling CapsetPaper.PartIII.Statements | [] | []
+STMT CapsetPaper.PartII.Corollary_8_28 CapsetPaper.PartII.Colour.ResistanceDefs | [] | []
+STMT CapsetPaper.PartII.Proposition_8_10_b CapsetPaper.PartII.Statements | [] | []
+STMT CapsetPaper.Geom.CAT0_book_row CapsetPaper.Metric.Library | [] | []
+STMT CapsetPaper.Shannon.Fact_orthant_iff_good CapsetPaper.PartIII.Statements | [] | []
+STMT CapsetPaper.PartII.Proposition_8_10_a CapsetPaper.PartII.Statements | [CapsetPaper.H_zhou] | []
+STMT CapsetPaper.Geom.directions_completion_exists CapsetPaper.Metric.Library | [] | []
+STMT CapsetPaper.PartII.Corollary_8_30_tau CapsetPaper.PartII.LineHard.Defs | [CapsetPaper.H_calc,
+ CapsetPaper.H_geod,
+ CapsetPaper.H_cat,
+ CapsetPaper.H_zhou,
+ CapsetPaper.H_rect] | []
+STMT CapsetPaper.PartII.Theorem_8_6_ii CapsetPaper.PartII.Statements | [CapsetPaper.H_calc,
+ CapsetPaper.H_geod,
+ CapsetPaper.H_cat,
+ CapsetPaper.H_rect,
+ CapsetPaper.H_zhou] | []
+STMT CapsetPaper.PartII.Proposition_8_4 CapsetPaper.PartII.Statements | [CapsetPaper.H_calc,
+ CapsetPaper.H_geod,
+ CapsetPaper.H_cat,
+ CapsetPaper.H_zhou] | []
+STMT CapsetPaper.PartII.Example_Johnson3 CapsetPaper.PartII.Clique.Defs | [] | []
+STMT CapsetPaper.PartI.Lemma6_1_bridge CapsetPaper.PartI.Statements | [] | []
+STMT CapsetPaper.PartII.Proposition_8_25 CapsetPaper.PartII.Colour.ResistanceDefs | [] | []
+STMT CapsetPaper.Geom.CAT0_angle_strict CapsetPaper.Metric.Library | [] | []
+STMT CapsetPaper.Shannon.Thm_9_1 CapsetPaper.PartIII.Statements | [] | []
+STMT CapsetPaper.PartI.Lemma2_2 CapsetPaper.PartI.Statements | [CapsetPaper.H_calc,
+ CapsetPaper.H_limits,
+ CapsetPaper.H_geod,
+ CapsetPaper.H_cat] | [CapsetPaper.Tensor.Nonzero]
+STMT CapsetPaper.Shannon.Lemma_9_10 CapsetPaper.PartIII.Statements | [] | []
+STMT CapsetPaper.PartI.Lemma4_2 CapsetPaper.PartI.Statements | [] | []
+STMT CapsetPaper.PartII.Corollary_8_29_reduction CapsetPaper.PartII.LineHard.Defs | [] | []
+STMT CapsetPaper.Geom.CAT1_angle_comparison CapsetPaper.Metric.Library | [] | []
+STMT CapsetPaper.Geom.cone_sector CapsetPaper.Metric.Library | [] | []
+STMT CapsetPaper.Geom.l2Prod_CAT0 CapsetPaper.Metric.Library | [] | []
+STMT CapsetPaper.PartII.Lemma_8_5 CapsetPaper.PartII.Statements | [] | [CapsetPaper.Geom.IsRTree]
+STMT CapsetPaper.PartI.Thm4_6 CapsetPaper.PartI.Statements | [CapsetPaper.H_calc,
+ CapsetPaper.H_limits,
+ CapsetPaper.H_star,
+ CapsetPaper.H_geod,
+ CapsetPaper.H_cat,
+ CapsetPaper.H_patch] | []
+STMT CapsetPaper.PartI.Lemma2_3 CapsetPaper.PartI.Statements | [] | []
+STMT CapsetPaper.PartII.Example_Paley_sq_tau CapsetPaper.PartII.Clique.Defs | [CapsetPaper.H_zhou,
+ CapsetPaper.H_rect] | []
+STMT CapsetPaper.Geom.CAT0_Ptolemaic CapsetPaper.Metric.Library | [] | []
+STMT CapsetPaper.PartII.Lemma_Ks_StrictNegType CapsetPaper.PartII.KsDecomp.Defs | [] | [CapsetPaper.Geom.IsRTree]
+STMT CapsetPaper.PartII.Example_Line_ClassTwo CapsetPaper.PartII.LineHard.Defs | [] | []
+STMT CapsetPaper.PartII.Proposition_8_2 CapsetPaper.PartII.Statements | [CapsetPaper.H_rect] | []
+STMT CapsetPaper.Shannon.Fact_step1_q7 CapsetPaper.PartIII.Statements | [] | [CapsetPaper.Shannon.IsAdmissibleProfile]
+STMT CapsetPaper.PartI.Def4_4 CapsetPaper.PartI.Statements | [] | []
+STMT CapsetPaper.PartII.Example_Paley_sq CapsetPaper.PartII.Clique.Defs | [] | []
+STMT CapsetPaper.PartII.Example_Line_ClassOne_tau CapsetPaper.PartII.Clique.Defs | [CapsetPaper.H_zhou,
+ CapsetPaper.H_rect] | []
+STMT CapsetPaper.PartII.Proposition_8_17 CapsetPaper.PartII.Random.Defs | [] | []
+STMT CapsetPaper.PartI.Lemma3_4 CapsetPaper.PartI.Statements | [CapsetPaper.H_calc,
+ CapsetPaper.H_star,
+ CapsetPaper.H_geod,
+ CapsetPaper.H_cat,
+ CapsetPaper.H_euclid,
+ CapsetPaper.H_hull] | [CapsetPaper.Tensor.Nonzero]
+STMT CapsetPaper.PartII.Example_Johnson3_tau CapsetPaper.PartII.Clique.Defs | [CapsetPaper.H_zhou,
+ CapsetPaper.H_rect] | []
+STMT CapsetPaper.PartI.Lemma5_3 CapsetPaper.PartI.Statements | [] | []
+STMT CapsetPaper.Geom.cone_antipodal CapsetPaper.Metric.Library | [] | []
+STMT CapsetPaper.PartI.Lemma2_1 CapsetPaper.PartI.Statements | [CapsetPaper.H_calc, CapsetPaper.H_geod] | []
+STMT CapsetPaper.PartII.Proposition_Ks_StarProd CapsetPaper.PartII.KsDecomp.Defs | [] | []
+STMT CapsetPaper.PartII.Corollary_8_30_reduction CapsetPaper.PartII.LineHard.Defs | [] | []
+STMT CapsetPaper.Shannon.Cor_9_4 CapsetPaper.PartIII.Statements | [CapsetPaper.Shannon.B45Unsat] | []
+STMT CapsetPaper.PartII.Lemma_Ks_TriangleFreeQuad CapsetPaper.PartII.KsDecomp.Defs | [] | []
+STMT CapsetPaper.Shannon.Fact_F_profile CapsetPaper.PartIII.Statements | [] | []
+STMT CapsetPaper.Shannon.Fact_fifth_power_upper CapsetPaper.PartIII.Statements | [CapsetPaper.Shannon.Search4D] | []
+STMT CapsetPaper.PartII.Corollary_Ks_J73 CapsetPaper.PartII.KsDecomp.Defs | [] | []
+STMT CapsetPaper.PartII.Lemma_8_33 CapsetPaper.PartII.Random.Defs | [] | []
+STMT CapsetPaper.PartII.Example_Line_Mod4_3 CapsetPaper.PartII.LineHard.Defs | [] | []
+STMT CapsetPaper.StrassenDuality CapsetPaper.Spectral.Point | [] | []
+STMT CapsetPaper.PartII.Lemma_8_13 CapsetPaper.PartII.Statements | [] | []
+STMT CapsetPaper.Shannon.MainThm_D CapsetPaper.PartIII.Statements | [] | []
+STMT CapsetPaper.Geom.CAT0_projection CapsetPaper.Metric.Library | [] | []
+STMT CapsetPaper.Geom.CAT0_stewart CapsetPaper.Metric.Library | [] | []
+STMT CapsetPaper.Geom.CAT0_directions_CAT1 CapsetPaper.Metric.Library | [] | []
+STMT CapsetPaper.Shannon.IsAdmissibleProfile CapsetPaper.PartIII.Statements | [] | []
+STMT CapsetPaper.Shannon.Lemma_9_5 CapsetPaper.PartIII.Statements | [] | []
+STMT CapsetPaper.Geom.CAT0_uniquelyGeodesic CapsetPaper.Metric.Library | [] | []
+STMT CapsetPaper.Tensor.AsymptoticRankIsLimit CapsetPaper.Tensor.Basic | [] | []
+STMT CapsetPaper.PartII.Proposition_8_22 CapsetPaper.PartII.Clique.Defs | [] | []
+STMT CapsetPaper.PartII.Lemma_8_26 CapsetPaper.PartII.Colour.ResistanceDefs | [] | []
+STMT CapsetPaper.PartII.Lemma_8_36 CapsetPaper.PartII.Random.Defs | [] | []
+STMT CapsetPaper.PartII.Example_Line_EvenEuler_tau CapsetPaper.PartII.LineHard.Defs | [CapsetPaper.H_zhou] | []
+STMT CapsetPaper.PartII.Fact_subcubic_resistance CapsetPaper.PartII.Colour.ResistanceDefs | [] | []
+STMT CapsetPaper.PartII.Example_Latin_tau CapsetPaper.PartII.Clique.Defs | [CapsetPaper.H_zhou, CapsetPaper.H_rect] | []
+STMT CapsetPaper.PartII.Theorem_8_23_gap CapsetPaper.PartII.Colour.Statements | [] | []
+STMT CapsetPaper.Shannon.Remark_9_14 CapsetPaper.PartIII.Stars.Defs | [] | []
+STMT CapsetPaper.PartII.Theorem_8_14 CapsetPaper.PartII.Statements | [] | []
+PROOF CapsetPaper.Shannon.mainThm_D CapsetPaper.Shannon.MainThm_D CapsetPaper.PartIII.Proofs.Record | [] | []
+PROOF CapsetPaper.PartII.proposition_8_20 CapsetPaper.PartII.Proposition_8_20 CapsetPaper.PartII.NegType.HRainbow | [] | []
+PROOF CapsetPaper.PartII.lemma_8_16 CapsetPaper.PartII.Lemma_8_16 CapsetPaper.PartII.Clique.CoverRainbow | [] | []
+PROOF CapsetPaper.PartI.cor3_3 CapsetPaper.PartI.Cor3_3 CapsetPaper.PartI.Proof.Cor3_3 | [] | []
+PROOF CapsetPaper.PartII.proposition_8_17_tau_of CapsetPaper.PartII.Proposition_8_17_tau CapsetPaper.PartII.Random.RandomGraph | [CapsetPaper.PartII.Proposition_8_4] | [CapsetPaper.PartII.Proposition_8_4]
+PROOF CapsetPaper.PartII.example_latin_tau CapsetPaper.PartII.Example_Latin_tau CapsetPaper.V25.Tau | [] | []
+PROOF CapsetPaper.theorem_8_6_ii CapsetPaper.PartII.Theorem_8_6_ii CapsetPaper.PartII.Theorem86ii | [] | []
+PROOF CapsetPaper.PartII.theorem_8_6_i CapsetPaper.PartII.Theorem_8_6_i CapsetPaper.PartII.Theorem86CAT | [] | []
+PROOF CapsetPaper.PartII.lemma_8_5 CapsetPaper.PartII.Lemma_8_5 CapsetPaper.PartII.Lemma85 | [] | []
+PROOF CapsetPaper.Geom.berestovskii_proof CapsetPaper.Geom.Berestovskii CapsetPaper.Metric.Proof.ConeCAT1 | [] | []
+PROOF CapsetPaper.PartII.corollary_8_29_tau CapsetPaper.PartII.Corollary_8_29_tau CapsetPaper.V25.Tau | [] | []
+PROOF CapsetPaper.PartII.lemma_ks_mat33 CapsetPaper.PartII.Lemma_Ks_Mat33 CapsetPaper.PartII.KsDecomp.PtolemySixPt | [] | []
+PROOF CapsetPaper.PartI.Euclid.PolyGeneric.genericallyHolds CapsetPaper.PartI.GenericallyHolds CapsetPaper.PartI.Euclid.Concise | [] | [CapsetPaper.PartI.Euclid.PolyGeneric n Q]
+PROOF CapsetPaper.PartI.nonzero_of_le CapsetPaper.Tensor.Nonzero CapsetPaper.PartI.Proof.Prop3_2 | [CapsetPaper.Tensor.Nonzero] | [X ≤ Y,
+ X.Nonzero]
+PROOF CapsetPaper.prop_8_2 CapsetPaper.PartII.Proposition_8_2 CapsetPaper.PartII.Prop82 | [] | []
+PROOF CapsetPaper.PartII.theorem_8_14 CapsetPaper.PartII.Theorem_8_14 CapsetPaper.PartII.StarCAT0 | [] | []
+PROOF CapsetPaper.Geom.cat0_book_row CapsetPaper.Geom.CAT0_book_row CapsetPaper.Metric.Proof.CAT0Basic | [] | []
+PROOF CapsetPaper.PartII.corollary_8_30_tau_of CapsetPaper.PartII.Corollary_8_30_tau CapsetPaper.PartII.LineHard.Hardness | [CapsetPaper.PartII.Proposition_8_2,
+ CapsetPaper.PartII.Proposition_8_4] | [CapsetPaper.PartII.Proposition_8_2, CapsetPaper.PartII.Proposition_8_4]
+PROOF CapsetPaper.PartI.theoremA CapsetPaper.PartI.TheoremA CapsetPaper.PartI.Proof.Theorems | [] | []
+PROOF CapsetPaper.PartI.Euclid.group_nonzero CapsetPaper.Tensor.Nonzero CapsetPaper.PartI.Euclid.PriceGroup | [CapsetPaper.Tensor.Nonzero] | [T.Nonzero]
+PROOF CapsetPaper.PartI.Euclid.lemma_7_1 CapsetPaper.PartI.Lemma7_1 CapsetPaper.PartI.Euclid.FlatFail | [] | []
+PROOF CapsetPaper.Geom.cat0_first_variation CapsetPaper.Geom.CAT0_first_variation CapsetPaper.Metric.Proof.FirstVariation | [] | []
+PROOF CapsetPaper.Geom.ultralimit_exists_proof CapsetPaper.Geom.ultralimit_exists CapsetPaper.Metric.Proof.Ultralimit | [] | []
+PROOF CapsetPaper.Tensor.asymptoticRankIsLimit CapsetPaper.Tensor.AsymptoticRankIsLimit CapsetPaper.Tensor.AsymptoticRank | [] | []
+PROOF CapsetPaper.Geom.CAT1_angle_comparison_proof CapsetPaper.Geom.CAT1_angle_comparison CapsetPaper.Metric.Proof.CAT1Angle | [] | []
+PROOF CapsetPaper.Tensor.tpow_nonzero CapsetPaper.Tensor.Nonzero CapsetPaper.Tensor.AsymptoticRank | [CapsetPaper.Tensor.Nonzero] | [T.Nonzero]
+PROOF CapsetPaper.PartI.thm4_6_of_cor3_3 CapsetPaper.PartI.Thm4_6 CapsetPaper.PartI.Proof.Thm4_6 | [CapsetPaper.PartI.Cor3_3] | [CapsetPaper.PartI.Cor3_3]
+PROOF CapsetPaper.Geom.cat0_uniquelyGeodesic CapsetPaper.Geom.CAT0_uniquelyGeodesic CapsetPaper.Metric.Proof.CAT0Basic | [] | []
+PROOF CapsetPaper.PartII.proposition_8_22_tau_of CapsetPaper.PartII.Proposition_8_22_tau CapsetPaper.PartII.Clique.Petersen | [CapsetPaper.PartII.Proposition_8_2,
+ CapsetPaper.PartII.Proposition_8_4] | [CapsetPaper.PartII.Proposition_8_2, CapsetPaper.PartII.Proposition_8_4]
+PROOF CapsetPaper.PartII.example_line_classOne CapsetPaper.PartII.Example_Line_ClassOne CapsetPaper.PartII.Clique.Families | [] | []
+PROOF CapsetPaper.Shannon.fact_alpha_small_of_C7 CapsetPaper.Shannon.Fact_alpha_small CapsetPaper.PartIII.Proofs.Counting | [CapsetPaper.Shannon.Fact_alpha_C7_cube] | [CapsetPaper.Shannon.Fact_alpha_C7_cube]
+PROOF CapsetPaper.Shannon.cor_9_4_if CapsetPaper.Shannon.Cor_9_4_if CapsetPaper.PartIII.Proofs.Boxes | [] | []
+PROOF CapsetPaper.Shannon.fact_alpha_C7_cube CapsetPaper.Shannon.Fact_alpha_C7_cube CapsetPaper.PartIII.Proofs.Cube7 | [] | []
+PROOF CapsetPaper.Shannon.thm_9_2_lower CapsetPaper.Shannon.Thm_9_2_lower CapsetPaper.PartIII.Proofs.Counting | [] | []
+PROOF CapsetPaper.Shannon.fact_zhuF_one CapsetPaper.Shannon.Fact_zhuF_one CapsetPaper.PartIII.Stars.BinPart | [] | []
+PROOF CapsetPaper.PartI.prop5_5_of_lemma5_4 CapsetPaper.PartI.Prop5_5 CapsetPaper.PartI.Proof.Prop5_5 | [CapsetPaper.PartI.Lemma5_4] | [CapsetPaper.PartI.Lemma5_4]
+PROOF CapsetPaper.PartI.unit2_nonzero CapsetPaper.Tensor.Nonzero CapsetPaper.PartI.Proof.Prop4_5 | [] | []
+PROOF CapsetPaper.PartII.example_line_evenEuler_tau_of CapsetPaper.PartII.Example_Line_EvenEuler_tau CapsetPaper.PartII.LineHard.EulerPetersen | [CapsetPaper.PartII.Proposition_8_2,
+ CapsetPaper.PartII.Proposition_8_4] | [CapsetPaper.PartII.Proposition_8_2, CapsetPaper.PartII.Proposition_8_4]
+PROOF CapsetPaper.PartII.example_johnson3 CapsetPaper.PartII.Example_Johnson3 CapsetPaper.PartII.Clique.Families | [] | []
+PROOF CapsetPaper.PartII.conj_10_3_evidence CapsetPaper.PartII.Conj_10_3_evidence CapsetPaper.PartII.Conj103 | [] | []
+PROOF CapsetPaper.PartII.proposition_8_17_tau CapsetPaper.PartII.Proposition_8_17_tau CapsetPaper.V25.Tau | [] | []
+PROOF CapsetPaper.PartII.example_line_classTwo_tau_of CapsetPaper.PartII.Example_Line_ClassTwo_tau CapsetPaper.PartII.LineHard.ClassTwo | [CapsetPaper.PartII.Proposition_8_2,
+ CapsetPaper.PartII.Proposition_8_4] | [CapsetPaper.PartII.Proposition_8_2, CapsetPaper.PartII.Proposition_8_4]
+PROOF CapsetPaper.Shannon.lemma_9_5 CapsetPaper.Shannon.Lemma_9_5 CapsetPaper.PartIII.Proofs.Window | [] | []
+PROOF CapsetPaper.PartII.proposition_L CapsetPaper.PartII.Proposition_L CapsetPaper.PartII.PropLProof | [] | []
+PROOF CapsetPaper.PartII.corollary_ks_lineOdd CapsetPaper.PartII.Corollary_Ks_LineOdd CapsetPaper.PartII.KsDecomp.StrictEquiv | [] | []
+PROOF CapsetPaper.PartI.Euclid.lemma_3_4 CapsetPaper.PartI.Lemma3_4 CapsetPaper.PartI.Euclid.EuclidPoint | [] | []
+PROOF CapsetPaper.theoremC CapsetPaper.PartII.TheoremC CapsetPaper.PartII.TheoremC | [] | []
+PROOF CapsetPaper.PartII.lemma_ks_strictNegType CapsetPaper.PartII.Lemma_Ks_StrictNegType CapsetPaper.PartII.KsDecomp.StrictEquiv | [] | []
+PROOF CapsetPaper.Geom.cat0_bergNikolaev CapsetPaper.Geom.CAT0_BergNikolaev CapsetPaper.Metric.Proof.CAT0Basic | [] | []
+PROOF CapsetPaper.PartII.Zhou.wire_nonzero_of_pos CapsetPaper.Tensor.Nonzero CapsetPaper.PartII.Zhou.Basic | [] | [1 ≤ m]
+PROOF CapsetPaper.PartII.corollary_8_28_tau_of CapsetPaper.PartII.Corollary_8_28_tau CapsetPaper.PartII.Colour.ResistanceMain | [CapsetPaper.PartII.Proposition_8_2,
+ CapsetPaper.PartII.Proposition_8_4] | [CapsetPaper.PartII.Proposition_8_2, CapsetPaper.PartII.Proposition_8_4]
+PROOF CapsetPaper.PartII.corollary_8_21_tau CapsetPaper.PartII.Corollary_8_21_tau CapsetPaper.V25.Tau | [] | []
+PROOF CapsetPaper.wire_nonzero CapsetPaper.Tensor.Nonzero CapsetPaper.PartII.SpectralTau | [] | []
+PROOF CapsetPaper.PartI.Euclid.lemma_6_1_bridge CapsetPaper.PartI.Lemma6_1_bridge CapsetPaper.PartI.Euclid.Coverage | [] | []
+PROOF CapsetPaper.PartI.theoremB CapsetPaper.PartI.TheoremB CapsetPaper.PartI.Proof.Theorems | [] | []
+PROOF CapsetPaper.prop_8_10_a CapsetPaper.PartII.Proposition_8_10_a CapsetPaper.PartII.G10 | [] | []
+PROOF CapsetPaper.PartI.lemma2_1 CapsetPaper.PartI.Lemma2_1 CapsetPaper.PartI.Proof.Lemma2_1 | [] | []
+PROOF CapsetPaper.PartII.isRTree_of_hyp CapsetPaper.Geom.IsRTree CapsetPaper.PartII.StarTree | [] | [CapsetPaper.Geom.IsGeodesicSpace X,
+ ∀ (a b c : X),
+   CapsetPaper.PartII.gprod o a c ≤ CapsetPaper.PartII.gprod o a b ∨
+     CapsetPaper.PartII.gprod o c b ≤ CapsetPaper.PartII.gprod o a b]
+PROOF CapsetPaper.Geom.l2Prod_CAT0_proof CapsetPaper.Geom.l2Prod_CAT0 CapsetPaper.Metric.Proof.L2Prod | [] | []
+PROOF CapsetPaper.Shannon.lemma_9_10 CapsetPaper.Shannon.Lemma_9_10 CapsetPaper.PartIII.Proofs.Boxes | [] | []
+PROOF CapsetPaper.Shannon.fact_alpha_small CapsetPaper.Shannon.Fact_alpha_small CapsetPaper.PartIII.Proofs.Cube7 | [] | []
+PROOF CapsetPaper.Shannon.fact_step1_q9 CapsetPaper.Shannon.Fact_step1_q9 CapsetPaper.PartIII.Proofs.Step1Facts | [] | []
+PROOF CapsetPaper.Geom.cat0_stewart CapsetPaper.Geom.CAT0_stewart CapsetPaper.Metric.Proof.CAT0Basic | [] | []
+PROOF CapsetPaper.Geom.cone_exists_proof CapsetPaper.Geom.cone_exists CapsetPaper.Metric.Proof.Cone | [] | []
+PROOF CapsetPaper.PartI.Euclid.lemma_3_5 CapsetPaper.PartI.Lemma3_5 CapsetPaper.PartI.Euclid.Generic | [] | []
+PROOF CapsetPaper.PartII.theorem_8_6_i_of_K1K3K2 CapsetPaper.PartII.Theorem_8_6_i CapsetPaper.PartII.Theorem86Full | [] | [CapsetPaper.PartII.K1K3K2_CAT0]
+PROOF CapsetPaper.PartII.corollary_ks_J73 CapsetPaper.PartII.Corollary_Ks_J73 CapsetPaper.PartII.KsDecomp.Johnson73 | [] | []
+PROOF CapsetPaper.PartII.fact_subcubic_resistance CapsetPaper.PartII.Fact_subcubic_resistance CapsetPaper.PartII.Colour.ResistanceMain | [] | []
+PROOF CapsetPaper.PartII.corollary_8_29_reduction CapsetPaper.PartII.Corollary_8_29_reduction CapsetPaper.PartII.LineHard.Hardness | [] | []
+PROOF CapsetPaper.Shannon.fact_PRec CapsetPaper.Shannon.Fact_PRec CapsetPaper.PartIII.Proofs.Record | [] | []
+PROOF CapsetPaper.PartI.theoremB_of_lemma5_2 CapsetPaper.PartI.TheoremB CapsetPaper.PartI.Proof.TheoremAB | [CapsetPaper.PartI.Lemma5_2] | [CapsetPaper.PartI.Lemma5_2]
+PROOF CapsetPaper.Shannon.fact_orthant_iff_mu CapsetPaper.Shannon.Fact_orthant_iff_mu CapsetPaper.PartIII.Proofs.Correspondence | [] | []
+PROOF CapsetPaper.PartI.Euclid.lemma_6_1 CapsetPaper.PartI.Lemma6_1 CapsetPaper.PartI.Euclid.Coverage | [] | []
+PROOF CapsetPaper.PartII.proposition_8_25_tau_of CapsetPaper.PartII.Proposition_8_25_tau CapsetPaper.PartII.Colour.ResistanceMain | [CapsetPaper.PartII.Proposition_8_4] | [CapsetPaper.PartII.Proposition_8_4]
+PROOF CapsetPaper.PartII.example_line_evenEuler CapsetPaper.PartII.Example_Line_EvenEuler CapsetPaper.PartII.LineHard.EulerPetersen | [] | []
+PROOF CapsetPaper.PartII.theorem_ks_converseFailure CapsetPaper.PartII.Theorem_Ks_ConverseFailure CapsetPaper.PartII.KsDecomp.StrictEquiv | [] | []
+PROOF CapsetPaper.PartII.Zhou.polyMul_nonzero CapsetPaper.Tensor.Nonzero CapsetPaper.PartII.Zhou.Basic | [] | [∀ (j : Fin (l + 1)), 1 ≤ a j]
+PROOF CapsetPaper.PartII.theorem_ks_J73Full CapsetPaper.PartII.Theorem_Ks_J73Full CapsetPaper.PartII.KsDecomp.PtolemyJ73 | [] | []
+PROOF CapsetPaper.PartI.Euclid.unit_two_nonzero CapsetPaper.Tensor.Nonzero CapsetPaper.PartI.Euclid.Dist | [] | []
+PROOF CapsetPaper.Geom.CAT1_unique_geodesic_proof CapsetPaper.Geom.CAT1_unique_geodesic CapsetPaper.Metric.Proof.CAT1Basic | [] | []
+PROOF CapsetPaper.Geom.alexAngle_triangle_proof CapsetPaper.Geom.alexAngle_triangle CapsetPaper.Metric.Proof.AngleTriangle | [] | []
+PROOF CapsetPaper.Geom.CAT0_iff_comparison_proof CapsetPaper.Geom.CAT0_iff_comparison CapsetPaper.Metric.Proof.CAT0Comparison | [] | []
+PROOF CapsetPaper.PartI.Euclid.prop_1_1 CapsetPaper.PartI.Prop1_1 CapsetPaper.PartI.Euclid.Outside | [] | []
+PROOF CapsetPaper.PartII.theorem_ks_J73Full_tau CapsetPaper.PartII.Theorem_Ks_J73Full_tau CapsetPaper.V25.Tau | [] | []
+PROOF CapsetPaper.Shannon.thm_9_2_q9 CapsetPaper.Shannon.Thm_9_2_q9 CapsetPaper.PartIII.Proofs.Thm92 | [] | []
+PROOF CapsetPaper.PartI.tpow_nonzero CapsetPaper.Tensor.Nonzero CapsetPaper.PartI.Proof.Prop3_2 | [CapsetPaper.Tensor.Nonzero] | [T.Nonzero]
+PROOF CapsetPaper.PartI.Euclid.lemma_4_2 CapsetPaper.PartI.Lemma4_2 CapsetPaper.PartI.Euclid.FlatIneq | [] | []
+PROOF CapsetPaper.PartII.theorem_8_18 CapsetPaper.PartII.Theorem_8_18 CapsetPaper.PartII.NegType.NegType | [] | []
+PROOF CapsetPaper.PartII.lemma_8_13 CapsetPaper.PartII.Lemma_8_13 CapsetPaper.PartII.Lemmas | [] | []
+PROOF CapsetPaper.Shannon.fact_step1_q7 CapsetPaper.Shannon.Fact_step1_q7 CapsetPaper.PartIII.Proofs.Step1Facts | [] | []
+PROOF CapsetPaper.PartII.corollary_8_24_tau_iff CapsetPaper.PartII.Corollary_8_24_tau_iff CapsetPaper.PartII.Colour.Cor | [] | []
+PROOF CapsetPaper.PartII.theorem_ks_strictNegType_equiv CapsetPaper.PartII.Theorem_Ks_StrictNegType_Equiv CapsetPaper.PartII.KsDecomp.StrictEquiv | [] | []
+PROOF CapsetPaper.Shannon.remark_9_14 CapsetPaper.Shannon.Remark_9_14 CapsetPaper.PartIII.Stars.Main | [] | []
+PROOF CapsetPaper.Shannon.fact_fifth_power_upper CapsetPaper.Shannon.Fact_fifth_power_upper CapsetPaper.PartIII.Proofs.Thm92 | [] | []
+PROOF CapsetPaper.Geom.directions_completion_exists_proof CapsetPaper.Geom.directions_completion_exists CapsetPaper.Metric.Proof.Directions | [] | []
+PROOF CapsetPaper.Shannon.thm_9_3 CapsetPaper.Shannon.Thm_9_3 CapsetPaper.PartIII.Proofs.Thm93 | [] | []
+PROOF CapsetPaper.PartII.proposition_8_27 CapsetPaper.PartII.Proposition_8_27 CapsetPaper.PartII.Colour.OmegaMono | [] | []
+PROOF CapsetPaper.PartII.prop_8_10_b CapsetPaper.PartII.Proposition_8_10_b CapsetPaper.PartII.Prop810 | [] | []
+PROOF CapsetPaper.PartII.lemma_8_33 CapsetPaper.PartII.Lemma_8_33 CapsetPaper.PartII.Random.SevenLemmas | [] | []
+PROOF CapsetPaper.PartI.prop4_3 CapsetPaper.PartI.Prop4_3 CapsetPaper.PartI.Proof.Prop4_3 | [] | []
+PROOF CapsetPaper.Shannon.remark_9_8 CapsetPaper.Shannon.Remark_9_8 CapsetPaper.PartIII.Proofs.Record | [] | []
+PROOF CapsetPaper.tauSpec CapsetPaper.TauSpec CapsetPaper.Tensor.GraphLemmas | [] | []
+PROOF CapsetPaper.Geom.ultralimit_complete_geodesic_proof CapsetPaper.Geom.ultralimit_complete_geodesic CapsetPaper.Metric.Proof.Ultralimit | [] | []
+PROOF CapsetPaper.Shannon.thm_9_13 CapsetPaper.Shannon.Thm_9_13 CapsetPaper.PartIII.Stars.Main | [] | []
+PROOF CapsetPaper.Geom.cone_antipodal_proof CapsetPaper.Geom.cone_antipodal CapsetPaper.Metric.Proof.Cone | [] | []
+PROOF CapsetPaper.PartI.Euclid.lemma_5_3 CapsetPaper.PartI.Lemma5_3 CapsetPaper.PartI.Euclid.WMono | [] | []
+PROOF CapsetPaper.PartII.example_line_mod4_1 CapsetPaper.PartII.Example_Line_Mod4_1 CapsetPaper.PartII.LineHard.EulerPetersen | [] | []
+PROOF CapsetPaper.PartII.corollary_8_30_reduction CapsetPaper.PartII.Corollary_8_30_reduction CapsetPaper.PartII.LineHard.Hardness | [] | []
+PROOF CapsetPaper.PartII.theorem_cubic_L_bound CapsetPaper.PartII.Theorem_Cubic_L_Bound CapsetPaper.PartII.Random.CubicL | [] | []
+PROOF CapsetPaper.PartII.corollary_8_28 CapsetPaper.PartII.Corollary_8_28 CapsetPaper.PartII.Colour.ResistanceMain | [] | []
+PROOF CapsetPaper.PartII.example_paley_sq CapsetPaper.PartII.Example_Paley_sq CapsetPaper.PartII.Clique.Families | [] | []
+PROOF CapsetPaper.PartII.example_line_classTwo_tau CapsetPaper.PartII.Example_Line_ClassTwo_tau CapsetPaper.V25.Tau | [] | []
+PROOF CapsetPaper.Geom.cat0_Ptolemaic CapsetPaper.Geom.CAT0_Ptolemaic CapsetPaper.Metric.Proof.Ptolemy | [] | []
+PROOF CapsetPaper.PartI.theoremA_of_lemma5_2 CapsetPaper.PartI.TheoremA CapsetPaper.PartI.Proof.TheoremAB | [CapsetPaper.PartI.Lemma5_2] | [CapsetPaper.PartI.Lemma5_2]
+PROOF CapsetPaper.PartII.example_line_mod4_3 CapsetPaper.PartII.Example_Line_Mod4_3 CapsetPaper.PartII.LineHard.EulerPetersen | [] | []
+PROOF CapsetPaper.PartII.metricStar_isRTree CapsetPaper.Geom.IsRTree CapsetPaper.PartII.StarTree | [] | []
+PROOF CapsetPaper.PartII.proposition_8_25 CapsetPaper.PartII.Proposition_8_25 CapsetPaper.PartII.Colour.ResistanceMain | [] | []
+PROOF CapsetPaper.Geom.RTree_CAT0_proof CapsetPaper.Geom.RTree_CAT0 CapsetPaper.Metric.Proof.RTree | [] | []
+PROOF CapsetPaper.PartII.theorem_8_11_i CapsetPaper.PartII.Theorem_8_11_i CapsetPaper.PartII.Theorem811 | [] | []
+PROOF CapsetPaper.PartII.example_line_mod4_1_tau_of CapsetPaper.PartII.Example_Line_Mod4_1_tau CapsetPaper.PartII.LineHard.EulerPetersen | [CapsetPaper.PartII.Proposition_8_2,
+ CapsetPaper.PartII.Proposition_8_4] | [CapsetPaper.PartII.Proposition_8_2, CapsetPaper.PartII.Proposition_8_4]
+PROOF CapsetPaper.PartI.prop5_5 CapsetPaper.PartI.Prop5_5 CapsetPaper.PartI.Proof.Lemma5_4 | [] | []
+PROOF CapsetPaper.PartII.prop_10_4_of_maj CapsetPaper.PartII.Proposition_10_4 CapsetPaper.PartII.Prop104 | [] | [CapsetPaper.PartII.PolygonMaj]
+PROOF CapsetPaper.PartII.proposition_8_22_tau CapsetPaper.PartII.Proposition_8_22_tau CapsetPaper.V25.Tau | [] | []
+PROOF CapsetPaper.Shannon.lemma_9_6 CapsetPaper.Shannon.Lemma_9_6 CapsetPaper.PartIII.Proofs.Window | [] | []
+PROOF CapsetPaper.Shannon.prop_9_7 CapsetPaper.Shannon.Prop_9_7 CapsetPaper.PartIII.Proofs.Counting | [] | []
+PROOF CapsetPaper.PartI.Euclid.group_unit_two_nonzero CapsetPaper.Tensor.Nonzero CapsetPaper.PartI.Euclid.Dist | [] | []
+PROOF CapsetPaper.PartII.example_line_mod4_1_tau CapsetPaper.PartII.Example_Line_Mod4_1_tau CapsetPaper.V25.Tau | [] | []
+PROOF CapsetPaper.Geom.directions_CAT1_proof CapsetPaper.Geom.CAT0_directions_CAT1 CapsetPaper.Metric.Proof.DirCAT1 | [] | []
+PROOF CapsetPaper.PartII.example_paley_sq_tau CapsetPaper.PartII.Example_Paley_sq_tau CapsetPaper.V25.Tau | [] | []
+PROOF CapsetPaper.PartII.lemma_8_26 CapsetPaper.PartII.Lemma_8_26 CapsetPaper.PartII.Colour.TwoTriangles | [] | []
+PROOF CapsetPaper.Geom.cone_sector_proof CapsetPaper.Geom.cone_sector CapsetPaper.Metric.Proof.ConeSector | [] | []
+PROOF CapsetPaper.Tensor.asymptoticRankIsLimit_exact CapsetPaper.Tensor.AsymptoticRankIsLimit CapsetPaper.Tensor.AsymptoticRank | [] | []
+PROOF CapsetPaper.PartII.proposition_8_17 CapsetPaper.PartII.Proposition_8_17 CapsetPaper.PartII.Random.RandomGraph | [] | []
+PROOF CapsetPaper.PartII.example_line_evenEuler_tau CapsetPaper.PartII.Example_Line_EvenEuler_tau CapsetPaper.V25.Tau | [] | []
+PROOF CapsetPaper.Shannon.cor_9_18 CapsetPaper.Shannon.Cor_9_18 CapsetPaper.PartIII.Stars.ZhuMain | [] | []
+PROOF CapsetPaper.PartI.Euclid.lemma_5_2 CapsetPaper.PartI.Lemma5_2 CapsetPaper.PartI.Euclid.TripodBound | [] | []
+PROOF CapsetPaper.Geom.meanWidthThreePoints_proof CapsetPaper.MeanWidthThreePoints CapsetPaper.Metric.Proof.MeanWidth3 | [] | []
+PROOF CapsetPaper.PartII.example_line_classOne_tau_of CapsetPaper.PartII.Example_Line_ClassOne_tau CapsetPaper.PartII.Clique.Families | [CapsetPaper.PartII.Proposition_8_2,
+ CapsetPaper.PartII.Proposition_8_4] | [CapsetPaper.PartII.Proposition_8_2, CapsetPaper.PartII.Proposition_8_4]
+PROOF CapsetPaper.PartII.proposition_ks_LK6Rigidity CapsetPaper.PartII.Proposition_Ks_LK6Rigidity CapsetPaper.PartII.KsDecomp.PtolemyJ73 | [] | []
+PROOF CapsetPaper.PartII.theorem_8_23_equiv CapsetPaper.PartII.Theorem_8_23_equiv CapsetPaper.PartII.Colour.Main | [] | []
+PROOF CapsetPaper.PartII.example_johnson3_tau_of CapsetPaper.PartII.Example_Johnson3_tau CapsetPaper.PartII.Clique.Families | [CapsetPaper.PartII.Proposition_8_2,
+ CapsetPaper.PartII.Proposition_8_4] | [CapsetPaper.PartII.Proposition_8_2, CapsetPaper.PartII.Proposition_8_4]
+PROOF CapsetPaper.PartI.QH.partII_theorem_8_3_of_H_field CapsetPaper.PartII.Theorem_8_3 CapsetPaper.PartI.QH.NoZhou | [CapsetPaper.H_field] | [∀ (K : Type u) [inst : Field K], CapsetPaper.H_field K (AlgebraicClosure K)]
+PROOF CapsetPaper.PartI.lemma2_3 CapsetPaper.PartI.Lemma2_3 CapsetPaper.PartI.Proof.Lemma2_3 | [] | []
+PROOF CapsetPaper.PartI.lemma2_2 CapsetPaper.PartI.Lemma2_2 CapsetPaper.PartI.Proof.Lemma2_2 | [] | []
+PROOF CapsetPaper.Shannon.thm_9_2_q7 CapsetPaper.Shannon.Thm_9_2_q7 CapsetPaper.PartIII.Proofs.Thm92 | [] | []
+PROOF CapsetPaper.PartI.prop3_2 CapsetPaper.PartI.Prop3_2 CapsetPaper.PartI.Proof.Prop3_2 | [] | []
+PROOF CapsetPaper.PartI.prop4_5 CapsetPaper.PartI.Prop4_5 CapsetPaper.PartI.Proof.Prop4_5 | [] | []
+PROOF CapsetPaper.PartI.Euclid.lemma_4_1 CapsetPaper.PartI.Lemma4_1 CapsetPaper.PartI.Euclid.FlatAdm | [] | []
+PROOF CapsetPaper.PartII.lemma_8_9 CapsetPaper.PartII.Lemma_8_9 CapsetPaper.PartII.Lemma89 | [] | []
+PROOF CapsetPaper.PartII.lemma_ks_sixPtPtolemy CapsetPaper.PartII.Lemma_Ks_SixPtPtolemy CapsetPaper.PartII.KsDecomp.PtolemySixPt | [] | []
+PROOF CapsetPaper.PartII.corollary_8_21 CapsetPaper.PartII.Corollary_8_21 CapsetPaper.PartII.Clique.CoverRainbow | [] | []
+PROOF CapsetPaper.PartII.proposition_ks_starProd CapsetPaper.PartII.Proposition_Ks_StarProd CapsetPaper.PartII.KsDecomp.TriangleFreeConverse | [] | []
+PROOF CapsetPaper.PartI.theoremB_of CapsetPaper.PartI.TheoremB CapsetPaper.PartI.Proof.TheoremAB | [CapsetPaper.PartI.Thm4_6,
+ CapsetPaper.PartI.Lemma5_2] | [CapsetPaper.PartI.Thm4_6, CapsetPaper.PartI.Lemma5_2]
+PROOF CapsetPaper.Shannon.lemma_9_12 CapsetPaper.Shannon.Lemma_9_12 CapsetPaper.PartIII.Stars.Main | [] | []
+PROOF CapsetPaper.PartII.Maj.prop_10_4 CapsetPaper.PartII.Proposition_10_4 CapsetPaper.PartII.Maj.Main | [] | []
+PROOF CapsetPaper.Shannon.fact_orthant_iff_good CapsetPaper.Shannon.Fact_orthant_iff_good CapsetPaper.PartIII.Proofs.Correspondence | [] | []
+PROOF CapsetPaper.Shannon.thm_9_3_equiv CapsetPaper.Shannon.Thm_9_3_equiv CapsetPaper.PartIII.Proofs.Correspondence | [] | []
+PROOF CapsetPaper.PartII.proposition_8_25_tau CapsetPaper.PartII.Proposition_8_25_tau CapsetPaper.V25.Tau | [] | []
+PROOF CapsetPaper.graphTensor_nonzero CapsetPaper.Tensor.Nonzero CapsetPaper.Tensor.GraphLemmas | [] | [1 ≤ n]
+PROOF CapsetPaper.PartII.example_line_mod4_3_tau CapsetPaper.PartII.Example_Line_Mod4_3_tau CapsetPaper.V25.Tau | [] | []
+PROOF CapsetPaper.PartII.lemma_ks_triangleFreeQuad CapsetPaper.PartII.Lemma_Ks_TriangleFreeQuad CapsetPaper.PartII.KsDecomp.TriangleFreeConverse | [] | []
+PROOF CapsetPaper.strassenDuality CapsetPaper.StrassenDuality CapsetPaper.Tensor.Strassen.Main | [] | []
+PROOF CapsetPaper.PartII.theorem_8_23_chain CapsetPaper.PartII.Theorem_8_23_chain CapsetPaper.PartII.Colour.Main | [] | []
+PROOF CapsetPaper.prop_8_4 CapsetPaper.PartII.Proposition_8_4 CapsetPaper.PartII.Prop84 | [] | []
+PROOF CapsetPaper.PartI.lemma3_1 CapsetPaper.PartI.Lemma3_1 CapsetPaper.PartI.Proof.Lemma3_1 | [] | []
+PROOF CapsetPaper.Shannon.thm_9_1 CapsetPaper.Shannon.Thm_9_1 CapsetPaper.PartIII.Proofs.Record | [] | []
+PROOF CapsetPaper.PartII.theorem_8_23_gap CapsetPaper.PartII.Theorem_8_23_gap CapsetPaper.PartII.Colour.Gap | [] | []
+PROOF CapsetPaper.PartII.KsDecomp.metricStar_isRTree CapsetPaper.Geom.IsRTree CapsetPaper.PartII.KsDecomp.StrictEquiv | [] | [0 < ℓ]
+PROOF CapsetPaper.PartII.proposition_ks_cubicalCAT0 CapsetPaper.PartII.Proposition_Ks_CubicalCAT0 CapsetPaper.PartII.KsDecomp.TriangleFreeConverse | [] | []
+PROOF CapsetPaper.PartII.theorem_ks_J73Full_tau_of CapsetPaper.PartII.Theorem_Ks_J73Full_tau CapsetPaper.PartII.KsDecomp.PtolemyJ73 | [CapsetPaper.PartII.Proposition_8_4] | [CapsetPaper.PartII.Proposition_8_4]
+PROOF CapsetPaper.PartII.remark_8_19 CapsetPaper.PartII.Remark_8_19 CapsetPaper.PartII.NegType.Expander | [] | []
+PROOF CapsetPaper.Shannon.cor_9_4 CapsetPaper.Shannon.Cor_9_4 CapsetPaper.PartIII.Proofs.Thm93 | [] | []
+PROOF CapsetPaper.PartII.theorem_8_11_ii CapsetPaper.PartII.Theorem_8_11_ii CapsetPaper.PartII.Lemma85 | [] | []
+PROOF CapsetPaper.PartII.theorem_8_14_of_cat0 CapsetPaper.PartII.Theorem_8_14 CapsetPaper.PartII.Theorem814 | [] | [CapsetPaper.Geom.IsCAT0 CapsetPaper.PartII.XStar]
+PROOF CapsetPaper.Shannon.thm_9_16 CapsetPaper.Shannon.Thm_9_16 CapsetPaper.PartIII.Stars.ZhuMain | [] | []
+PROOF CapsetPaper.PartII.corollary_8_28_tau CapsetPaper.PartII.Corollary_8_28_tau CapsetPaper.V25.Tau | [] | []
+PROOF CapsetPaper.PartII.example_latin_tau_of CapsetPaper.PartII.Example_Latin_tau CapsetPaper.PartII.Clique.Families | [CapsetPaper.PartII.Proposition_8_2,
+ CapsetPaper.PartII.Proposition_8_4] | [CapsetPaper.PartII.Proposition_8_2, CapsetPaper.PartII.Proposition_8_4]
+PROOF CapsetPaper.Shannon.thm_9_17 CapsetPaper.Shannon.Thm_9_17 CapsetPaper.PartIII.Stars.ZhuMain | [] | []
+PROOF CapsetPaper.PartII.corollary_8_30_tau CapsetPaper.PartII.Corollary_8_30_tau CapsetPaper.V25.Tau | [] | []
+PROOF CapsetPaper.PartI.thm4_6 CapsetPaper.PartI.Thm4_6 CapsetPaper.PartI.Proof.Cor3_3 | [] | []
+PROOF CapsetPaper.PartII.example_line_mod4_3_tau_of CapsetPaper.PartII.Example_Line_Mod4_3_tau CapsetPaper.PartII.LineHard.EulerPetersen | [CapsetPaper.PartII.Proposition_8_2,
+ CapsetPaper.PartII.Proposition_8_4] | [CapsetPaper.PartII.Proposition_8_2, CapsetPaper.PartII.Proposition_8_4]
+PROOF CapsetPaper.PartII.example_johnson3_tau CapsetPaper.PartII.Example_Johnson3_tau CapsetPaper.V25.Tau | [] | []
+PROOF CapsetPaper.Shannon.thm_9_2 CapsetPaper.Shannon.Thm_9_2 CapsetPaper.PartIII.Proofs.Thm92 | [] | []
+PROOF CapsetPaper.PartII.lemma_8_36 CapsetPaper.PartII.Lemma_8_36 CapsetPaper.PartII.Random.SevenLemmas | [] | []
+PROOF CapsetPaper.PartII.example_latin CapsetPaper.PartII.Example_Latin CapsetPaper.PartII.Clique.Families | [] | []
+PROOF CapsetPaper.Geom.cat0_angle_strict CapsetPaper.Geom.CAT0_angle_strict CapsetPaper.Metric.Proof.Angle | [] | []
+PROOF CapsetPaper.theorem_8_11_iii CapsetPaper.PartII.Theorem_8_11_iii CapsetPaper.PartII.G10 | [] | []
+PROOF CapsetPaper.Shannon.fact_Cq_labeling CapsetPaper.Shannon.Fact_Cq_labeling CapsetPaper.PartIII.Proofs.Basic | [] | []
+PROOF CapsetPaper.PartII.corollary_8_29_tau_of CapsetPaper.PartII.Corollary_8_29_tau CapsetPaper.PartII.LineHard.Hardness | [CapsetPaper.PartII.Proposition_8_2,
+ CapsetPaper.PartII.Proposition_8_4] | [CapsetPaper.PartII.Proposition_8_2, CapsetPaper.PartII.Proposition_8_4]
+PROOF CapsetPaper.Shannon.lemma_9_15 CapsetPaper.Shannon.Lemma_9_15 CapsetPaper.PartIII.Stars.Chain | [] | []
+PROOF CapsetPaper.corollary_8_7 CapsetPaper.PartII.Corollary_8_7 CapsetPaper.PartII.Cor87 | [] | []
+PROOF CapsetPaper.PartII.corollary_8_21_tau_of CapsetPaper.PartII.Corollary_8_21_tau CapsetPaper.PartII.Clique.CoverRainbow | [CapsetPaper.PartII.Proposition_8_2,
+ CapsetPaper.PartII.Proposition_8_4] | [CapsetPaper.PartII.Proposition_8_2, CapsetPaper.PartII.Proposition_8_4]
+PROOF CapsetPaper.Geom.cat0_projection_proof CapsetPaper.Geom.CAT0_projection CapsetPaper.Metric.Proof.Projection | [] | []
+PROOF CapsetPaper.Shannon.fact_F_profile CapsetPaper.Shannon.Fact_F_profile CapsetPaper.PartIII.Proofs.Window | [] | []
+PROOF CapsetPaper.PartI.theoremA_of CapsetPaper.PartI.TheoremA CapsetPaper.PartI.Proof.TheoremAB | [CapsetPaper.PartI.Thm4_6,
+ CapsetPaper.PartI.Lemma5_2] | [CapsetPaper.PartI.Thm4_6, CapsetPaper.PartI.Lemma5_2]
+PROOF CapsetPaper.Shannon.admissible_of_indep CapsetPaper.Shannon.IsAdmissibleProfile CapsetPaper.PartIII.Proofs.Thm92 | [] | [3 ≤ n,
+ (CapsetPaper.Shannon.strongPow (CapsetPaper.Shannon.Cbar (2 * n + 1)) 4).IsIndepSet ↑P,
+ P.card = N]
+PROOF CapsetPaper.PartII.corollary_8_24_kappaP CapsetPaper.PartII.Corollary_8_24_kappaP CapsetPaper.PartII.Colour.Cor | [] | []
+PROOF CapsetPaper.PartII.example_line_classOne_tau CapsetPaper.PartII.Example_Line_ClassOne_tau CapsetPaper.V25.Tau | [] | []
+PROOF CapsetPaper.PartI.lemma5_4 CapsetPaper.PartI.Lemma5_4 CapsetPaper.PartI.Proof.Lemma5_4 | [] | []
+PROOF CapsetPaper.PartII.example_paley_sq_tau_of CapsetPaper.PartII.Example_Paley_sq_tau CapsetPaper.PartII.Clique.Families | [CapsetPaper.PartII.Proposition_8_2,
+ CapsetPaper.PartII.Proposition_8_4] | [CapsetPaper.PartII.Proposition_8_2, CapsetPaper.PartII.Proposition_8_4]
+PROOF CapsetPaper.PartII.corollary_8_24_tau_lt CapsetPaper.PartII.Corollary_8_24_tau_lt CapsetPaper.PartII.Colour.Cor | [] | []
+PROOF CapsetPaper.PartI.Euclid.lemma_5_1 CapsetPaper.PartI.Lemma5_1 CapsetPaper.PartI.Euclid.Dist | [] | []
+PROOF CapsetPaper.PartII.example_line_classTwo CapsetPaper.PartII.Example_Line_ClassTwo CapsetPaper.PartII.LineHard.ClassTwo | [] | []
+PROOF CapsetPaper.PartII.proposition_8_22 CapsetPaper.PartII.Proposition_8_22 CapsetPaper.PartII.Clique.Petersen | [] | []
+PROOF CapsetPaper.Shannon.fact_indep_iff_separated CapsetPaper.Shannon.Fact_indep_iff_separated CapsetPaper.PartIII.Proofs.Basic | [] | []

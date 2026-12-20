@@ -1,0 +1,13 @@
+# SHA-256 of the files that define the statements added in package version 2.5.
+# The statement files of version 2.4 are in STATEMENT_HASHES.txt.  Check (from the project root):
+#   tools/check_statements_v25.sh
+2ae7dbe13276970d4a28bf8f2f97e7584335c880e61f01ec27fc64edb8aa91a1  CapsetPaper/PartII/Clique/Defs.lean
+a0c8bb60a9fe5722e4dfcd89a2bd1b76a922b4e7b5830c98f345482c2abaf1e0  CapsetPaper/PartII/Colour/ResistanceDefs.lean
+3c12cc54033af96e3a21890bd421be6546cc4276ef1d3841b804b268265d86cc  CapsetPaper/PartII/KsDecomp/Defs.lean
+ca887b405a5ba59782094dc5b3969d0ec906937cc2bd58faddfc519b7353af60  CapsetPaper/PartII/KsDecomp/PtolemyJ73Defs.lean
+2310acaf4115c892151eb8a841394a3372bdd0952081b50cef6ce2de65f34e8f  CapsetPaper/PartII/LineHard/Defs.lean
+c618d6ed72af22010f42fa6e87fa22780652a47b82d322aad167558cfd528e70  CapsetPaper/PartII/NegType/Defs.lean
+875948e8492729db327595c9fcdd77927b03848f52f2ff84642982d505d19906  CapsetPaper/PartII/Random/Defs.lean
+ad3e8c5b54b90c5ac073bf6450176cfb5303cd889404e2311bf81ac0450578c0  CapsetPaper/PartIII/Stars/ChainDefs.lean
+36ea5192a78386c969f80b541febca54597303931f4fa471fceab24d62e1ff65  CapsetPaper/PartIII/Stars/Defs.lean
+1132cc027b96668ffc7213585afc6a6cc0e0fa9941bf331361c6d662cf7cafd2  CapsetPaper/PartIII/Stars/ZhuDefs.lean
