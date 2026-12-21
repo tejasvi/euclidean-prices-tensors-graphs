@@ -1,0 +1,44 @@
+module
+
+public import CapsetPaper.PartII.Seven.Box7.G233.F1_0
+
+@[expose] public section
+
+namespace CapsetPaper.PartII.Seven.Box7.G233.F1
+
+open CapsetPaper.PartII CapsetPaper.PartII.Box CapsetPaper.PartII.Census CapsetPaper.PartII.Seven
+open CapsetPaper.PartII.Seven.Box7.G233
+
+def leafAt (i : ℕ) : Leaf :=
+  match i / 24 with
+  | 0 => leaves_0.getD (i % 24) ⟨[], [], [], true, []⟩
+  | _ => ⟨[], [], [], true, []⟩
+
+theorem leaves_ok : ∀ i < numLeaves, ctx.leafOK (boxes.getD i []) (leafAt i) = true := by
+  intro i hi
+  have hm : i = 24 * (i / 24) + i % 24 :=
+    (Nat.div_add_mod i 24).symm
+  have hj : i % 24 < 24 := Nat.mod_lt _ (by norm_num)
+  have hnl : numLeaves = 20 := rfl
+  have hc : i / 24 < 1 := by omega
+  unfold leafAt
+  generalize hq : i / 24 = c at hc hm
+  generalize hr : i % 24 = r at hj hm
+  subst hm
+  match c, hc with
+  | 0, _ => exact leaves_0_ok r (by rw [hnl] at hi; omega)
+  | _ + 1, h => exact absurd h (by omega)
+
+theorem file_ok : ∀ d : Fin 7 → Fin 7 → ℝ, IsPseudometric d → IsPtolemaic d →
+    ∀ a b : Fin 7, (a : ℕ) = 0 → (b : ℕ) = 5 → d a b = 1 → (∀ u v, (g7 233).Adj u v → d u v ≤ 1) →
+      edgeSum (g7 233) d ≤ (Lc : ℝ) * Cq d := by
+  intro d hd hpt a b ha hb hab1 hcap
+  have hab : a ≠ b := by intro h; rw [h] at ha; omega
+  have hke : ctx.ke = pix ctx.n a b := by rw [ha, hb]; decide +kernel
+  exact @Ctx.file_bound ctx pairsOK hN hN4 (g7 233) (inferInstanceAs (DecidableRel (g7 233).Adj)) hG
+    numLeaves boxes root tree tree_ok leafAt
+    leaves_ok paths paths_ok root_ok d hd hpt a b hab hke hab1 hcap
+
+end CapsetPaper.PartII.Seven.Box7.G233.F1
+
+end

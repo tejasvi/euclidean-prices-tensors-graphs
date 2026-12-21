@@ -1,6 +1,29 @@
 # Lean formalization of *Euclidean prices for tensors and graphs*
 
-Version 2.5, December 2026.  This document describes the Lean 4 development that accompanies the paper.
+Version 2.6, December 2026.  This document describes the Lean 4 development that accompanies the paper.
+
+**Version 2.6** is a software release: the paper is unchanged, version 8.  It keeps every file of version 2.5 byte
+for byte, except this file and `FORMALIZATION.md`, and adds:
+* `CapsetPaper/PartII/OddCycle/` (29 modules): Theorem 8.31, without hypotheses and with its computer-assisted part
+  (105 transcribed leaf certificates, one hand-written leaf and 88 region certificates, all checked by the kernel),
+  Corollary 8.32 with its statement on `τ`, and a proof of (H15);
+* `CapsetPaper/PartII/Seven/` (11 hand-written modules and 1,795 generated ones, which ship): Theorem 8.34 **for the census of
+  version 5 of the paper** (part (i) for its 752 graphs, part (ii) for its 59 graphs with box certificates, part (iii)
+  for 826 graphs), and the subadditivity of `τ` over edge partitions;
+* `CapsetPaper/V26/Closed.lean`, which closes the theorems that take package results as arguments and states
+  Theorem C and Corollary 8.7 without (H15); `CapsetPaper/V26/All.lean`, which imports `CapsetPaper.V25.All` and
+  every module added in 2.6;
+* five files in `AxiomsCheck/`, `P2Check/FindProofsV26.lean`, `tools/STATEMENT_HASHES_V26.txt`,
+  `tools/check_statements_v26.sh`, `tools/axioms/gen_typecheck_v26.py` and the files it reads and writes,
+  `tools/axioms/find_proofs_v26.out` and `tools/axioms/TypeCheckV26.lean`;
+* `data/` (the data of the census of version 5, a byte-identical copy of files of `certificates/census7/`), `gen/`
+  (the generators of the 1,795 modules) and `GENERATED.sha256`.
+
+With version 2.6, (H15) is proved from (H1), (H5), (H6), (H13) and (H14), so Theorem C and Corollary 8.7 hold in Lean
+without it.  Theorem 8.34 is formalized for the census of version 5, not of version 8: version 8 lists 83 graphs in
+part (ii) and 850 in part (iii), and the 24 graphs that versions 7 and 8 add are not formalized.  Appendix B of
+version 8 says that Theorems 8.31 and 8.34 and Corollary 8.32 are not formalized; the package now goes beyond that
+description, and `FORMALIZATION.md` §10 is authoritative for version 2.6.
 
 **Version 2.5** follows version 8 of the paper.  It keeps every file of version 2.4 byte for byte, except this file
 and `FORMALIZATION.md`.  It adds 75 Lean files outside `tools/` and six files in `tools/`:
@@ -35,7 +58,8 @@ version 8.  Two cited theorems enter as named hypotheses: the existence of large
 **Census certificates.**  The folder `certificates/` is that of version 2.3.  Its `census7/` holds the census of
 graphs on seven vertices of version 5 of the paper (59 graphs with box certificates, 27 left open).  The census of
 version 8, with 3 graphs left open instead of 13 in version 7, is in the paper's ancillary files, not in this
-package.  Lean checks neither.  `certificates/README.md` dates from package 2.3; its statement that the Lean
+package.  In version 2.5 Lean checks neither; version 2.6 checks the certificates of version 5 through their copy
+in `data/`.  `certificates/README.md` dates from package 2.3; its statement that the Lean
 development is unchanged from package version 2.2 refers to that package.
 
 **Docstrings of version 2.5.**  The docstrings of the added statements of Sections 8.6, 8.7 and 9.6 quote version 7
@@ -119,10 +143,11 @@ keep the version 1 numbers (§6).  The generated files name their generators in 
   say "to be proved"; §7 shows that all statements are proved.  This describes version 2 of the paper.
   Version 2.5 adds 61 statements for later versions, with their SHA-256 sums in
   `tools/STATEMENT_HASHES_V25.txt` (checked by `tools/check_statements_v25.sh`), and states the results of
-  Sections 7.5–7.7 and Appendix C directly as theorems (`FORMALIZATION.md` §9).
+  Sections 7.5–7.7 and Appendix C directly as theorems (`FORMALIZATION.md` §9).  Version 2.6 adds 10 statements, with
+  their sums in `tools/STATEMENT_HASHES_V26.txt` (checked by `tools/check_statements_v26.sh`; `FORMALIZATION.md` §10).
 * **External results** enter only as explicit premises of the statements:
   * the fifteen results (H1)–(H15) of three preprints and of three further sources (§2.3, §8.1),
-    stated in `CapsetPaper/Hyp/`;
+    stated in `CapsetPaper/Hyp/`; version 2.5 proves (H14) and version 2.6 proves (H15) (§5.1);
   * three computational hypotheses (`ConeCert`, `Search4D`, `B45Unsat`), stated in
     `CapsetPaper/CompHyp/`;
   * from version 2.5, two cited theorems: the existence of large sets of Steiner triple systems
@@ -138,17 +163,18 @@ keep the version 1 numbers (§6).  The generated files name their generators in 
   which *is* hypothesis (H14).  Version 2.5 proves Theorem 8.3: over infinite fields with no hypothesis
   (`PartII.Zhou.zhou_infinite`), and over every field from (H3) (`PartII.Zhou.zhou_of_H_field`; for the
   statement `PartII.Theorem_8_3`, `PartI.QH.partII_theorem_8_3_of_H_field`).  Every added statement has a
-  theorem.
+  theorem.  Version 2.6 adds 10 statements (`FORMALIZATION.md` §10.2), each with a theorem.
 * **Inventory.** `FORMALIZATION.md` has the detailed inventory:
   * the paper-to-Lean key, in the numbering of version 2 of the paper;
   * the named hypotheses with their sources and exact Lean forms;
   * every difference in form between a Lean statement and the paper's;
   * what is not formalized;
-  * in §9, the same for versions 7 and 8 of the paper and package 2.5, in the numbering of version 8.
+  * in §9, the same for versions 7 and 8 of the paper and package 2.5, in the numbering of version 8;
+  * in §10, the same for package 2.6.
 * **Axioms.** No `sorry`, `admit`, `axiom`, `native_decide`, `bv_decide`, `implemented_by` or
   `extern` (`tools/check_forbidden.sh`).  Every theorem listed in `CapsetPaper/AllChecks.lean` depends
   only on `propext`, `Classical.choice` and `Quot.sound`.  Large finite verifications use
-  `decide +kernel`, which is checked by the kernel.  For the files added in version 2.5 see §7
+  `decide +kernel`, which is checked by the kernel.  For the files added in versions 2.5 and 2.6 see §7
   (`tools/check_forbidden_v25.sh` and the `#print axioms` files).
 
 ## 2. Toolchain and pins
@@ -191,6 +217,7 @@ lake build CapsetPaper.OAIBridge.H579 && lake env lean P2Check/AxAll.lean && lak
 lake build CapsetPaper.Metric.Proof.Check CapsetPaper.PartI.Proof.Check CapsetPaper.PartI.Euclid.Check \
   CapsetPaper.PartII.Check CapsetPaper.PartIII.Check CapsetPaper.Tensor.Strassen.Check   # the Check modules of §4
 for f in AxiomsCheck/*.lean QHCheck/AxQH.lean ZhouCheck/*.lean; do lake env lean "$f"; done   # 257 #print axioms lines
+                                          #   (in a 2.6 tree, the five files of 2.6 need the 2.6 build below first; then 298)
 lake env lean P2Check/FindProofsV25.lean > tools/axioms/find_proofs_v25.out 2>&1
 python3 tools/axioms/gen_typecheck_v25.py tools/axioms/find_proofs_v25.out tools/axioms/TypeCheckV25.lean
 lake env lean tools/axioms/TypeCheckV25.lean 2>&1 | grep 'AUDIT '   # all 61 lines AUDIT EXACT
@@ -217,6 +244,44 @@ form of `P2Check/FindProofsV25.lean` that imported it).  `V25/All.lean`, the fin
 and `tools/axioms/TypeCheckV25.lean` were then compiled on top of that build, with no error.
 `tools/README.md` is that of version 2.4; the tool files added in version 2.5 are described here and in their
 headers.
+
+**Version 2.6.**  After the commands above:
+
+```
+LEAN_NUM_THREADS=8 lake build CapsetPaper.V26.All   # the closure of V25.All and every module added in 2.6
+for f in OddCycleAxioms IntegrationShape SevenAxioms SevenIntegrationShape V26ClosedAxioms; do
+  lake env lean "AxiomsCheck/$f.lean"; done   # 41 #print axioms lines
+lake env lean P2Check/FindProofsV26.lean > tools/axioms/find_proofs_v26.out 2>&1
+python3 tools/axioms/gen_typecheck_v26.py tools/axioms/find_proofs_v26.out tools/axioms/TypeCheckV26.lean
+lake env lean tools/axioms/TypeCheckV26.lean 2>&1 | grep 'AUDIT '   # all 10 lines AUDIT EXACT
+tools/check_statements_v26.sh             # the 48 files of the three hash lists unchanged
+tools/check_forbidden_v25.sh              # every Lean folder; data/ and gen/ contain no Lean file
+# reproduction check of the 1,795 generated modules: regenerate them from data/ in a copy of the package
+# without them (and without .lake), then compare with GENERATED.sha256
+mkdir ../regen-check
+tar --exclude=./.lake -X <(awk '{print $2}' GENERATED.sha256) -cf - . | tar -xf - -C ../regen-check
+(cd ../regen-check && python3 -B gen/run_gen.py . && sha256sum -c --quiet GENERATED.sha256)
+```
+
+The 1,795 generated modules of `CapsetPaper/PartII/Seven/` ship with the package, like the generated certificate
+modules of Part II of earlier versions, and `GENERATED.sha256` lists their SHA-256 sums.  `gen/run_gen.py` (with
+`gen/gen_box7.py` and `gen/gen_box_lib.py`; Python standard library only) writes them from `data/`.  Running it is a
+reproduction check, not a step of the build: the last three commands regenerate the modules in a copy of the
+package without them and compare the result with `GENERATED.sha256`.  `run_gen.py` also writes a dependency list
+`DEPS.txt` at the root of that copy, which the package does not use.  The build of version 2.6 regenerated all
+1,795 modules, and they matched byte for byte.  The package ships `tools/axioms/find_proofs_v26.out` and
+`tools/axioms/TypeCheckV26.lean`, the outputs of the third and fourth commands.
+`CapsetPaper/V26/All.lean` imports `CapsetPaper.V25.All`, every hand-written module added in 2.6 and
+`CapsetPaper.V26.Closed`; `P2Check/FindProofsV26.lean` and `tools/axioms/TypeCheckV26.lean` import it.  Like
+`V25/All.lean`, it does not import `OAIBridge/`, `CapsetPaper.AllChecks`, the six `Check` modules or the check files
+outside `CapsetPaper/`; the other commands of this section build or run them.
+
+**Measured clean build of version 2.6**: 4,890 modules, each compiled by a single-threaded `lean` process with at
+most 48 in parallel: every Lean file of the package except the two version 2.4 tool scripts
+(`tools/axioms/FindProofs.lean`, `tools/b45/export_b45.lean`) and `tools/axioms/TypeCheckV26.lean`.  Result:
+all 4,890 compiled without error, in three passes on a shared machine (with at most 48, then 32, then 10 processes in
+parallel; eleven modules stopped by an out-of-memory kill in the first pass were compiled again), in about 5 h 9 min of
+wall-clock time in total and about 83 core-hours of CPU time; the largest module needed 17.8 GiB of memory.
 
 **Measured clean build of version 2**:
 * Setup: a fresh copy of this directory, with Mathlib prebuilt in `.lake/packages`; `lake build`
@@ -274,14 +339,17 @@ committed files byte for byte.
 | `PartII/KsDecomp/` | version 2.5: Section 8.8; statements in `Defs.lean` and `PtolemyJ73Defs.lean` |
 | `PartIII/Stars/` | version 2.5: Section 9.6; statements in `Defs.lean`, `ChainDefs.lean`, `ZhuDefs.lean` |
 | `V25/Tau.lean`, `V25/All.lean` | version 2.5: the closed theorems `*_tau`; the module that imports the version 2.4 root and every added module |
+| `PartII/OddCycle/` | version 2.6: Theorem 8.31, Corollary 8.32 and the proof of (H15); statements in `Defs.lean`; certificates in `Certs/` and `Regions.lean` |
+| `PartII/Seven/` | version 2.6: Theorem 8.34 for the census of version 5; statements in `Main.lean`, `Full.lean` and the generated `Census.lean`; 1,795 generated modules (`Census`, `IdCerts*`, `AllCerts`, `Box7/`, `PartIIU`, `PartIIW`, `PartIIC`, `DegTwo`, `Subadd7`, `CBar7`) |
+| `V26/Closed.lean`, `V26/All.lean` | version 2.6: the closed theorems and the statements without (H15); the module that imports `V25/All.lean` and every module added in 2.6 |
 | `Staircase.lean`, `TreeCriterion.lean`, `HarmonicMean.lean` | Stage 1: Lemma 6.1's staircase, the §7.3 criterion, the derivative range of Lemma 5.2 |
 | `Statements.lean` | index of the statements and hypotheses of version 2.2 (the added statements are listed in `FORMALIZATION.md` §9) |
 | `AllChecks.lean` | axiom check (not imported by the root; generated by `tools/axioms/gen_allchecks.py`) |
 
 The project root contains `CapsetPaper/`, `CapsetPaper.lean`, `lakefile.toml`,
 `lake-manifest.json`, `lean-toolchain`, `README.md`, `FORMALIZATION.md`, `tools/` (§3,
-`tools/README.md`), `certificates/` (§5.3), `P2Check/` (versions 2.4 and 2.5) and, from version 2.5,
-`AxiomsCheck/`, `QHCheck/` and `ZhouCheck/`.
+`tools/README.md`), `certificates/` (§5.3), `P2Check/` (versions 2.4–2.6), from version 2.5
+`AxiomsCheck/`, `QHCheck/` and `ZhouCheck/`, and from version 2.6 `data/`, `gen/` and `GENERATED.sha256` (§3).
 
 Further check files contain more `#print axioms` lines, including auxiliary lemmas:
 * `Metric/Proof/Check.lean`: 23 lines, the 22 metric statements and `MeanWidthThreePoints`;
@@ -290,7 +358,8 @@ Further check files contain more `#print axioms` lines, including auxiliary lemm
 * `PartI/Euclid/Check.lean`, `PartII/Check.lean`, `PartIII/Check.lean`,
   `Tensor/Strassen/Check.lean`;
 * version 2.5: `AxiomsCheck/` (10 files), `QHCheck/AxQH.lean`, `ZhouCheck/AxZhou.lean` and
-  `ZhouCheck/AxNoZhou.lean` (§7).
+  `ZhouCheck/AxNoZhou.lean` (§7);
+* version 2.6: five more files in `AxiomsCheck/` (§7).
 
 ## 5. Trust base
 
@@ -306,7 +375,10 @@ and no longer uses (H15); in Lean versions 2.3 and 2.4 both remain named hypothe
 hypothesis, and `PartII.Zhou.zhou_of_H_field` from (H3) over every field.  The statements that use Theorem 8.3
 still take `H_zhou` as a premise; they reach the paper's form, with (H3), only through these theorems
 (`PartI.QH.partII_elim_H_zhou`, and the instances in `PartI/QH/NoZhou.lean`; `FORMALIZATION.md` §9.3).  (H15)
-remains a named hypothesis of Theorem C and of Corollary 8.7 for the three disconnected graphs.
+remains a named hypothesis of Theorem C and of Corollary 8.7 for the three disconnected graphs.  Version 2.6
+proves (H15): `PartII.theorem_H15_discharge` derives it from (H1), (H5), (H6), (H13) and (H14), and
+`PartII.TheoremC_noH15` and `PartII.Corollary_8_7_noH15` state Theorem C and Corollary 8.7 without it
+(`FORMALIZATION.md` §10.3).
 
 Version 2.5 adds two named hypotheses for cited theorems, and further premises (`FORMALIZATION.md` §9.3):
 * `PartII.HasLargeSetSTS v`: the existence of a large set of Steiner triple systems of order `v`
@@ -412,6 +484,13 @@ it on paper, in Appendix C); version 2.5 proves it.  The additions of versions 3
 * the two cited theorems that enter as named hypotheses (§5.1);
 * the certificates in `certificates/`: those of version 5 (see the top of this file), not checked by Lean.
 
+In version 2.6, Theorems 8.31 and 8.34 and Corollary 8.32 are formalized, Theorem 8.34 for the census of version 5,
+and Lean checks the certificates of version 5 for these results: those of `census7/` through their copy in `data/`,
+and those of `thmG/` and of `K₃ ⊔ K₂` in `disc3/` that the proof of Theorem 8.31 uses (105 leaves from 12 of the 16
+files of `thmG/`), transcribed into that proof.  Not formalized are
+the 24 graphs that versions 7 and 8 add to Theorem 8.34 (ii), with the corresponding graphs of part (iii),
+Remark 8.35, and the completeness of the census, which the ancillary verifier checks (`FORMALIZATION.md` §10.5).
+
 ### 5.4 Classical results proved (not assumed)
 
 * **Strassen's duality theorem**: `R̃(T) = max_F F(T)` over every field (`StrassenDuality`,
@@ -478,6 +557,9 @@ Lean identifiers of Sections 7.5–7.7, 8.6, 8.7 and 9.6 carry the numbers of ve
 of Section 8.8 carry no number (`Lemma_Ks_*`, `Theorem_Ks_*`, `Corollary_Ks_*`, `Proposition_Ks_*`), nor do the
 examples after Corollary 8.21 (`Example_*`) and `Theorem_Cubic_L_Bound`.
 
+The key for package 2.6 is in `FORMALIZATION.md` §10.2.  Its identifiers carry the numbers of version 8
+(`Theorem_8_31`, `Corollary_8_32`, `Seven.Theorem_8_34_i`, …); Theorem 8.34 is that of the census of version 5.
+
 ## 7. Axiom check and exact-type check
 
 The checks of the root, described first, are those of version 2.4 (the files are unchanged); the build of
@@ -533,8 +615,8 @@ A grep of all frozen files for argument-free `Prop` definitions, and for docstri
 
 ### Version 2.5
 
-* **Axioms.**  The 13 files `AxiomsCheck/*.lean` (10), `QHCheck/AxQH.lean`, `ZhouCheck/AxZhou.lean` and
-  `ZhouCheck/AxNoZhou.lean` contain 257 `#print axioms` lines (254 distinct declarations: `StarsAllAxioms.lean`
+* **Axioms.**  The 13 check files of version 2.5 (ten in `AxiomsCheck/`, `QHCheck/AxQH.lean`, `ZhouCheck/AxZhou.lean`
+  and `ZhouCheck/AxNoZhou.lean`) contain 257 `#print axioms` lines (254 distinct declarations: `StarsAllAxioms.lean`
   repeats the three lines of `StarsAxioms.lean`).  They cover the theorem of each of the 61 added statements (for the 16
   statements on `τ`, both the closed theorem `*_tau` of `CapsetPaper/V25/Tau.lean` and the theorem `*_tau_of`),
   every public theorem of `PartII/Zhou/`, the main theorems of `PartI/QH/` and the theorems of
@@ -554,3 +636,31 @@ A grep of all frozen files for argument-free `Prop` definitions, and for docstri
   to `Theorem_Ks_J73Full_tau`), `Theorem_Cubic_L_Bound` (1) and Section 9.6 (8).
 * **Generator.**  `P2Check/FindProofsV25.lean` is the finder of version 2.4 (`tools/axioms/FindProofs.lean`), run on
   the environment of `CapsetPaper/V25/All.lean`, with the 61 added statements in its list `extraStmts`.
+
+### Version 2.6
+
+* **Axioms.**  The five new files `AxiomsCheck/OddCycleAxioms.lean`, `IntegrationShape.lean`, `SevenAxioms.lean`,
+  `SevenIntegrationShape.lean` and `V26ClosedAxioms.lean` contain 41 `#print axioms` lines (38 distinct declarations:
+  `theorem_8_31`, `Seven.theorem_8_34_i` and `Seven.theorem_8_34_ii` appear twice).  They cover the theorem of each of
+  the 10 added statements, the theorems `*_of` that `CapsetPaper/V26/Closed.lean` closes, the checkers and lifts of
+  the certificates, `census_cover`, `census_counts` and `tau_le_add`.
+  All 41 report only `propext`, `Classical.choice` and `Quot.sound`, or a subset (one declaration depends on no axiom).
+* **Exact-type check** (`tools/axioms/TypeCheckV26.lean`, generated by `tools/axioms/gen_typecheck_v26.py` from the
+  output of `P2Check/FindProofsV26.lean`): all 10 added statements are proved by a theorem of exactly
+  their type (`AUDIT EXACT`).
+* **Earlier checks in the build of version 2.6:**
+  AllChecks 120 of 120 standard, TypeCheck 100 of 100 and TypeCheckV25 61 of 61 `AUDIT EXACT`, and all 257 lines of the
+  version 2.5 axiom files standard.
+* **Statement files.**  `tools/check_statements_v26.sh` checks the 33 files of `tools/STATEMENT_HASHES.txt`, the 10 of
+  `tools/STATEMENT_HASHES_V25.txt` and the 5 of `tools/STATEMENT_HASHES_V26.txt`:
+  `statement files unchanged (48)`.
+* **Forbidden constructs.**  `tools/check_forbidden_v25.sh` covers every Lean folder of version 2.6:
+  `no forbidden constructs in 4893 files`.
+* **Generated modules.**  The 1,795 modules listed in `GENERATED.sha256` were regenerated from `data/` by
+  `gen/run_gen.py` in the build of version 2.6 and matched the list byte for byte.
+* **The 10 added statements** (`FORMALIZATION.md` §10.2): `PartII.Theorem_8_31`, `PartII.Corollary_8_32`,
+  `PartII.Corollary_8_32_tau`, `PartII.Theorem_H15_Discharge`, `PartII.TheoremC_noH15`, `PartII.Corollary_8_7_noH15`,
+  `PartII.Seven.Theorem_8_34_i`, `_ii`, `_iii` and `_iii_partial` (namespace `CapsetPaper`).
+* **Generator.**  `P2Check/FindProofsV26.lean` is the finder of version 2.4, run on the environment of
+  `CapsetPaper/V26/All.lean`, with the 10 added statements after the marker "statements added in package version 2.6"
+  in its list `extraStmts`.

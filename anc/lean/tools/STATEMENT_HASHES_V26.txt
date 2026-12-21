@@ -1,0 +1,7 @@
+# SHA-256 of the files that define the statements added in package version 2.6 (Seven/Census.lean is generated;
+# its hash is also in GENERATED.sha256).  Check (from the project root): tools/check_statements_v26.sh
+14e99f79ad179a17592f42b8b73030d70e73b2b4e7392126bed0891c72f0954e  CapsetPaper/PartII/OddCycle/Defs.lean
+742f40db80320645eb307c4a903daba8ca06b67d5b3c9bed71095beee1eb13c1  CapsetPaper/PartII/Seven/Main.lean
+2d052b1eb325aceec72a1edffc0795ed4f3b3338be660edb5a2d7b41c40f6247  CapsetPaper/PartII/Seven/Full.lean
+2fa2db901e87738ef8136e3228a598c2ea925099283b1897fea3fedb9c89dc5d  CapsetPaper/V26/Closed.lean
+db9f66b8c8741514420f99d7202c35cc96c3512af16da06075f90ffee36536f3  CapsetPaper/PartII/Seven/Census.lean

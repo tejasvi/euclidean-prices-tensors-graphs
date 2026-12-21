@@ -11,7 +11,9 @@ Version 6 keeps every theorem-like number of version 5 and adds results that pac
 version 2.4 adds Lean bridges that derive H5, H6, H7 and H9 from restated theorems of OpenAI's Lean library (§8).
 Versions 7 and 8 keep every theorem-like number of version 6; version 7 adds Lemma 8.36 and Section 9.6, and
 version 8 adds Section 8.8.  Package version 2.5 proves Theorem 8.3 and formalizes most results added in
-versions 3–8 (§9).
+versions 3–8 (§9).  Package version 2.6 changes no paper version: it formalizes Theorem 8.31, Corollary 8.32 and,
+for the census of version 5, Theorem 8.34, and proves H15; this goes beyond what Appendix B of version 8
+describes, and §10 is authoritative for it.
 The document lists:
 1. the paper-to-Lean key;
 2. the named hypotheses;
@@ -23,7 +25,8 @@ The document lists:
 7. the changes of version 5;
 8. the changes of version 6: the bridges for H5, H6, H7 and H9;
 9. versions 7 and 8, and package version 2.5: Theorem 8.3, Sections 7.5–7.7, 8.6, 8.8 and 9.6, and
-   Lemmas 8.33 and 8.36.
+   Lemmas 8.33 and 8.36;
+10. package version 2.6: Theorem 8.31, Corollary 8.32, Theorem 8.34 (census of version 5) and the proof of H15.
 
 Building and checking are described in `README.md`.  Lean names are given relative to the
 namespace `CapsetPaper`, and file paths relative to `CapsetPaper/`.
@@ -33,7 +36,7 @@ namespace `CapsetPaper`, and file paths relative to `CapsetPaper/`.
 Each statement is a `def … : Prop` in a statement file, frozen before the proofs; its SHA-256 is in
 `tools/STATEMENT_HASHES.txt`.  A theorem proves it with exactly that type.  This is checked by
 `tools/axioms/TypeCheck.lean`: all 100 statements with a theorem, including the two added in
-version 2 and the six added in version 4, report `AUDIT EXACT`; the 101st statement, Theorem 8.3, is H14 (version 5 proves it on paper, in Appendix C; in packages 2.2–2.4 it remains a named hypothesis, §7, and package 2.5 proves it from H3, §9).  Package 2.5 adds 61 statements, listed in §9.  The hypotheses column lists the premises of the statement: the
+version 2 and the six added in version 4, report `AUDIT EXACT`; the 101st statement, Theorem 8.3, is H14 (version 5 proves it on paper, in Appendix C; in packages 2.2–2.4 it remains a named hypothesis, §7, and package 2.5 proves it from H3, §9).  Package 2.5 adds 61 statements, listed in §9, and package 2.6 adds 10, listed in §10.  The hypotheses column lists the premises of the statement: the
 named hypotheses of §2 below, written `H1`–`H15`, and the computational hypotheses `ConeCert`,
 `Search4D` and `B45Unsat`.
 
@@ -81,14 +84,14 @@ become 8.11–8.15.  The Lean identifiers keep the version 1 numbers, so for exa
 
 | paper (v2) | statement | theorem | hypotheses | file |
 |---|---|---|---|---|
-| Theorem C | `PartII.TheoremC` | `theoremC` | H1, H5, H6, H13–H15 | `PartII/TheoremC.lean` |
+| Theorem C | `PartII.TheoremC` | `theoremC` | H1, H5, H6, H13–H15 (package 2.6: without H15, `PartII.TheoremC_noH15`, §10) | `PartII/TheoremC.lean` |
 | Proposition 8.2 | `PartII.Proposition_8_2` | `prop_8_2` | H13 | `PartII/Prop82.lean` |
 | Theorem 8.3 | `PartII.Theorem_8_3` | assumed in packages 2.2–2.4: it is H14 (`∀ K, H_zhou K`); package 2.5: `PartI.QH.partII_theorem_8_3_of_H_field` (§9) | H14; package 2.5: H3 (§9) | package 2.5: `PartI/QH/NoZhou.lean`, `PartII/Zhou/Main.lean` |
 | Proposition 8.4 | `PartII.Proposition_8_4` | `prop_8_4` | H1, H5, H6, H14 | `PartII/Prop84.lean` |
 | Lemma 8.5 | `PartII.Lemma_8_5` | `PartII.lemma_8_5` | — | `PartII/Lemma85.lean` |
 | Theorem 8.6 (i) | `PartII.Theorem_8_6_i` | `PartII.theorem_8_6_i` | — | `PartII/Theorem86CAT.lean` |
 | Theorem 8.6 (ii) | `PartII.Theorem_8_6_ii` | `theorem_8_6_ii` | H1, H5, H6, H13, H14 | `PartII/Theorem86ii.lean` |
-| Corollary 8.7 | `PartII.Corollary_8_7` | `corollary_8_7` | H1, H5, H6, H13, H14; H15 for three graphs | `PartII/Cor87.lean` |
+| Corollary 8.7 | `PartII.Corollary_8_7` | `corollary_8_7` | H1, H5, H6, H13, H14; H15 for three graphs (package 2.6: without H15, `PartII.Corollary_8_7_noH15`, §10) | `PartII/Cor87.lean` |
 | Lemma 8.9 | `PartII.Lemma_8_9` | `PartII.lemma_8_9` | — | `PartII/Lemma89.lean` |
 | Proposition 8.10 (Proposition L) | `PartII.Proposition_L` (`PartII/PropLStatement.lean`) | `PartII.proposition_L` | — | `PartII/PropLProof.lean` |
 | Proposition 8.11 (a) | `PartII.Proposition_8_10_a` | `prop_8_10_a` | H14 (upper bound only) | `PartII/G10.lean` |
@@ -203,7 +206,7 @@ H1–H12 are stated in §2.3 of the paper (file `Hyp/PartI.lean`), and H13–H15
 | H12 | Square matrix multiplication | [N, Cor 1.2] | `H_square K`: `R̃(T_n) = n^{9/4}` for `n ≥ 2` (used by no formalized statement) |
 | H13 | Rectangular exponent | Lean library of [N], `…Rectangle.Consequences.minimum` | `H_rect K`: `exp ω(ln i, ln j, ln k) ≤ R̃(mmTensor i j k)` for positive `i, j, k` (the full equality is `H_rect_full`, not assumed) |
 | H14 | Zhou's quadratic mass inequality | [Zhou26, Lemma 5.1]; paper Theorem 8.3, proved in Appendix C of version 5 (not formalized before package 2.5; package 2.5 proves it, §9) | `H_zhou K`: `C(d_F) ≤ 1 ∧ 1 = δ_F(V)` for every spectral point `F` on a finite `V` (`τ(K_N) ≤ N²/4` is `H_zhou_KN`, used by no formalized statement) |
-| H15 | Odd cycles with attached bipartite graphs | [WCLG26, Cor 21]; version 5 replaces it by certificates (§7) | `H_wclg K`: for `G` an odd cycle with attached bipartite subgraphs as in the paper and a cycle vertex meeting no attached edge, `τ(G) = L(G) = ω(|E| − 2, 1, 1)` |
+| H15 | Odd cycles with attached bipartite graphs | [WCLG26, Cor 21]; version 5 replaces it by certificates (§7); package 2.6 proves it (§10) | `H_wclg K`: for `G` an odd cycle with attached bipartite subgraphs as in the paper and a cycle vertex meeting no attached edge, `τ(G) = L(G) = ω(|E| − 2, 1, 1)` |
 
 Package 2.5 adds two named hypotheses for cited theorems (§9.3): `PartII.HasLargeSetSTS`, the existence of large
 sets of Steiner triple systems [Lu83, Lu84, Teirlinck91], for the Johnson graphs among the examples after
@@ -484,7 +487,7 @@ document and `README.md`.  Version 5 changes the paper in four ways that bear on
   `paw ⊔ K₂` with exact box certificates (ancillary directory `graphs/disc3/`, also in `certificates/disc3/` of this package) instead of
   [WCLG26, Cor 21].  The certificates are not checked in Lean; the Lean statements of Theorem C
   (`PartII.TheoremC`, for every graph) and of Corollary 8.7 (for the three graphs) still take `H_wclg`
-  (H15).
+  (H15).  (Package 2.6 checks the certificates of `K₃ ⊔ K₂` in the proof of Theorem 8.31 and proves H15, §10.)
 * **Sources of H4 and H9.**  Version 5 cites [E, Thm 3.1(2)] for H4, states `|J| ≥ 2` and integer
   `h` (as `H_star` does: `h : ℕ`, `1 ≤ h`; the statement is vacuous for `|J| ≤ 1`), and cites [A, Thm 4.2]
   for H9.  `H_star` and `H_patch` are unchanged.
@@ -495,9 +498,12 @@ document and `README.md`.  Version 5 changes the paper in four ways that bear on
 Not formalized (new in version 5) in packages 2.2–2.4: Lemma 8.26, Proposition 8.27, Corollaries 8.28–8.30
 (resistance and hardness), Section 8.7 (Theorem 8.31, Corollary 8.32, Lemma 8.33, Theorem 8.34, Remark 8.35)
 and Appendix C.  Package 2.5 formalizes Lemma 8.26, Proposition 8.27, Corollary 8.28, the reductions of
-Corollaries 8.29 and 8.30, Lemma 8.33 and, in part, Appendix C (§9).  Their computations are in the ancillary directories `graphs/colour/`, `graphs/thmG/`,
-`graphs/census7/` and `graphs/disc3/`, with their own checkers; the last three are also in the folder
-`certificates/` of this package, as data that Lean does not check.
+Corollaries 8.29 and 8.30, Lemma 8.33 and, in part, Appendix C (§9).  Package 2.6 formalizes Theorem 8.31,
+Corollary 8.32 and, for the census of version 5, Theorem 8.34 (§10).  Their computations are in the ancillary
+directories `graphs/colour/`, `graphs/thmG/`, `graphs/census7/` and `graphs/disc3/`, with their own checkers; the
+last three are also in the folder `certificates/` of this package, as data that Lean does not check before package
+2.6 (package 2.6 checks the certificates of `graphs/census7/` and those of `graphs/thmG/` and of `K₃ ⊔ K₂` that the proof of
+Theorem 8.31 uses: 105 leaves from 12 of the 16 files of `graphs/thmG/`, §10).
 
 ## 8. Version 6
 
@@ -736,7 +742,8 @@ Theorem 8.3, the Lean statement has the premise H14 (§9.3).
 | Lemma 8.33 | `Lemma_8_33` | `lemma_8_33` | — | `Random/SevenLemmas.lean` |
 | Lemma 8.36 | `Lemma_8_36` | `lemma_8_36` | — | `Random/SevenLemmas.lean` |
 
-Statements in `Random/Defs.lean`.  Theorems 8.31 and 8.34, Corollary 8.32 and Remark 8.35 are not formalized.
+Statements in `Random/Defs.lean`.  Theorems 8.31 and 8.34, Corollary 8.32 and Remark 8.35 are not formalized in
+package 2.5 (package 2.6 formalizes the first three, Theorem 8.34 for the census of version 5, §10).
 
 #### Part II, Section 8.8 (namespace `PartII`)
 
@@ -798,7 +805,7 @@ Statements in `KsDecomp/Defs.lean` (8.37–8.44) and `KsDecomp/PtolemyJ73Defs.le
   paper too assumes H3.
 * **H15** is unchanged: where the paper uses box certificates for the three disconnected graphs of Corollary 8.7,
   Lean takes the special case of [WCLG26, Corollary 21] stated as `H_wclg` (H15), in `PartII.TheoremC` and in
-  Corollary 8.7 for these graphs (§7).
+  Corollary 8.7 for these graphs (§7).  (Package 2.6 proves H15, §10.3.)
 * **Two cited theorems enter as new named hypotheses**, in addition to those of §2:
   `PartI.QH.H_liu_odd_first` and `PartII.HasLargeSetSTS`.  No theorem of §9.2 other than those named below uses
   them.
@@ -958,7 +965,8 @@ The conventions of §3 apply.  In addition:
 ### 9.5 Not formalized
 
 * **Section 8.7:** Theorems 8.31 and 8.34 and Corollary 8.32 (computer-assisted); their certificates are checked
-  only by the programs in the paper's ancillary files.  Remark 8.35.
+  only by the programs in the paper's ancillary files.  Remark 8.35.  (Package 2.6 formalizes Theorems 8.31 and
+  8.34 and Corollary 8.32, Theorem 8.34 for the census of version 5, §10.)
 * **Corollary 8.39, last sentence:** "In particular, the strictness hypothesis in Theorem 8.38 cannot be weakened
   to ordinary negative type."  Lean states `SDP(J(7,3)) = κ_m(J(7,3)) = 525/4` and the strict inequalities, but
   not that a pseudometric of negative type attains `525/4` (Theorem 8.18 gives only the upper bound).
@@ -1000,7 +1008,8 @@ The conventions of §3 apply.  In addition:
   uniform bound in Remark 7.9.
 * **Census certificates.**  The folder `certificates/` is that of package 2.3 (§7): its `census7/` holds the census
   of version 5 (59 graphs with box certificates, 27 left open).  The census of version 8 (83 graphs with box
-  certificates, 3 left open) is in the paper's ancillary files, not in this package.  Lean checks neither.
+  certificates, 3 left open) is in the paper's ancillary files, not in this package.  In package 2.5 Lean checks
+  neither; package 2.6 checks the certificates of version 5 (§10).
 
 ### 9.6 Classical results proved in the added modules
 
@@ -1053,3 +1062,203 @@ Lean 4.35.0 and Mathlib v4.35.0 (`56a005855ea1`), as in `README.md` §2.  The co
   `Θ(C̄₇) ≥ 35^{1/5}` in Corollary 9.18; for Proposition 8.22, that the Petersen graph is not 3-edge-colourable, an
   integer `LDLᵀ` certificate for `κ_m(Λ(P)) = 45/2` and a colouring with `L ≥ 64/3`; for Corollary 8.39, a rank-14
   projection and a unit-propagation refutation; for Theorem 8.48, the colouring with `L(J(7,3)) ≥ 648/5`.
+
+## 10. Package 2.6
+
+Package version 2.6 is a software release.  The paper is unchanged: it is version 8, and this section uses its
+numbering.  Package 2.6 keeps every file of version 2.5 byte for byte, except `README.md` and this document, and adds
+the files of §10.1.  It formalizes:
+* Theorem 8.31, without hypotheses, including its computer-assisted part;
+* Corollary 8.32, with its statement on `τ`;
+* a proof of H15 (`H_wclg`) from H1, H5, H6, H13 and H14, so that Theorem C and Corollary 8.7 no longer need H15;
+* Theorem 8.34 **for the census of version 5 of the paper** (§10.4): part (i) for its 752 graphs, part (ii) for the
+  59 graphs with box certificates of version 5, and part (iii) for 826 graphs.
+
+**Relation to Appendix B.**  Appendix B of version 8 says that Theorems 8.31 and 8.34 and Corollary 8.32 are not
+formalized, that their certificates are checked only by the programs in the ancillary files, and that Lean takes a
+special case of [WCLG26, Corollary 21] as a named hypothesis for three disconnected graphs.  Package 2.6 goes beyond
+that description: Theorem 8.31 and Corollary 8.32 are formalized in full, Theorem 8.34 in the form of version 5, and
+H15 is proved.  For package 2.6 this section is authoritative where it differs from Appendix B or from §§1–9.
+
+### 10.1 Files
+
+| path | content |
+|---|---|
+| `PartII/OddCycle/` | Theorem 8.31, Corollary 8.32 and the proof of H15; 29 modules: `Defs` (statements), `WindowCert`, `Region`, `Regions`, `Localize`, `Cycle`, `Frame`, `Windows`, `SmallCases`, `CaseI`, `CaseII`, `K3K2`, `Theorem831`, `Corollary832`, `H15`, `Main`, and 13 certificate modules in `Certs/` |
+| `PartII/Seven/` | Theorem 8.34; 11 hand-written modules (`Basic`, `PartI`, `BoxBasic`, `WBox`, `WBoxC`, `WAssemble`, `Main`, `Full`, `Cover`, `Subadd`, `SubaddBasic`) and 1,795 generated modules, which ship with the package (§10.6) |
+| `V26/Closed.lean` | the closed theorems of §10.3 and the statements `TheoremC_noH15`, `Corollary_8_7_noH15` |
+| `V26/All.lean` | imports `V25/All.lean`, every hand-written module added in 2.6 and `V26/Closed.lean`; `lake build CapsetPaper.V26.All` builds these and all their dependencies, generated modules included, and checks that the added modules coexist with versions 2.4 and 2.5 (no name collisions); `OAIBridge/`, `AllChecks`, the `Check` modules and the check files outside `CapsetPaper/` are built or run separately (`README.md` §3) |
+| `../AxiomsCheck/` | five new files: `OddCycleAxioms`, `IntegrationShape`, `SevenAxioms`, `SevenIntegrationShape`, `V26ClosedAxioms` (41 `#print axioms` lines, 38 distinct declarations) |
+| `../P2Check/FindProofsV26.lean` | the finder of version 2.4, run on the environment of `V26/All.lean`, with the 10 statements added in 2.6 after the marker "statements added in package version 2.6" |
+| `../data/` | the data of the census of version 5: a byte-identical copy of 392 of the 403 files of `certificates/census7/` (all except its README, its `SHA256SUMS`, its checkers and their recorded outputs, but with `box/r53_verify.py`, which the generator imports; `certificates/census7/SHA256SUMS` covers the same bytes) |
+| `../gen/` | `run_gen.py`, `gen_box7.py`, `gen_box_lib.py`: the generators of the 1,795 modules (§10.6); `FULL`: the targets of the dependency list that `run_gen.py` writes |
+| `../GENERATED.sha256` | SHA-256 of the 1,795 generated modules |
+| `../tools/` | `STATEMENT_HASHES_V26.txt`, `check_statements_v26.sh`, `axioms/gen_typecheck_v26.py`, and the files it reads and writes, `axioms/find_proofs_v26.out` and `axioms/TypeCheckV26.lean` (both ship, as in 2.5) |
+
+* **Statements.**  The 10 statements added in 2.6 are `def … : Prop` in `PartII/OddCycle/Defs.lean` (Theorem 8.31,
+  Corollary 8.32, the proof of H15), `PartII/Seven/Main.lean` and `PartII/Seven/Full.lean` (Theorem 8.34), and
+  `V26/Closed.lean` (`TheoremC_noH15`, `Corollary_8_7_noH15`).  Theorem 8.34 uses the census graphs and index lists
+  of the generated `PartII/Seven/Census.lean`.  The SHA-256 sums of these five files are in
+  `tools/STATEMENT_HASHES_V26.txt`; that of `Census.lean` is also in `GENERATED.sha256`.
+* **Numbering.**  The identifiers carry the numbers of version 8 (`Theorem_8_31`, `Corollary_8_32`,
+  `Seven.Theorem_8_34_i`, …).  The statement docstrings of Theorem 8.34 cite the paper's label but not the version of
+  the census; the census is that of version 5 (§10.4).  Some docstrings are true only of the census of version 5
+  ("all graphs" of part (iii) in `Seven/Full.lean` and the 59 graphs of part (ii) and the 27 open graphs in
+  `Seven/Census.lean`, both hashed, and those of `Seven/Cover.lean`); in version 8, part (ii) has 83 graphs, part (iii) 850 and Remark 8.35
+  lists 3.
+* **Generators not in the package.**  The certificate modules of `PartII/OddCycle/Certs/`, `Regions.lean`,
+  `SmallCases.lean` and `K3K2.lean` were generated from the paper's ancillary data (`graphs/thmG/`, `graphs/disc3/`) by
+  scripts that are not part of the package; the docstrings of `Regions.lean` and `SmallCases.lean` name them.  The kernel checks every certificate in them.
+
+### 10.2 Paper-to-Lean key
+
+| paper | statement | theorem | hypotheses | file |
+|---|---|---|---|---|
+| Theorem 8.31 | `PartII.Theorem_8_31` | `PartII.theorem_8_31` | — | `PartII/OddCycle/Main.lean` |
+| Corollary 8.32, the values of `L`, `κ`, `κ_P` (from its proof) | `PartII.Corollary_8_32` | `PartII.corollary_8_32` | — | `V26/Closed.lean` |
+| Corollary 8.32 | `PartII.Corollary_8_32_tau` | `PartII.corollary_8_32_tau` | H1, H5, H6, H13, H14 | `V26/Closed.lean` |
+| H15 (no paper number) | `PartII.Theorem_H15_Discharge` | `PartII.theorem_H15_discharge` | H1, H5, H6, H13, H14 | `V26/Closed.lean` |
+| Theorem C without H15 | `PartII.TheoremC_noH15` | `PartII.theoremC_noH15` | H1, H5, H6, H13, H14 | `V26/Closed.lean` |
+| Corollary 8.7 without H15 | `PartII.Corollary_8_7_noH15` | `PartII.corollary_8_7_noH15` | H1, H5, H6, H13, H14 | `V26/Closed.lean` |
+| Theorem 8.34 (i), census of version 5 | `PartII.Seven.Theorem_8_34_i` | `PartII.Seven.theorem_8_34_i` | — | `PartII/Seven/Main.lean` |
+| Theorem 8.34 (ii), census of version 5 | `PartII.Seven.Theorem_8_34_ii` | `PartII.Seven.theorem_8_34_ii` | — | `PartII/Seven/Main.lean` |
+| Theorem 8.34 (iii), census of version 5 | `PartII.Seven.Theorem_8_34_iii` | `PartII.Seven.theorem_8_34_iii` | H1, H5, H6, H13, H14 | `V26/Closed.lean` |
+| — without the three graphs of `subaddIdx` | `PartII.Seven.Theorem_8_34_iii_partial` | `PartII.Seven.theorem_8_34_iii_partial` | H1, H5, H6, H13, H14 | `V26/Closed.lean` |
+
+* **Statements:** `PartII/OddCycle/Defs.lean` (the first four), `V26/Closed.lean` (the two without H15),
+  `PartII/Seven/Main.lean` (8.34 (i), (ii) and the partial (iii)), `PartII/Seven/Full.lean` (8.34 (iii)).
+* **Theorems taking package results as arguments.**  `corollary_8_32_of`, `corollary_8_32_tau_of`,
+  `theorem_H15_discharge_of`, `Seven.theorem_8_34_iii_of` and `Seven.theorem_8_34_iii_partial_of` take
+  Propositions 8.2 and 8.4 and the two facts `L ≤ κ` (graphs with an edge) and `κ ≤ κ_P` as arguments, so that their
+  modules do not import the box certificates of Part II.  `V26/Closed.lean` applies them to the package's proofs
+  `prop_8_2`, `prop_8_4`, `Colour.L_le_kappa` and `Colour.kappa_le_kappaP`.  `TheoremC_noH15` and
+  `Corollary_8_7_noH15` are proved from `theoremC`, `corollary_8_7` and `theorem_H15_discharge`.
+* **Side checks, not used by the proofs:** `PartII.Seven.census_cover` and `census_counts` (the partition of the
+  census, `PartII/Seven/Cover.lean`).
+* **Further results used in the proofs:** `PartII.Seven.tau_le_add` (subadditivity of `τ` over edge partitions, over
+  every field, `PartII/Seven/Subadd.lean`); `PartII.OddCycle.k3k2_ptolemaic_bound` (the case `K₃ ⊔ K₂` of
+  Theorem 8.31, `PartII/OddCycle/K3K2.lean`).
+
+### 10.3 Hypotheses
+
+* **H15 is proved.**  `theorem_H15_discharge` derives `H_wclg K` (H15) from `H_calc K`, `H_geod K`, `H_cat K`,
+  `H_rect K` and `H_zhou K` (H1, H5, H6, H13, H14), through Theorem 8.31 and Corollary 8.32.  `TheoremC_noH15` and
+  `Corollary_8_7_noH15` are the statements `PartII.TheoremC` and `PartII.Corollary_8_7` without the premise H15.  So
+  the substitution of [WCLG26, Corollary 21] for the box certificates of the three disconnected graphs of
+  Corollary 8.7 (§§7, 9.3) is no longer needed: in package 2.6 Theorem C and Corollary 8.7 hold with the hypotheses
+  of the paper, H14 standing in for H3 as in every statement that uses Theorem 8.3 (§9.3).  The statements
+  `PartII.TheoremC` and `PartII.Corollary_8_7` themselves are unchanged and still take H15.
+* **H14.**  The statements on `τ` of §10.2 take `H_zhou K` (H14) where version 8 lists H3, as in §9.3; Theorem 8.3
+  is proved in package 2.5.
+* **Theorem 8.34 (iii)** assumes H1, H5, H6, H13 and H14 for every graph, as the paper's part (iii) does, with H14
+  in place of H3.
+* Theorems 8.31, 8.34 (i), (ii) and the values of `L`, `κ`, `κ_P` in Corollary 8.32 take no hypothesis.  No named
+  hypothesis and no computational hypothesis is added.
+
+### 10.4 Differences in form
+
+**Theorem 8.31.**
+* "Contains an odd cycle" is the existence of a closed walk `c` with `c.IsCycle` and odd length.  `L_N` is
+  `oddCycleBound N = N − 1 + 1/(4(N − 2))`, with `N` the number of edges.
+* The first claim is stated for every Ptolemaic pseudometric (`IsPseudometric`, `IsPtolemaic`), the second is
+  `kappaP G ≤ L_N`.
+* "Unless `G` is `K₃ ⊔ K₂` with isolated vertices" is `¬ Nonempty (G.induce (nonIsolated G) ≃g graphK3K2)`, the
+  encoding used by `IsWCLGCase` (§3).  "Ptolemy's inequality holds on the quadruples that contain one longest edge" is
+  `IsLongestEdgePtolemaic G d`: a pseudometric with some longest edge `uv` such that the three Ptolemy inequalities
+  hold on `{u, v, x, y}` for all `x, y`.
+* The proof differs from the written proof without changing the statement: it uses any odd cycle (through the
+  longest edge in Case I), not a shortest one; it handles every triangle through the longest edge, and `K₃`, with one
+  hand-written leaf certified for every `N ≥ 3`, and does not use Theorem 8.6; and it uses 103 of the 105 transcribed
+  leaves (two windows are checked but not needed).
+
+**Corollary 8.32.**
+* `Corollary_8_32` states `L = κ = κ_P = L_N` under the degree-2 condition with no hypothesis; the paper states the
+  chain only with `τ`, and the values of `L`, `κ` and `κ_P` follow from its proof.
+* `Corollary_8_32_tau` is the paper's statement with H14 for H3.  A vertex `c` of degree 2 with `G − c` bipartite is
+  `(G.neighborFinset v).card = 2` and `(G.induce {x | x ≠ v}).Colorable 2`.
+
+**Theorem 8.34.**
+* **The census is that of version 5.**  `Seven.g7 k` is graph `G7.k` of `data/r42_certificates.json`, with its edge
+  list generated into `Seven/Census.lean`; the index lists `metricIdx` (752 graphs), `boxIdx` (59), `cbar7Idx`
+  (`G7.816`), `subaddIdx` (3), `degTwoIdx` (11) and `openIdx` (27) are the classes of `data/census7_partition.json`,
+  the partition of version 5.
+  * Part (i) covers the same 752 graphs as version 8.
+  * Part (ii) covers the 59 graphs of version 5 (`boxCatIdx = [30, 40, 145, 382]` for the four with CAT(0)
+    configurations).  Version 8 lists 83 graphs; the 24 graphs added in versions 7 and 8 are not formalized (§10.5).
+  * Part (iii) covers 826 graphs: those of (i) and (ii), `G7.816`, `G7.27`, `G7.225`, `G7.768` and the eleven graphs
+    of Corollary 8.32.  Version 8 covers 850.
+* `census_cover` and `census_counts` check by kernel `decide` that every `k < 853` lies in one of the six lists and
+  that their lengths are 752, 59, 1, 3, 11 and 27, which sum to 853; that each graph is listed exactly once is a
+  counting consequence, not a single Lean statement.
+* That the 853 graphs are connected, pairwise non-isomorphic, and all the connected graphs on seven vertices is
+  checked by the ancillary verifier, not in Lean.
+* "`G` is one of the graphs" is read up to isomorphism: `Nonempty (G ≃g g7 k)` for a graph on any finite `V : Type`.
+* In part (ii) the certificates bound the edge sum by the constant `L(G)` of the certificate file, and a map attaining
+  that value shows that it is at most `L(G)`; `L(Q, w_Q) = L(G)` for the false-twin quotients is not needed.  The
+  16 graphs certified through a quotient use a lift (`WBox.twin_lift`, `WBox.cat_twin_lift`) that treats all classes
+  of false twins at once; it does not use `Lemma_8_33`.
+* For `G7.27`, `G7.225` and `G7.768` the proof bounds `κ_P` of each part of the edge partition on all seven vertices
+  and uses `tau_le_add`; it needs neither Theorem 8.6 (ii) nor the invariance of `τ` under isolated vertices.
+* `Theorem_8_34_iii_partial` is part (iii) without the three graphs of `subaddIdx`.
+
+### 10.5 Not formalized
+
+The list of §9.5 applies, except that Theorems 8.31 and 8.34 and Corollary 8.32 are now formalized, Theorem 8.34 in
+the form of version 5.  In addition:
+* **Theorem 8.34, versions 7 and 8.**  The 24 graphs added to part (ii) in versions 7 and 8, some of whose certificates
+  use frames with extra vertices, delegated leaves or three-point rows, and hence the corresponding 24 graphs of
+  part (iii).  In Lean, `openIdx` still lists the 27 graphs left open in version 5.
+* **Remark 8.35** and the census itself (§10.4).
+* **Generated modules.**  The generators are Python programs; the modules they write are checked by the kernel, and
+  `GENERATED.sha256` ties them to the recorded build (§10.6).
+
+### 10.6 Generated modules and data
+
+* **Theorem 8.34.**  The 1,795 generated modules under `PartII/Seven/` ship with the package, like the generated
+  certificate modules of Part II of earlier versions; `GENERATED.sha256` lists their SHA-256 sums.
+  `python3 -B gen/run_gen.py .` (with `gen/gen_box7.py` and `gen/gen_box_lib.py`, standard library only) writes them
+  from `data/`.  Running it is a reproduction check, not a step of the build: `README.md` §3 regenerates them in a
+  copy of the package without them and compares the result with `GENERATED.sha256`.  `run_gen.py` also writes a
+  dependency list `DEPS.txt` at the root of the tree it runs in, which the package does not use.  The build of
+  version 2.6 regenerated all 1,795 modules, and they matched `GENERATED.sha256` byte for byte.  The modules are:
+  * `Census.lean`: the 853 edge lists and the index lists;
+  * `IdCerts0.lean` … `IdCerts11.lean`, `AllCerts.lean`: the 752 identity certificates of part (i);
+  * `Box7/…` (1,775 modules) and `PartIIU.lean`, `PartIIW.lean`, `PartIIC.lean`: the box certificates of part (ii),
+    386 trees with 17,168 leaves (43 graphs directly, 12 through a false-twin quotient with Ptolemaic rows, 4 through a
+    quotient with the CAT(0) rows);
+  * `DegTwo.lean`, `Subadd7.lean`, `CBar7.lean`: the data of part (iii) for the eleven graphs of Corollary 8.32, for
+    `G7.27`, `G7.225`, `G7.768`, and for `G7.816 = C̄₇` (which uses the package's box certificates of `C̄₇`).
+* **Theorem 8.31.**  105 leaf certificates transcribed from 12 certificate files of the paper's ancillary data
+  (`graphs/thmG/`, also in `certificates/thmG/` of this package), one hand-written leaf (`Certs/Tri.lean`), and 88
+  region certificates (87 in `Regions.lean`, one in `Certs/Tri.lean`).  The case `K₃ ⊔ K₂` uses the three box files of
+  `graphs/disc3/` for that graph, checked with the package's box checker.
+* Every certificate is checked by the kernel (`decide`, `decide +kernel`); there is no `native_decide`.
+
+### 10.7 Build and checks
+
+Lean 4.35.0 and Mathlib v4.35.0 (`56a005855ea1`), as in `README.md` §2.  The commands are in `README.md` §3.
+* **Build.**  `lake build CapsetPaper.V26.All` builds the closure of version 2.5 (`V25/All.lean`) and every module
+  added in 2.6.  A clean build of all 4,890 modules, one `lean` process per file with at most 48 in parallel, covered
+  every Lean file of the package except the two version 2.4 tool scripts (`tools/axioms/FindProofs.lean`,
+  `tools/b45/export_b45.lean`) and `tools/axioms/TypeCheckV26.lean`:
+  all 4,890 compiled without error, in three passes on a shared machine (with at most 48, then 32, then 10 processes in
+  parallel; eleven modules stopped by an out-of-memory kill in the first pass were compiled again), in about 5 h 9 min of
+  wall-clock time in total and about 83 core-hours of CPU time, with 17.8 GiB for the largest module.
+* **Axioms.**  The five new check files contain 41 `#print axioms` lines (38 distinct declarations:
+  `theorem_8_31`, `Seven.theorem_8_34_i` and `Seven.theorem_8_34_ii` appear twice).
+  All 41 report only `propext`, `Classical.choice` and `Quot.sound`, or a subset (one declaration depends on no axiom).  The
+  checks of versions 2.4 and 2.5 give
+  the same results as before: AllChecks 120 of 120 standard, TypeCheck 100 of 100 and TypeCheckV25 61 of 61 `AUDIT EXACT`,
+  and all 257 lines of the version 2.5 axiom files standard (in all, 298 `#print axioms` lines in the check files, all
+  standard).
+* **Exact types.**  `tools/axioms/TypeCheckV26.lean`, generated by `tools/axioms/gen_typecheck_v26.py` from the
+  output of `P2Check/FindProofsV26.lean`, checks for each of the 10 added statements that its unconditional theorem
+  has exactly its type: all 10 report `AUDIT EXACT`.  For `Theorem_8_31` the check names
+  `OddCycle.oddCycle_bound_main`, the first unconditional proof in alphabetical order; `theorem_8_31` is defined as it,
+  with the same type.
+* **Statement files.**  `tools/check_statements_v26.sh` checks the 33 files of `tools/STATEMENT_HASHES.txt`, the 10 of
+  `tools/STATEMENT_HASHES_V25.txt` and the 5 of `tools/STATEMENT_HASHES_V26.txt`:
+  `statement files unchanged (48)`.
+* **Forbidden constructs.**  `tools/check_forbidden_v25.sh` already covers every Lean folder of package 2.6 (the new
+  folders `data/` and `gen/` contain no Lean file): `no forbidden constructs in 4893 files`.  There is no `sorry`, `admit`, `axiom`
+  declaration or `native_decide`.

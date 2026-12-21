@@ -1,0 +1,64 @@
+# The 59 box-certified graphs of Theorem 8.34(ii).
+# Columns: census graph; graph of the certificate files (suffix q: the weighted false-twin quotient, Lemma 8.33);
+# L; number of cases (one file per edge orbit); number of leaves; class of pseudometrics covered
+# (Ptolemaic, or configurations in CAT(0) spaces when rows (R3) occur).
+# graph    certified        L files leaves  class
+G7.30    G7.30q       169/24   5    577  CAT(0)
+G7.40    G7.40q       169/24   6   1159  CAT(0)
+G7.53    G7.53        169/24   9    165  Ptolemaic
+G7.61    G7.61q         25/4   6    102  Ptolemaic
+G7.64    G7.64q       169/24   6    169  Ptolemaic
+G7.65    G7.65q       225/28   5    111  Ptolemaic
+G7.78    G7.78q       225/28   4     54  Ptolemaic
+G7.113   G7.113q      169/24   7    158  Ptolemaic
+G7.145   G7.145q        49/6   5     62  CAT(0)
+G7.156   G7.156q        36/5   7    136  Ptolemaic
+G7.217   G7.217         25/4   4    124  Ptolemaic
+G7.228   G7.228         25/4   7    333  Ptolemaic
+G7.229   G7.229         25/4   5   1629  Ptolemaic
+G7.231   G7.231         25/4   5    160  Ptolemaic
+G7.232   G7.232         36/5   8    134  Ptolemaic
+G7.233   G7.233       169/24   6    167  Ptolemaic
+G7.234   G7.234       169/24   8    606  Ptolemaic
+G7.243   G7.243         36/5   5    109  Ptolemaic
+G7.244   G7.244         36/5   9    318  Ptolemaic
+G7.247   G7.247         36/5   9    152  Ptolemaic
+G7.270   G7.270       169/24   8    537  Ptolemaic
+G7.276   G7.276       225/28   8    308  Ptolemaic
+G7.284   G7.284       225/28   9    167  Ptolemaic
+G7.285   G7.285       225/28   6    450  Ptolemaic
+G7.303   G7.303         36/5   9    154  Ptolemaic
+G7.304   G7.304         36/5   9    242  Ptolemaic
+G7.308   G7.308         36/5   5     87  Ptolemaic
+G7.336   G7.336       169/24   3    294  Ptolemaic
+G7.345   G7.345      961/120   7    239  Ptolemaic
+G7.380   G7.380         36/5   6    231  Ptolemaic
+G7.381   G7.381q      225/28   6    113  Ptolemaic
+G7.382   G7.382q     961/120   4    125  CAT(0)
+G7.403   G7.403       169/24   6    706  Ptolemaic
+G7.404   G7.404       169/24   5    425  Ptolemaic
+G7.405   G7.405       169/24   7    262  Ptolemaic
+G7.415   G7.415      961/120   9    263  Ptolemaic
+G7.416   G7.416       225/28   9    523  Ptolemaic
+G7.420   G7.420       121/16   6    101  Ptolemaic
+G7.427   G7.427       121/16   6     99  Ptolemaic
+G7.434   G7.434       225/28  11    191  Ptolemaic
+G7.438   G7.438q      225/28   5     98  Ptolemaic
+G7.444   G7.444q        49/6   6     74  Ptolemaic
+G7.445   G7.445       225/28   7    249  Ptolemaic
+G7.482   G7.482q      169/24   6    430  Ptolemaic
+G7.483   G7.483       169/24   7    234  Ptolemaic
+G7.490   G7.490q        49/6   3    211  Ptolemaic
+G7.497   G7.497         49/6   4    354  Ptolemaic
+G7.643   G7.643     2209/240   7    135  Ptolemaic
+G7.662   G7.662q        64/7   4    100  Ptolemaic
+G7.663   G7.663         64/7   9    292  Ptolemaic
+G7.693   G7.693     2209/240   7    162  Ptolemaic
+G7.727   G7.727       169/24   6    755  Ptolemaic
+G7.743   G7.743       225/28   6    414  Ptolemaic
+G7.746   G7.746       225/28   6    196  Ptolemaic
+G7.750   G7.750         49/6   5    122  Ptolemaic
+G7.760   G7.760         64/7   5    176  Ptolemaic
+G7.795   G7.795         81/8  11    789  Ptolemaic
+G7.807   G7.807         81/8   8    149  Ptolemaic
+G7.814   G7.814         81/8   9    286  Ptolemaic

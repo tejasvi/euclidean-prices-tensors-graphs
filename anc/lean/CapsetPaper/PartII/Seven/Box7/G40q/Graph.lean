@@ -1,0 +1,71 @@
+module
+
+public import CapsetPaper.PartII.Seven.Box7.G40q.F0_All
+public import CapsetPaper.PartII.Seven.Box7.G40q.F1_All
+public import CapsetPaper.PartII.Seven.Box7.G40q.F2_All
+public import CapsetPaper.PartII.Seven.Box7.G40q.F3_All
+public import CapsetPaper.PartII.Seven.Box7.G40q.F4_All
+public import CapsetPaper.PartII.Seven.Box7.G40q.F5_All
+
+@[expose] public section
+
+namespace CapsetPaper.PartII.Seven.Box7.G40q
+
+open CapsetPaper.PartII CapsetPaper.PartII.Box CapsetPaper.PartII.Census CapsetPaper.PartII.Seven
+open CapsetPaper.PartII.Seven.WBox
+
+def reps : List (ℕ × ℕ) := [(0, 3), (0, 5), (1, 4), (1, 5), (2, 5), (4, 5)]
+
+def orbitList : List (ℕ × List ℕ) := [(0, []), (0, []), (0, [0, 1, 2, 3, 4, 5]), (0, []), (1, [0, 1, 2, 3, 4, 5]), (0, []), (0, []), (2, [0, 1, 2, 3, 4, 5]), (3, [0, 1, 2, 3, 4, 5]), (0, []), (0, []), (4, [0, 1, 2, 3, 4, 5]), (0, []), (1, [3, 1, 2, 0, 4, 5]), (5, [0, 1, 2, 3, 4, 5])]
+
+def orbit (k : ℕ) : ℕ × List ℕ := orbitList.getD k (0, [])
+
+theorem orbit_ok : orbitOK 6 adj reps orbit = true := by decide +kernel
+
+theorem wt_ok : ∀ u v : Fin 6, u < v → adj u v = true → wtOK 6 adj wp (orbit (pix 6 u v)).2 = true := by
+  decide +kernel
+
+theorem hfiles : ∀ j < reps.length, ∀ d : Fin 6 → Fin 6 → ℝ, CatRows d →
+    ∀ a b : Fin 6, (a : ℕ) = (reps.getD j (0, 0)).1 → (b : ℕ) = (reps.getD j (0, 0)).2 →
+      d a b = 1 → (∀ u v, Q.Adj u v → d u v ≤ 1) → wedge 6 adj wp d ≤ (Lc : ℝ) * Cq d := by
+  intro j hj
+  match j, hj with
+  | 0, _ => exact CapsetPaper.PartII.Seven.Box7.G40q.F0.file_ok
+  | 1, _ => exact CapsetPaper.PartII.Seven.Box7.G40q.F1.file_ok
+  | 2, _ => exact CapsetPaper.PartII.Seven.Box7.G40q.F2.file_ok
+  | 3, _ => exact CapsetPaper.PartII.Seven.Box7.G40q.F3.file_ok
+  | 4, _ => exact CapsetPaper.PartII.Seven.Box7.G40q.F4.file_ok
+  | 5, _ => exact CapsetPaper.PartII.Seven.Box7.G40q.F5.file_ok
+  | _ + 6, h => exact absurd h (by simp [reps])
+
+theorem quotient_bound : ∀ d : Fin 6 → Fin 6 → ℝ, CatRows d →
+    wedge 6 adj wp d ≤ (Lc : ℝ) * Cq d :=
+  wgraphC_bound_of_files Q adj hG wp Lc (by norm_num [Lc]) reps hfiles orbit orbit_ok wt_ok
+
+/-- Sections of the quotient map `Fin 7 → Fin 6` (one vertex of `G7.40` in each class). -/
+def sections : List (List ℕ) := [[0, 1, 3, 4, 5, 6], [0, 2, 3, 4, 5, 6]]
+
+theorem lift_ok : liftOK 7 6 (by norm_num) (g7 40) adj wp sections = true := by decide +kernel
+
+theorem lifted_bound : ∀ d : Fin 7 → Fin 7 → ℝ, IsCAT0Config d →
+    edgeSum (g7 40) d ≤ (Lc : ℝ) * Cq d :=
+  cat_twin_lift (m := 6) (by norm_num) (g7 40) adj wp sections (by decide) lift_ok Lc
+    quotient_bound (by norm_num [Lc])
+
+/-- A map attaining `Lc` on `G7.k` (so `Lc ≤ L(G7.k)`). -/
+def colCert : IdCert 7 := ⟨[(0, 4), (0, 6), (1, 5), (1, 6), (2, 5), (2, 6), (3, 6), (4, 6), (5, 6)], (169/24), [], [], [], [0, 0, 0, 0, 1, 1, 2]⟩
+
+theorem colCert_ok : ColOK colCert = true ∧ colCert.edges = g7E 40 := by decide +kernel
+
+/-- **Theorem 8.34 (ii)** for `G7.40` (weighted false-twin quotient `G7.40q`). -/
+theorem bound {d : Fin 7 → Fin 7 → ℝ} (hdc : IsCAT0Config d) :
+    edgeSum (g7 40) d ≤ L (g7 40) * Cq d := by
+  have hd := isPseudometric_of_config hdc
+  have h1 := lifted_bound d hdc
+  have h2 := L_ge_of_colOK colCert colCert_ok.1
+  rw [colCert_ok.2] at h2
+  exact h1.trans (mul_le_mul_of_nonneg_right h2 (Cq_nonneg hd.nonneg))
+
+end CapsetPaper.PartII.Seven.Box7.G40q
+
+end
