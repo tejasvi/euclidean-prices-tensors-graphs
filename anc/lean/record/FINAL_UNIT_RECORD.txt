@@ -1,0 +1,20 @@
+# The final unit (memory-only, against the recorded base and store only), 2026-12-25
+START 2026-12-25T10:11:27Z host the build machine
+CapsetPaper_PartII_V27_CensusV8 rc=0 start=2026-12-25T10:11:27Z end=2026-12-25T10:11:54Z
+CapsetPaper_PartII_V27_Main rc=0 start=2026-12-25T10:11:54Z end=2026-12-25T10:12:32Z
+AxiomsCheck_V27Axioms rc=0 start=2026-12-25T10:12:32Z end=2026-12-25T10:15:03Z
+ALLDONE 2026-12-25T10:15:03Z
+RAMJOB_DONE 2026-12-25T10:15:03Z
+# compiled sources (sha256)
+8d555076581809d05e3cf424ebbcc3962a554cfe734af7499b10b6b9195693a9  CapsetPaper/PartII/V27/CensusV8.lean
+d330e20fb8dcb2563504a8e46f6eb222bf14f6ca47fdf3d3f7bb4a8bcbd368aa  CapsetPaper/PartII/V27/Main.lean
+347e4b8f409d0a8acf57e93fa957a3a1755b6e434890f63cae727984185cea7d  AxiomsCheck/V27Axioms.lean
+# GBox the build linked
+005b71e938fd86167c61a664e66d946a4666cf0f234ba44593c13f2947242fed  CapsetPaper/PartII/V27/GBox.lean (compiled by the base unit)
+# forbidden-construct scan of V27/ and AxiomsCheck/
+FORBIDDEN_SCAN_DONE
+# outputs: CensusV8 0 bytes, Main 0 bytes, V27Axioms 32 lines (V27Axioms_output.txt)
+# CapsetPaper_PartII_V27_CensusV8: Elapsed (wall clock) time (h:mm:ss or m:ss): 0:26.63;Maximum resident set size (kbytes): 5302220;
+# CapsetPaper_PartII_V27_Main: Elapsed (wall clock) time (h:mm:ss or m:ss): 0:37.93;Maximum resident set size (kbytes): 5836952;
+# AxiomsCheck_V27Axioms: Elapsed (wall clock) time (h:mm:ss or m:ss): 2:30.50;Maximum resident set size (kbytes): 7366620;
+# lean search path in the unit: the Mathlib packages + out/build, which holds only links into the base folder and the store folder (see S1_CHECK.txt)

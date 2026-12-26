@@ -1,6 +1,22 @@
 # Lean formalization of *Euclidean prices for tensors and graphs*
 
-Version 2.6, December 2026.  This document describes the Lean 4 development that accompanies the paper.
+Version 2.7, December 2026.  This document describes the Lean 4 development that accompanies the paper.
+
+**Version 2.7** is a software release: the paper is unchanged, version 8.  It keeps every file of version 2.6 byte
+for byte, except this file, and adds 22 files:
+* `CapsetPaper/PartII/V27/`: `GBox.lean` (the leaf checker), `CensusV8.lean` (generated from the census of version
+  8 by `gen/gen_census8.py`) and `Main.lean`: Theorem 8.34 (ii) for all 83 box graphs of the census of version 8,
+  with no named input (`theorem_8_34_ii_v8`), and Theorem 8.34 (iii) for the 850 graphs of the version 8 lists in
+  the form `theorem_8_34_iii_v8_of`, which takes the same four package theorems as arguments as
+  `Seven.theorem_8_34_iii_of`;
+* `AxiomsCheck/V27Axioms.lean`, `tools/STATEMENT_HASHES_V27.txt` and `tools/check_statements_v27.sh`;
+* `gen/count_box8.py`, `gen/gen_census8.py`, `gen/launch/` and `gen/rev1/` (the two versions of the generator of the
+  certificate modules), `gen/regen_v27.py`, `GENERATED_V27.sha256`, `GENERATED_V27_UNITS.tsv`;
+* `FORMALIZATION_V27.md`, which describes version 2.7 and is authoritative for it, and `record/` (the build record).
+
+Not included: V27/Closed.lean (the closed form of theorem_8_34_iii_v8_of, left for a later package version); the 11,427 generated certificate modules under CapsetPaper/PartII/V27/Box8 are not in git and are rebuilt by gen/regen_v27.py (step 1) or taken from the archive file on Zenodo.  See §3.
+For the 24 graphs that versions 7 and 8 add to Theorem 8.34 (ii), the statements below that they are not formalized
+describe version 2.6.
 
 **Version 2.6** is a software release: the paper is unchanged, version 8.  It keeps every file of version 2.5 byte
 for byte, except this file and `FORMALIZATION.md`, and adds:
@@ -216,7 +232,8 @@ LEAN_NUM_THREADS=8 lake build CapsetPaper.V25.All   # the 2.4 root, PartI.Proof.
 lake build CapsetPaper.OAIBridge.H579 && lake env lean P2Check/AxAll.lean && lake env lean P2Check/AxH6.lean   # the bridges of version 2.4
 lake build CapsetPaper.Metric.Proof.Check CapsetPaper.PartI.Proof.Check CapsetPaper.PartI.Euclid.Check \
   CapsetPaper.PartII.Check CapsetPaper.PartIII.Check CapsetPaper.Tensor.Strassen.Check   # the Check modules of §4
-for f in AxiomsCheck/*.lean QHCheck/AxQH.lean ZhouCheck/*.lean; do lake env lean "$f"; done   # 257 #print axioms lines
+for f in AxiomsCheck/*.lean QHCheck/AxQH.lean ZhouCheck/*.lean; do [ "$f" = AxiomsCheck/V27Axioms.lean ] || lake env lean "$f"; done   # 257 #print axioms lines
+                                          #   (AxiomsCheck/V27Axioms.lean is step 3 of version 2.7 below)
                                           #   (in a 2.6 tree, the five files of 2.6 need the 2.6 build below first; then 298)
 lake env lean P2Check/FindProofsV25.lean > tools/axioms/find_proofs_v25.out 2>&1
 python3 tools/axioms/gen_typecheck_v25.py tools/axioms/find_proofs_v25.out tools/axioms/TypeCheckV25.lean
@@ -275,6 +292,25 @@ package without them and compare the result with `GENERATED.sha256`.  `run_gen.p
 `CapsetPaper.V26.Closed`; `P2Check/FindProofsV26.lean` and `tools/axioms/TypeCheckV26.lean` import it.  Like
 `V25/All.lean`, it does not import `OAIBridge/`, `CapsetPaper.AllChecks`, the six `Check` modules or the check files
 outside `CapsetPaper/`; the other commands of this section build or run them.
+
+**Version 2.7.**  After the commands above:
+
+0. Get the folder graphs/census7 of the version 8 ancillary files of the paper.
+1. Run regen_v27.py on a tree without CapsetPaper/PartII/V27/Box8 (the script refuses to start if any target module
+   exists): `python3 gen/regen_v27.py --data <path>/graphs/census7 --jobs 3` writes the 11,427 certificate modules
+   under CapsetPaper/PartII/V27/Box8 (about 2.6 GB) and must end with
+   "regen_v27: 11428 files match GENERATED_V27.sha256, 0 do not".
+2. `lake build CapsetPaper.PartII.V27.Main` (the recorded build took about 333 core-hours).
+3. `lake env lean AxiomsCheck/V27Axioms.lean` (prints the axioms; the expected output is record/V27Axioms_output.txt).
+
+`tools/check_statements_v27.sh` checks the 50 files of the four statement hash lists.  The commands of step 1 were
+run end to end on a release-like tree on 2026-12-26: 11,428 of 11,428 files matched `GENERATED_V27.sha256`, in
+28 minutes with 3 parallel runs, at most 4.0 GB of memory per run.  `gen/regen_v27.py` runs, for each module, the
+generator version that made it in the recorded build (`GENERATED_V27_UNITS.tsv`), with the version 2.6 helpers
+`gen/run_gen.py` and `gen/gen_box_lib.py`, and then checks every hash.  The same modules, regenerated and checked,
+are in `lean27_generated_modules_20261226.tar.zst` on the Zenodo software record; extract it in the project root instead of step 1, then
+check them with `sha256sum -c --quiet GENERATED_V27.sha256`.  `AxiomsCheck/V27Axioms.lean` is left out of the loop
+over `AxiomsCheck/` above, because it needs these modules.
 
 **Measured clean build of version 2.6**: 4,890 modules, each compiled by a single-threaded `lean` process with at
 most 48 in parallel: every Lean file of the package except the two version 2.4 tool scripts
@@ -342,6 +378,7 @@ committed files byte for byte.
 | `PartII/OddCycle/` | version 2.6: Theorem 8.31, Corollary 8.32 and the proof of (H15); statements in `Defs.lean`; certificates in `Certs/` and `Regions.lean` |
 | `PartII/Seven/` | version 2.6: Theorem 8.34 for the census of version 5; statements in `Main.lean`, `Full.lean` and the generated `Census.lean`; 1,795 generated modules (`Census`, `IdCerts*`, `AllCerts`, `Box7/`, `PartIIU`, `PartIIW`, `PartIIC`, `DegTwo`, `Subadd7`, `CBar7`) |
 | `V26/Closed.lean`, `V26/All.lean` | version 2.6: the closed theorems and the statements without (H15); the module that imports `V25/All.lean` and every module added in 2.6 |
+| `PartII/V27/` | version 2.7: Theorem 8.34 (ii) and (iii) for the census of version 8; statements in `Main.lean` and the generated `CensusV8.lean`; leaf checker `GBox.lean`; 11,427 generated modules in `Box8/`, not shipped in the tree (§3) |
 | `Staircase.lean`, `TreeCriterion.lean`, `HarmonicMean.lean` | Stage 1: Lemma 6.1's staircase, the §7.3 criterion, the derivative range of Lemma 5.2 |
 | `Statements.lean` | index of the statements and hypotheses of version 2.2 (the added statements are listed in `FORMALIZATION.md` §9) |
 | `AllChecks.lean` | axiom check (not imported by the root; generated by `tools/axioms/gen_allchecks.py`) |
@@ -359,7 +396,8 @@ Further check files contain more `#print axioms` lines, including auxiliary lemm
   `Tensor/Strassen/Check.lean`;
 * version 2.5: `AxiomsCheck/` (10 files), `QHCheck/AxQH.lean`, `ZhouCheck/AxZhou.lean` and
   `ZhouCheck/AxNoZhou.lean` (§7);
-* version 2.6: five more files in `AxiomsCheck/` (§7).
+* version 2.6: five more files in `AxiomsCheck/` (§7);
+* version 2.7: `AxiomsCheck/V27Axioms.lean` (§7).
 
 ## 5. Trust base
 
@@ -664,3 +702,14 @@ A grep of all frozen files for argument-free `Prop` definitions, and for docstri
 * **Generator.**  `P2Check/FindProofsV26.lean` is the finder of version 2.4, run on the environment of
   `CapsetPaper/V26/All.lean`, with the 10 added statements after the marker "statements added in package version 2.6"
   in its list `extraStmts`.
+
+### Version 2.7
+
+* **Axioms.**  `AxiomsCheck/V27Axioms.lean` prints the axioms of 32 theorems (`record/V27Axioms_output.txt`).
+  `theorem_8_34_ii_v8`, `theorem_8_34_iii_v8_of`, `part_ii_v8` and the 24 theorems `Box8.G<k>.bound` depend on
+  `propext`, `Classical.choice` and `Quot.sound`; `census_cover_v8`, `boxIdxV8_split` and `newBoxIdxV8_sub` on
+  `propext` and `Quot.sound`; `census_counts_v8` and `idx_v8_eq` on no axiom.
+* **Statement files.**  `tools/check_statements_v27.sh` checks the 50 files of `tools/STATEMENT_HASHES.txt`,
+  `tools/STATEMENT_HASHES_V25.txt`, `tools/STATEMENT_HASHES_V26.txt` and `tools/STATEMENT_HASHES_V27.txt`:
+  `statement files unchanged (50)`.
+* See `FORMALIZATION_V27.md` for the statements, the certificates and the checks of the build record.

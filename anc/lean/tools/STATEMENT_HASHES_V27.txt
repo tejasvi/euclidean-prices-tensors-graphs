@@ -1,0 +1,5 @@
+# SHA-256 of the files that define the statements added in package version 2.7 (V27/CensusV8.lean is generated;
+# its hash is also in GENERATED_V27.sha256). The closed form V27/Closed.lean is not part of this release.
+# Check (from the project root): tools/check_statements_v27.sh
+8d555076581809d05e3cf424ebbcc3962a554cfe734af7499b10b6b9195693a9  CapsetPaper/PartII/V27/CensusV8.lean
+d330e20fb8dcb2563504a8e46f6eb222bf14f6ca47fdf3d3f7bb4a8bcbd368aa  CapsetPaper/PartII/V27/Main.lean

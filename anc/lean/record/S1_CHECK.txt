@@ -1,0 +1,5 @@
+S1 check: 110 full-run units; the base folder 270 files (the base unit listed 270); the store folder 79695 files (units listed 79695)
+base: files made by no full-run unit: 0; listed but missing: 0
+store: files made by no full-run unit: 0; listed but missing: 0
+base: .olean files 135, size equal to the base unit OLEAN_SIZES: 135, different: 0
+S1 PASS

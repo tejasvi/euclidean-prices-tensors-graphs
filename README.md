@@ -1,10 +1,21 @@
 # Certificates, checkers and Lean proofs: Euclidean prices for tensors and graphs
 
-These are the ancillary files (Lean package version 2.6) accompanying version 8 of the paper
+These are the ancillary files (Lean package version 2.7) accompanying version 8 of the paper
 
 > Tejasvi Singh Tomar, *Euclidean prices for tensors and graphs*, version 8, 2026. https://doi.org/10.5281/zenodo.25463694 (version 8; concept DOI 10.5281/zenodo.24755187)
 
 Parts I and II use named results of OpenAI preprints, stated in Sections 2.3 and 8.1; Part III uses none. The results taken from three OpenAI preprints (2026), "Euclidean geometry in the asymptotic spectrum of tensors", "The matrix multiplication exponent is nine fourths" and "Arithmetic tensor geometry", are stated once, as (H1)–(H12), in Section 2.3 of the paper; Part II and the lower bound of Corollary 7.7 also use (H13), a theorem of the Lean library accompanying the second of them, stated in Section 8.1.
+
+## Version 2.7
+
+Version 2.7 is a software-only release of the Lean 4 / Mathlib formalization (`anc/lean/`, packed as `paper2_lean_v2_7.tar.xz` in Zenodo software record https://doi.org/10.5281/zenodo.25653613, concept DOI 10.5281/zenodo.24755184); the paper remains version 8. It keeps every file of version 2.6 byte for byte, except `README.md` and `anc/lean/README.md`, and adds 22 files in `anc/lean/`:
+
+- `CapsetPaper/PartII/V27/`: `GBox.lean` (the leaf checker), `CensusV8.lean` (generated from the census of version 8) and `Main.lean`, with Theorem 8.34 (ii) for all 83 box graphs of the census of version 8, with no named input, and Theorem 8.34 (iii) for the 850 graphs of the version 8 lists in the form `theorem_8_34_iii_v8_of`, which takes as arguments the same four package theorems as the version 2.6 form;
+- `AxiomsCheck/V27Axioms.lean`, `tools/STATEMENT_HASHES_V27.txt`, `tools/check_statements_v27.sh`, the generators `gen/count_box8.py`, `gen/gen_census8.py`, `gen/launch/` and `gen/rev1/`, the regeneration script `gen/regen_v27.py`, `GENERATED_V27.sha256`, `GENERATED_V27_UNITS.tsv`, `FORMALIZATION_V27.md` (the description of version 2.7) and `record/` (the build record: the final unit, the axioms output and three reports).
+
+Not included: V27/Closed.lean (the closed form of theorem_8_34_iii_v8_of, left for a later package version); the 11,427 generated certificate modules under CapsetPaper/PartII/V27/Box8 are not in git and are rebuilt by gen/regen_v27.py (step 1) or taken from the archive file on Zenodo.
+
+`gen/regen_v27.py` regenerates the generated modules from the version 8 ancillary data (`graphs/census7/` in `anc.tar.xz` on the Zenodo paper record) and checks them against `GENERATED_V27.sha256`; the Zenodo software record also holds the regenerated certificate modules as `lean27_generated_modules_20261226.tar.zst`, to be extracted in `anc/lean/`. The axioms printed by `AxiomsCheck/V27Axioms.lean` for its 32 theorems are `propext`, `Classical.choice` and `Quot.sound`, or a subset. See `anc/lean/FORMALIZATION_V27.md` and `anc/lean/README.md`.
 
 ## Version 2.6
 
@@ -28,13 +39,16 @@ anc/graphs:   bash run_all.sh
 anc/shannon:  python3 -I verify_packings.py
 anc/lean:     lake exe cache get; LEAN_NUM_THREADS=8 lake build CapsetPaper CapsetPaper.AllChecks
 anc/lean:     LEAN_NUM_THREADS=8 lake build CapsetPaper.V26.All
+anc/lean:     python3 gen/regen_v27.py --data <path>/graphs/census7 --jobs 3   # version 2.7, step 1 (on a tree without CapsetPaper/PartII/V27/Box8)
+anc/lean:     LEAN_NUM_THREADS=8 lake build CapsetPaper.PartII.V27.Main     # version 2.7, step 2
+anc/lean:     lake env lean AxiomsCheck/V27Axioms.lean                      # version 2.7, step 3
 anc/lean:     lake build CapsetPaper.OAIBridge.H579 && lake env lean P2Check/AxAll.lean
-anc/lean:     for f in AxiomsCheck/*.lean QHCheck/AxQH.lean ZhouCheck/*.lean; do lake env lean "$f"; done
+anc/lean:     for f in AxiomsCheck/*.lean QHCheck/AxQH.lean ZhouCheck/*.lean; do [ "$f" = AxiomsCheck/V27Axioms.lean ] || lake env lean "$f"; done
 anc/lean:     lake env lean tools/axioms/TypeCheckV26.lean 2>&1 | grep 'AUDIT '
-anc/lean:     tools/check_statements_v26.sh && tools/check_forbidden_v25.sh
+anc/lean:     tools/check_statements_v27.sh && tools/check_forbidden_v25.sh
 ```
 
-Toolchain: Lean 4 v4.35.0 and Mathlib v4.35.0 (`anc/lean/lean-toolchain` and `anc/lean/lake-manifest.json`). Keep `LEAN_NUM_THREADS` capped (the largest single module needs up to 17.8–18.4 GiB of memory; see `anc/lean/README.md` §3, which also gives the `python3 -B gen/run_gen.py` regeneration check for the 1,795 generated modules).
+Toolchain: Lean 4 v4.35.0 and Mathlib v4.35.0 (`anc/lean/lean-toolchain` and `anc/lean/lake-manifest.json`). Keep `LEAN_NUM_THREADS` capped (the largest single module needs up to 17.8–18.4 GiB of memory; see `anc/lean/README.md` §3, which also gives the `python3 -B gen/run_gen.py` regeneration check for the 1,795 generated modules and the steps of version 2.7).
 
 ## License
 
